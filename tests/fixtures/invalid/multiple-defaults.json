@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "country": {
+    "code": "ZZ",
+    "names": {
+      "en": "Example Country",
+      "de": "Beispielland"
+    },
+    "languages": [
+      "en"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year's Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "repentance-day",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "wednesday",
+          "direction": "before",
+          "nth": 1,
+          "month": 11,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of Repentance and Prayer"
+        }
+      },
+      {
+        "id": "jubilee-2017",
+        "date": {
+          "kind": "oneOff",
+          "date": "2017-10-31"
+        },
+        "type": "public",
+        "names": {
+          "en": "Jubilee Day"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother's Day"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve"
+        }
+      }
+    ],
+    "subdivisions": [
+      {
+        "code": "ZZ-NO",
+        "names": {
+          "en": "North"
+        },
+        "rules": [
+          {
+            "id": "reformation-day",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day"
+            },
+            "active": [
+              {
+                "from": 2018
+              }
+            ]
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "ZZ-NO-CITY",
+            "names": {
+              "en": "North City"
+            },
+            "isDefault": true,
+            "rules": [
+              {
+                "id": "repentance-day",
+                "date": {
+                  "kind": "weekdayRelative",
+                  "weekday": "wednesday",
+                  "direction": "before",
+                  "nth": 1,
+                  "month": 11,
+                  "day": 23
+                },
+                "type": "public",
+                "names": {
+                  "en": "Day of Repentance and Prayer"
+                }
+              }
+            ]
+          }
+        ],
+        "isDefault": true
+      },
+      {
+        "code": "ZZ-SO",
+        "names": {
+          "en": "South"
+        },
+        "isDefault": true
+      }
+    ]
+  }
+}

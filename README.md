@@ -6,8 +6,8 @@ implementations for Swift and Kotlin.
 
 ## Status
 
-This repository is in the planning and scaffold phase. The first implementation
-target is a small Germany/Bavaria subset with shared golden fixtures.
+The V1 specifications are in `specs/`. The first release targets the Swift package with complete
+data for Germany (all 16 states and their sub-regions). Kotlin follows later.
 
 ## Goals
 

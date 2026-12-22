@@ -1,0 +1,151 @@
+{
+  "description": "Each case loads the listed files (paths relative to this directory) into one engine; loading must fail with the named HolidayDataError case.",
+  "cases": [
+    {
+      "files": [
+        "not-json.json"
+      ],
+      "error": "malformedData"
+    },
+    {
+      "files": [
+        "missing-years.json"
+      ],
+      "error": "malformedData"
+    },
+    {
+      "files": [
+        "unknown-date-kind.json"
+      ],
+      "error": "malformedData"
+    },
+    {
+      "files": [
+        "unknown-type.json"
+      ],
+      "error": "malformedData"
+    },
+    {
+      "files": [
+        "unknown-weekday.json"
+      ],
+      "error": "malformedData"
+    },
+    {
+      "files": [
+        "schema-version-2.json"
+      ],
+      "error": "unsupportedSchemaVersion"
+    },
+    {
+      "files": [
+        "month-out-of-range.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "offset-out-of-range.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "years-reversed.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "empty-active.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "active-reversed.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "names-without-en.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "bad-rule-id.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "bad-data-version.json"
+      ],
+      "error": "invalidValue"
+    },
+    {
+      "files": [
+        "april-31.json"
+      ],
+      "error": "invalidDate"
+    },
+    {
+      "files": [
+        "one-off-invalid.json"
+      ],
+      "error": "invalidDate"
+    },
+    {
+      "files": [
+        "year-crossing-before.json"
+      ],
+      "error": "yearCrossingRule"
+    },
+    {
+      "files": [
+        "year-crossing-after.json"
+      ],
+      "error": "yearCrossingRule"
+    },
+    {
+      "files": [
+        "duplicate-rule-id.json"
+      ],
+      "error": "duplicateRuleID"
+    },
+    {
+      "files": [
+        "duplicate-region-code.json"
+      ],
+      "error": "duplicateRegionCode"
+    },
+    {
+      "files": [
+        "region-outside-parent.json"
+      ],
+      "error": "invalidRegionCode"
+    },
+    {
+      "files": [
+        "multiple-defaults.json"
+      ],
+      "error": "multipleDefaults"
+    },
+    {
+      "files": [
+        "../valid/ZZ.json",
+        "other-data-version-YY.json"
+      ],
+      "error": "inconsistentDataVersion"
+    },
+    {
+      "files": [
+        "../valid/ZZ.json",
+        "duplicate-country-ZZ.json"
+      ],
+      "error": "duplicateRegionCode"
+    }
+  ]
+}
