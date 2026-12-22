@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "EE",
+    "names": {
+      "en": "Estonia",
+      "et": "Eesti"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "et": "uusaasta"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "et": "kolmekuningapäev"
+        }
+      },
+      {
+        "id": "anniversary-of-the-tartu-peace-treaty",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "Anniversary of the Tartu Peace Treaty",
+          "et": "Tartu rahulepingu aastapäev"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "et": "iseseisvuspäev"
+        }
+      },
+      {
+        "id": "native-language-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Native Language Day",
+          "et": "emakeelepäev"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "et": "suur reede"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "et": "lihavõtted"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "et": "kevadpüha"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "et": "emadepäev"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "et": "nelipühade 1. püha"
+        }
+      },
+      {
+        "id": "national-flag-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 4
+        },
+        "type": "observance",
+        "names": {
+          "en": "National Flag Day",
+          "et": "Eesti lipu päev"
+        }
+      },
+      {
+        "id": "day-of-mourning-and-commemoration",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of Mourning and Commemoration",
+          "et": "leinapäev"
+        }
+      },
+      {
+        "id": "victory-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 23
+        },
+        "type": "public",
+        "names": {
+          "en": "Victory Day",
+          "et": "võidupüha"
+        }
+      },
+      {
+        "id": "midsummer-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Midsummer Day",
+          "et": "jaanipäev"
+        }
+      },
+      {
+        "id": "day-of-restoration-of-independence",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 20
+        },
+        "type": "public",
+        "names": {
+          "en": "Day of Restoration of Independence",
+          "et": "taasiseseisvumispäev"
+        }
+      },
+      {
+        "id": "european-day-of-remembrance-for-victims-of-stalinism-and-nazism",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "European Day of Remembrance for Victims of Stalinism and Nazism",
+          "et": "kommunismi ja natsismi ohvrite mälestuspäev"
+        }
+      },
+      {
+        "id": "grandparents-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 9
+        },
+        "type": "observance",
+        "names": {
+          "en": "Grandparents Day",
+          "et": "vanavanemate päev"
+        }
+      },
+      {
+        "id": "resistance-fighting-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 22
+        },
+        "type": "observance",
+        "names": {
+          "en": "Resistance Fighting Day",
+          "et": "vastupanuvõitluse päev"
+        }
+      },
+      {
+        "id": "all-souls-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Souls’ Day",
+          "de": "Allerseelen",
+          "et": "hingedepäev"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 11
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day",
+          "et": "isadepäev"
+        }
+      },
+      {
+        "id": "day-of-declaration-of-sovereignty",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 16
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of Declaration of Sovereignty",
+          "et": "taassünni päev"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "et": "jõululaupäev"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "et": "esimene jõulupüha"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "et": "teine jõulupüha"
+        }
+      }
+    ],
+    "languages": [
+      "et"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

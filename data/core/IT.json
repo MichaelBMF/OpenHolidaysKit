@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "IT",
+    "names": {
+      "en": "Italia",
+      "it": "Italia"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "it": "Capodanno"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "it": "Epifania"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "it": "Domenica di Pasqua"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "it": "Lunedì dell’Angelo"
+        }
+      },
+      {
+        "id": "liberation-from-nazi-fascism-1945",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Liberation from Nazi-Fascism (1945)",
+          "it": "Liberazione dal nazifascismo (1945)"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "it": "Festa del lavoro"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "it": "Festa della mamma"
+        }
+      },
+      {
+        "id": "republic-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 2
+        },
+        "type": "public",
+        "names": {
+          "en": "Republic Day",
+          "it": "Festa della Repubblica"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "it": "Assunzione di Maria"
+        }
+      },
+      {
+        "id": "national-day-of-saint-francis-of-assisi",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 4
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2026
+          }
+        ],
+        "names": {
+          "en": "National Day of Saint Francis of Assisi",
+          "it": "Festa nazionale di San Francesco d'Assisi"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "it": "Ognissanti"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "it": "Immacolata Concezione"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "it": "Natale di Gesù"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "it": "Santo Stefano"
+        }
+      },
+      {
+        "id": "national-day-2011",
+        "date": {
+          "kind": "oneOff",
+          "date": "2011-03-17"
+        },
+        "type": "public",
+        "names": {
+          "en": "National Day 2011",
+          "it": "Festa Nazionale 2011"
+        }
+      }
+    ],
+    "languages": [
+      "it"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "IT-21",
+        "names": {
+          "en": "Piedmont",
+          "it": "Piedmont"
+        },
+        "rules": [],
+        "subdivisions": [
+          {
+            "code": "IT-21-TO",
+            "names": {
+              "en": "Turin",
+              "it": "Torino"
+            },
+            "rules": [
+              {
+                "id": "saint-john",
+                "date": {
+                  "kind": "fixed",
+                  "month": 6,
+                  "day": 24
+                },
+                "type": "public",
+                "names": {
+                  "en": "Saint John",
+                  "it": "San Giovanni"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "IT-25",
+        "names": {
+          "en": "Lombardy",
+          "it": "Lombardy"
+        },
+        "rules": [],
+        "subdivisions": [
+          {
+            "code": "IT-25-MI",
+            "names": {
+              "en": "Milan",
+              "it": "Milan"
+            },
+            "rules": [
+              {
+                "id": "saint-ambrose",
+                "date": {
+                  "kind": "fixed",
+                  "month": 12,
+                  "day": 7
+                },
+                "type": "public",
+                "names": {
+                  "en": "Saint Ambrose",
+                  "it": "Sant'Ambrogio"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "IT-32",
+        "names": {
+          "en": "Alto Adige",
+          "de": "Südtirol",
+          "it": "Alto Adige"
+        },
+        "rules": [
+          {
+            "id": "whit-monday",
+            "date": {
+              "kind": "easter",
+              "offset": 50
+            },
+            "type": "public",
+            "names": {
+              "en": "Whit Monday",
+              "de": "Pfingstmontag",
+              "it": "Lunedì di Pentecoste"
+            }
+          }
+        ]
+      },
+      {
+        "code": "IT-52",
+        "names": {
+          "en": "Tuscany",
+          "it": "Toscana"
+        },
+        "rules": [],
+        "subdivisions": [
+          {
+            "code": "IT-52-FI",
+            "names": {
+              "en": "Florence",
+              "it": "Firenze"
+            },
+            "rules": [
+              {
+                "id": "saint-john",
+                "date": {
+                  "kind": "fixed",
+                  "month": 6,
+                  "day": 24
+                },
+                "type": "optional",
+                "names": {
+                  "en": "Saint John",
+                  "it": "San Giovanni"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "IT-62",
+        "names": {
+          "en": "Lazio",
+          "it": "Lazio"
+        },
+        "rules": [],
+        "subdivisions": [
+          {
+            "code": "IT-62-RM",
+            "names": {
+              "en": "Rome",
+              "it": "Roma"
+            },
+            "rules": [
+              {
+                "id": "saints-peter-and-paul",
+                "date": {
+                  "kind": "fixed",
+                  "month": 6,
+                  "day": 29
+                },
+                "type": "public",
+                "names": {
+                  "en": "Saints Peter and Paul",
+                  "it": "Santi Pietro e Paolo"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "IT-82",
+        "names": {
+          "en": "Sicily",
+          "it": "Sicily"
+        },
+        "rules": [],
+        "subdivisions": [
+          {
+            "code": "IT-82-PA",
+            "names": {
+              "en": "Palermo",
+              "it": "Palermo"
+            },
+            "rules": [
+              {
+                "id": "saint-rosalia",
+                "date": {
+                  "kind": "fixed",
+                  "month": 7,
+                  "day": 15
+                },
+                "type": "public",
+                "names": {
+                  "en": "Saint Rosalia",
+                  "it": "Santa Rosalia"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

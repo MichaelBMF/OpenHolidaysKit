@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "LV",
+    "names": {
+      "en": "Latvia",
+      "lv": "Latvija"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "lv": "Jaunais Gads"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "lv": "Lielā Piektdiena"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "lv": "Lieldienas"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "lv": "Otrās Lieldienas"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "lv": "Darba svētki"
+        }
+      },
+      {
+        "id": "restoration-of-independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 4
+        },
+        "type": "public",
+        "names": {
+          "en": "Restoration of Independence day",
+          "lv": "Latvijas Republikas Neatkarības atjaunošanas diena"
+        }
+      },
+      {
+        "id": "restoration-of-independence-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 4
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Restoration of Independence day (substitute day)",
+          "de": "Latvijas Republikas Neatkarības atjaunošanas diena (Ersatztag)",
+          "lv": "Latvijas Republikas Neatkarības atjaunošanas diena (aizstājējs diena)"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "lv": "Mātes diena"
+        }
+      },
+      {
+        "id": "midsummer-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 23
+        },
+        "type": "public",
+        "names": {
+          "en": "Midsummer Eve",
+          "lv": "Līgo Diena"
+        }
+      },
+      {
+        "id": "midsummer",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Midsummer",
+          "lv": "Jāņi"
+        }
+      },
+      {
+        "id": "republic-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 18
+        },
+        "type": "public",
+        "names": {
+          "en": "Republic Day",
+          "lv": "Latvijas Republikas proklamēšanas diena"
+        }
+      },
+      {
+        "id": "republic-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 18
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Republic Day (substitute day)",
+          "de": "Latvijas Republikas proklamēšanas diena (Ersatztag)",
+          "lv": "Latvijas Republikas proklamēšanas diena (aizstājējs diena)"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "lv": "Ziemassvētku vakars"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "lv": "Ziemassvētki"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "lv": "Otrie Ziemassvētki"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "lv": "Vecgada vakars"
+        }
+      },
+      {
+        "id": "bronze-medal-of-the-latvian-hockey-team-at-the-2023-world-hockey-championship",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-05-29"
+        },
+        "type": "public",
+        "names": {
+          "en": "Bronze medal of the Latvian hockey team at the 2023 World Hockey Championship",
+          "lv": "Latvijas hokeja komandas 2023. gada Pasaules hokeja čempionātā bronzas medaļa"
+        }
+      }
+    ],
+    "languages": [
+      "lv"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

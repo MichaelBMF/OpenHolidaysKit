@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "RO",
+    "names": {
+      "en": "Romania",
+      "ro": "Romania"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-01-01",
+            "2000-01-02",
+            "2001-01-01",
+            "2001-01-02",
+            "2002-01-01",
+            "2002-01-02",
+            "2003-01-01",
+            "2003-01-02",
+            "2004-01-01",
+            "2004-01-02",
+            "2005-01-01",
+            "2005-01-02",
+            "2006-01-01",
+            "2006-01-02",
+            "2007-01-01",
+            "2007-01-02",
+            "2008-01-01",
+            "2008-01-02",
+            "2009-01-01",
+            "2009-01-02",
+            "2010-01-01",
+            "2010-01-02",
+            "2011-01-01",
+            "2011-01-02",
+            "2012-01-01",
+            "2012-01-02",
+            "2013-01-01",
+            "2013-01-02",
+            "2014-01-01",
+            "2014-01-02",
+            "2015-01-01",
+            "2015-01-02",
+            "2016-01-01",
+            "2016-01-02",
+            "2017-01-01",
+            "2017-01-02",
+            "2018-01-01",
+            "2018-01-02",
+            "2019-01-01",
+            "2019-01-02",
+            "2020-01-01",
+            "2020-01-02",
+            "2021-01-01",
+            "2021-01-02",
+            "2022-01-01",
+            "2022-01-02",
+            "2023-01-01",
+            "2023-01-02",
+            "2024-01-01",
+            "2024-01-02",
+            "2025-01-01",
+            "2025-01-02",
+            "2026-01-01",
+            "2026-01-02",
+            "2027-01-01",
+            "2027-01-02",
+            "2028-01-01",
+            "2028-01-02",
+            "2029-01-01",
+            "2029-01-02",
+            "2030-01-01",
+            "2030-01-02",
+            "2031-01-01",
+            "2031-01-02",
+            "2032-01-01",
+            "2032-01-02",
+            "2033-01-01",
+            "2033-01-02",
+            "2034-01-01",
+            "2034-01-02",
+            "2035-01-01",
+            "2035-01-02",
+            "2036-01-01",
+            "2036-01-02",
+            "2037-01-01",
+            "2037-01-02",
+            "2038-01-01",
+            "2038-01-02",
+            "2039-01-01",
+            "2039-01-02",
+            "2040-01-01",
+            "2040-01-02",
+            "2041-01-01",
+            "2041-01-02",
+            "2042-01-01",
+            "2042-01-02",
+            "2043-01-01",
+            "2043-01-02",
+            "2044-01-01",
+            "2044-01-02",
+            "2045-01-01",
+            "2045-01-02",
+            "2046-01-01",
+            "2046-01-02",
+            "2047-01-01",
+            "2047-01-02",
+            "2048-01-01",
+            "2048-01-02",
+            "2049-01-01",
+            "2049-01-02",
+            "2050-01-01",
+            "2050-01-02",
+            "2051-01-01",
+            "2051-01-02",
+            "2052-01-01",
+            "2052-01-02",
+            "2053-01-01",
+            "2053-01-02",
+            "2054-01-01",
+            "2054-01-02",
+            "2055-01-01",
+            "2055-01-02",
+            "2056-01-01",
+            "2056-01-02",
+            "2057-01-01",
+            "2057-01-02",
+            "2058-01-01",
+            "2058-01-02",
+            "2059-01-01",
+            "2059-01-02",
+            "2060-01-01",
+            "2060-01-02",
+            "2061-01-01",
+            "2061-01-02",
+            "2062-01-01",
+            "2062-01-02",
+            "2063-01-01",
+            "2063-01-02",
+            "2064-01-01",
+            "2064-01-02",
+            "2065-01-01",
+            "2065-01-02",
+            "2066-01-01",
+            "2066-01-02",
+            "2067-01-01",
+            "2067-01-02",
+            "2068-01-01",
+            "2068-01-02",
+            "2069-01-01",
+            "2069-01-02",
+            "2070-01-01",
+            "2070-01-02",
+            "2071-01-01",
+            "2071-01-02",
+            "2072-01-01",
+            "2072-01-02",
+            "2073-01-01",
+            "2073-01-02",
+            "2074-01-01",
+            "2074-01-02",
+            "2075-01-01",
+            "2075-01-02",
+            "2076-01-01",
+            "2076-01-02",
+            "2077-01-01",
+            "2077-01-02",
+            "2078-01-01",
+            "2078-01-02",
+            "2079-01-01",
+            "2079-01-02",
+            "2080-01-01",
+            "2080-01-02",
+            "2081-01-01",
+            "2081-01-02",
+            "2082-01-01",
+            "2082-01-02",
+            "2083-01-01",
+            "2083-01-02",
+            "2084-01-01",
+            "2084-01-02",
+            "2085-01-01",
+            "2085-01-02",
+            "2086-01-01",
+            "2086-01-02",
+            "2087-01-01",
+            "2087-01-02",
+            "2088-01-01",
+            "2088-01-02",
+            "2089-01-01",
+            "2089-01-02",
+            "2090-01-01",
+            "2090-01-02",
+            "2091-01-01",
+            "2091-01-02",
+            "2092-01-01",
+            "2092-01-02",
+            "2093-01-01",
+            "2093-01-02",
+            "2094-01-01",
+            "2094-01-02",
+            "2095-01-01",
+            "2095-01-02",
+            "2096-01-01",
+            "2096-01-02",
+            "2097-01-01",
+            "2097-01-02",
+            "2098-01-01",
+            "2098-01-02",
+            "2099-01-01",
+            "2099-01-02"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "ro": "Anul nou"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2024
+          }
+        ],
+        "names": {
+          "en": "Epiphany",
+          "ro": "Bobotează"
+        }
+      },
+      {
+        "id": "saint-john-the-baptist",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 7
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2024
+          }
+        ],
+        "names": {
+          "en": "Saint John the Baptist",
+          "ro": "Sfântul Ioan Botezătorul"
+        }
+      },
+      {
+        "id": "day-of-the-unification-of-the-romanian-principalities",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 24
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "Day of the Unification of the Romanian Principalities",
+          "ro": "Ziua Unirii Principatelor Române"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "ro": "Ziua Mamei"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": -2
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2018
+          }
+        ],
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "ro": "Vinerea Mare"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "ro": "Paștele"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "ro": "A doua zi de Paști"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "ro": "Ziua muncii"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 39
+        },
+        "type": "observance",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "ro": "Ziua Eroilor"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "ro": "Rusaliile"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "ro": "A doua zi de Rusalii"
+        }
+      },
+      {
+        "id": "day-of-the-romanians-everywhere-romanian-businessperson-day",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 1,
+          "month": 6,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of the Romanians Everywhere, Romanian Businessperson Day",
+          "ro": "Ziua Românilor de Pretutindeni, Ziua Românului de Pretutindeni"
+        }
+      },
+      {
+        "id": "childrens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "Children’s Day",
+          "ro": "Ziua Copilului"
+        }
+      },
+      {
+        "id": "flag-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 26
+        },
+        "type": "observance",
+        "names": {
+          "en": "Flag Day",
+          "ro": "Ziua drapelului national"
+        }
+      },
+      {
+        "id": "national-anthem-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 29
+        },
+        "type": "observance",
+        "names": {
+          "en": "National Anthem Day",
+          "ro": "Ziua Imnului național"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "ro": "Adormirea Maicii Domnului"
+        }
+      },
+      {
+        "id": "st-andrews-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 30
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2012
+          }
+        ],
+        "names": {
+          "en": "St Andrew’s Day",
+          "ro": "Sfântul Andrei"
+        }
+      },
+      {
+        "id": "national-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "National holiday",
+          "ro": "Ziua națională, Ziua Marii Uniri"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "ro": "Ziua Constituției"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "ro": "Crăciunul"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "ro": "A doua zi de Crăciun"
+        }
+      }
+    ],
+    "languages": [
+      "ro"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

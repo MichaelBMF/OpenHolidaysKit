@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "AD",
+    "names": {
+      "en": "Andorra",
+      "ca": "Andorra",
+      "es": "Andorra"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "ca": "Any nou",
+          "es": "Año Nuevo"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "es": "Día de los Reyes Magos"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 14
+        },
+        "type": "public",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "ca": "Dia de la Constitució",
+          "es": "Día de la Constitución"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "es": "Día del Trabajador"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "es": "Asunción"
+        }
+      },
+      {
+        "id": "our-lady-of-meritxell",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Our Lady of Meritxell",
+          "ca": "Mare de Déu de Meritxell",
+          "es": "Nuestra Sra. De Meritxell"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "es": "Todos los Santos"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "es": "La inmaculada concepción"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "es": "Nochebuena"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "ca": "Nadal",
+          "es": "Navidad"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "es": "San Esteban"
+        }
+      },
+      {
+        "id": "shrove-monday",
+        "date": {
+          "kind": "easter",
+          "offset": -48
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2023
+          }
+        ],
+        "names": {
+          "en": "Shrove Monday",
+          "de": "Rosenmontag",
+          "es": "Carnaval"
+        }
+      },
+      {
+        "id": "shrove-tuesday",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 20
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2024,
+            "to": 2024
+          }
+        ],
+        "names": {
+          "en": "Shrove Tuesday",
+          "de": "Faschingsdienstag",
+          "es": "Carnaval"
+        }
+      },
+      {
+        "id": "shrove-monday-2",
+        "date": {
+          "kind": "easter",
+          "offset": -48
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2025
+          }
+        ],
+        "names": {
+          "en": "Shrove Monday",
+          "de": "Rosenmontag",
+          "es": "Carnaval"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "bank",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "es": "Jueves Santo"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "es": "Viernes Santo"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "es": "Pascua"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "es": "Lunes de Pascua"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "es": "Pentecostés"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "es": "Lunes de Pentecostés"
+        }
+      }
+    ],
+    "languages": [
+      "ca",
+      "es"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "AD-03",
+        "names": {
+          "en": "Encamp",
+          "ca": "Encamp"
+        },
+        "rules": [
+          {
+            "id": "encamp-town-festival",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 21
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2024,
+                "to": 2024
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-2",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 22
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2024,
+                "to": 2024
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-3",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 23
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2024,
+                "to": 2024
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-4",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 24
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2024,
+                "to": 2024
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-5",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 21
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2025,
+                "to": 2025
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-6",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 22
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2025,
+                "to": 2025
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-7",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 23
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2025,
+                "to": 2025
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-8",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 20
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2026,
+                "to": 2026
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-9",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 21
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2026,
+                "to": 2026
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          },
+          {
+            "id": "encamp-town-festival-10",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 22
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2026,
+                "to": 2026
+              }
+            ],
+            "names": {
+              "en": "Encamp Town Festival",
+              "ca": "Festa del poble d'Encamp"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AD-07",
+        "names": {
+          "en": "Andorra la Vella",
+          "ca": "Andorra la Vella"
+        },
+        "rules": [
+          {
+            "id": "andorra-la-vella-festival",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2024-08-02",
+                "2024-08-03",
+                "2024-08-04",
+                "2024-08-05",
+                "2025-08-01",
+                "2025-08-02",
+                "2025-08-03",
+                "2025-08-04"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Andorra La Vella Festival",
+              "ca": "Andorra La Vella Festival"
+            }
+          },
+          {
+            "id": "andorra-la-vella-festival-2",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2026-08-01",
+                "2026-08-02",
+                "2026-08-03"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Andorra La Vella Festival",
+              "ca": "Andorra La Vella Festival"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

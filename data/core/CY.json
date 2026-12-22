@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "CY",
+    "names": {
+      "en": "Cyprus",
+      "el": "Κύπρος"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "el": "Πρωτοχρονιά"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "el": "Θεοφάνεια"
+        }
+      },
+      {
+        "id": "clean-monday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": -48
+        },
+        "type": "public",
+        "names": {
+          "en": "Clean Monday",
+          "el": "Καθαρά Δευτέρα"
+        }
+      },
+      {
+        "id": "annunciation-anniversary-of-1821-revolution",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Annunciation, Anniversary of 1821 Revolution",
+          "el": "Ευαγγελισμός, Εθνική Εορτή"
+        }
+      },
+      {
+        "id": "cyprus-national-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Cyprus National Day",
+          "el": "Κύπρος Εθνική Εορτή"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "el": "Μεγάλη Παρασκευή"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "el": "Πάσχα"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "el": "Δευτέρα του Πάσχα"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "el": "Εργατική Πρωτομαγιά"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "el": "Πεντηκοστή"
+        }
+      },
+      {
+        "id": "kataklysmos",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Kataklysmos",
+          "de": "Pfingstmontag",
+          "el": "Αγίου Πνεύματος"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "el": "Γιορτή της μητέρας"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "el": "Κοίμηση της Θεοτόκου"
+        }
+      },
+      {
+        "id": "cyprus-independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Cyprus Independence Day",
+          "el": "Ημέρα της Ανεξαρτησίας Κύπρος"
+        }
+      },
+      {
+        "id": "national-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 28
+        },
+        "type": "public",
+        "names": {
+          "en": "National Holiday",
+          "de": "Nationalfeiertag",
+          "el": "Επέτειος του Όχι"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "el": "Χριστούγεννα"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "el": "Δεύτερη μέρα των Χριστουγέννων"
+        }
+      }
+    ],
+    "languages": [
+      "el"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

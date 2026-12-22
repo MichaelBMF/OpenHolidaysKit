@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "CZ",
+    "names": {
+      "en": "Czech Republic",
+      "cz": "Česká republika"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "cz": "Nový rok a Den obnovy samostatného českého státu"
+        }
+      },
+      {
+        "id": "ugly-wednesday",
+        "date": {
+          "kind": "easter",
+          "offset": -4
+        },
+        "type": "observance",
+        "names": {
+          "en": "Ugly Wednesday",
+          "cz": "Škaredá středa"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "observance",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "cz": "Zelený čtvrtek"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "cz": "Velký pátek"
+        }
+      },
+      {
+        "id": "easter-saturday",
+        "date": {
+          "kind": "easter",
+          "offset": -1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Saturday",
+          "de": "Karsamstag",
+          "cz": "Bílá sobota"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "cz": "Velikonoční neděle"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "cz": "Velikonoční pondělí"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "cz": "Svátek práce"
+        }
+      },
+      {
+        "id": "liberation-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Liberation Day",
+          "cz": "Den vítězství"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "cz": "Den matek"
+        }
+      },
+      {
+        "id": "saints-cyril-and-methodius-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "Saints Cyril and Methodius Day",
+          "cz": "Den slovanských věrozvěstů Cyrila a Metoděje"
+        }
+      },
+      {
+        "id": "jan-hus-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Jan Hus Day",
+          "cz": "Den upálení mistra Jana Husa"
+        }
+      },
+      {
+        "id": "st-wenceslas-day-czech-statehood-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 28
+        },
+        "type": "public",
+        "names": {
+          "en": "St. Wenceslas Day (Czech Statehood Day)",
+          "cz": "Den české státnosti"
+        }
+      },
+      {
+        "id": "independent-czechoslovak-state-day",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 28
+        },
+        "type": "public",
+        "names": {
+          "en": "Independent Czechoslovak State Day",
+          "cz": "Den vzniku samostatného československého státu"
+        }
+      },
+      {
+        "id": "struggle-for-freedom-and-democracy-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 17
+        },
+        "type": "public",
+        "names": {
+          "en": "Struggle for Freedom and Democracy Day",
+          "cz": "Den boje za svobodu a demokracii"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "cz": "Štědrý den"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "cz": "1. svátek vánoční"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "cz": "2. svátek vánoční"
+        }
+      }
+    ],
+    "languages": [
+      "cz"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

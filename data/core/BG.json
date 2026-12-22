@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "BG",
+    "names": {
+      "en": "Bulgaria",
+      "bg": "България"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "bg": "Нова Година"
+        }
+      },
+      {
+        "id": "granny-march-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Granny March Day",
+          "bg": "Баба Марта"
+        }
+      },
+      {
+        "id": "liberation-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 3
+        },
+        "type": "public",
+        "names": {
+          "en": "Liberation Day",
+          "bg": "Ден на Освобождението на България от Османската Империя"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "bg": "Ден на жената"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "bg": "Разпети петък"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "bg": "Великден"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "bg": "Велики понеделник"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "bg": "Ден на труда"
+        }
+      },
+      {
+        "id": "st-georges-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "St. George’s Day",
+          "bg": "Гергьовден"
+        }
+      },
+      {
+        "id": "radio-and-television-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 7
+        },
+        "type": "observance",
+        "names": {
+          "en": "Radio and Television Day",
+          "bg": "Ден на радиото и телевизията"
+        }
+      },
+      {
+        "id": "bulgarian-education-and-culture-and-slavonic-literature-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Bulgarian Education and Culture, and Slavonic Literature Day",
+          "bg": "Ден на азбуката, културата и просветата"
+        }
+      },
+      {
+        "id": "unification-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Unification Day",
+          "bg": "Ден на съединението"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 22
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "bg": "Ден на независимостта"
+        }
+      },
+      {
+        "id": "revival-leaders-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "school",
+        "names": {
+          "en": "Revival Leaders’ Day",
+          "bg": "Ден на народните будители"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "bg": "Бъдни вечер"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "bg": "Коледа"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "observance",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "bg": "2-ри ден на Коледа"
+        }
+      }
+    ],
+    "languages": [
+      "bg"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

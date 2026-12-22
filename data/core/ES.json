@@ -1,0 +1,3439 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "ES",
+    "names": {
+      "en": "Spain",
+      "es": "España"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "es": "Año Nuevo"
+        }
+      },
+      {
+        "id": "new-years-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "observance",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "New Year’s Day (substitute day)",
+          "de": "Neujahr (Ersatztag)",
+          "es": "Año Nuevo (día sustituto)"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "es": "Día de los Reyes Magos"
+        }
+      },
+      {
+        "id": "epiphany-2",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "observance",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Epiphany (substitute day)",
+          "de": "Heilige Drei Könige (Ersatztag)",
+          "es": "Día de los Reyes Magos (día sustituto)"
+        }
+      },
+      {
+        "id": "saint-joseph",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 19
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Joseph",
+          "de": "Josefstag",
+          "es": "San José"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "es": "Viernes Santo"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "es": "Pascua"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "es": "Día del Trabajador"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "es": "Día de la Madre"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "es": "Pentecostés"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "es": "Asunción"
+        }
+      },
+      {
+        "id": "fiesta-nacional-de-espana",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 12
+        },
+        "type": "public",
+        "names": {
+          "en": "Fiesta Nacional de España",
+          "es": "Fiesta Nacional de España"
+        }
+      },
+      {
+        "id": "fiesta-nacional-de-espana-2",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 12
+        },
+        "type": "observance",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Fiesta Nacional de España (substitute day)",
+          "de": "Fiesta Nacional de España (Ersatztag)",
+          "es": "Fiesta Nacional de España (día sustituto)"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "es": "Todos los Santos"
+        }
+      },
+      {
+        "id": "dia-de-la-constitucion-espanola",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Día de la Constitución Española",
+          "es": "Día de la Constitución Española"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "es": "La inmaculada concepción"
+        }
+      },
+      {
+        "id": "immaculate-conception-2",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "observance",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Immaculate Conception (substitute day)",
+          "de": "Mariä Empfängnis (Ersatztag)",
+          "es": "La inmaculada concepción (día sustituto)"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "es": "Navidad"
+        }
+      },
+      {
+        "id": "christmas-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Christmas Day (substitute day)",
+          "de": "Weihnachten (Ersatztag)",
+          "es": "Navidad (día sustituto)"
+        }
+      }
+    ],
+    "languages": [
+      "es"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2076
+    },
+    "subdivisions": [
+      {
+        "code": "ES-AN",
+        "names": {
+          "en": "Andalucía",
+          "es": "Andalucía"
+        },
+        "rules": [
+          {
+            "id": "dia-de-andalucia",
+            "date": {
+              "kind": "fixed",
+              "month": 2,
+              "day": 28
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de Andalucía",
+              "es": "Día de Andalucía"
+            }
+          },
+          {
+            "id": "dia-de-andalucia-2",
+            "date": {
+              "kind": "fixed",
+              "month": 2,
+              "day": 28
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de Andalucía (substitute day)",
+              "de": "Día de Andalucía (Ersatztag)",
+              "es": "Día de Andalucía (día sustituto)"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "assumption-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Assumption (substitute day)",
+              "de": "Mariä Himmelfahrt (Ersatztag)",
+              "es": "Asunción (día sustituto)"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-AR",
+        "names": {
+          "en": "Aragón",
+          "es": "Aragón"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-aragon",
+            "date": {
+              "kind": "fixed",
+              "month": 4,
+              "day": 23
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de Aragón",
+              "es": "Día de Aragón"
+            }
+          },
+          {
+            "id": "dia-de-aragon-2",
+            "date": {
+              "kind": "fixed",
+              "month": 4,
+              "day": 23
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de Aragón (substitute day)",
+              "de": "Día de Aragón (Ersatztag)",
+              "es": "Día de Aragón (día sustituto)"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "assumption-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Assumption (substitute day)",
+              "de": "Mariä Himmelfahrt (Ersatztag)",
+              "es": "Asunción (día sustituto)"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-AS",
+        "names": {
+          "en": "Asturias",
+          "es": "Asturias"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "assumption-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Assumption (substitute day)",
+              "de": "Mariä Himmelfahrt (Ersatztag)",
+              "es": "Asunción (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-asturias",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 8
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de Asturias",
+              "es": "Día de Asturias"
+            }
+          },
+          {
+            "id": "dia-de-asturias-2",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 8
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de Asturias",
+              "es": "Día de Asturias"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-CB",
+        "names": {
+          "en": "Cantabria",
+          "es": "Cantabria"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-04-20",
+                "2001-04-12",
+                "2002-03-28",
+                "2003-04-17",
+                "2004-04-08",
+                "2005-03-24",
+                "2006-04-13",
+                "2007-04-05",
+                "2008-03-20",
+                "2009-04-09",
+                "2010-04-01",
+                "2011-04-21",
+                "2012-04-05",
+                "2013-03-28",
+                "2014-04-17",
+                "2015-04-02",
+                "2016-03-24",
+                "2017-04-13",
+                "2019-04-18",
+                "2020-04-09",
+                "2021-04-01",
+                "2022-04-14",
+                "2023-04-06",
+                "2024-03-28",
+                "2025-04-17",
+                "2026-04-02",
+                "2027-03-25",
+                "2028-04-13",
+                "2029-03-29",
+                "2030-04-18",
+                "2031-04-10",
+                "2032-03-25",
+                "2033-04-14",
+                "2034-04-06",
+                "2035-03-22",
+                "2036-04-10",
+                "2037-04-02",
+                "2038-04-22",
+                "2039-04-07",
+                "2040-03-29",
+                "2041-04-18",
+                "2042-04-03",
+                "2043-03-26",
+                "2044-04-14",
+                "2045-04-06",
+                "2046-03-22",
+                "2047-04-11",
+                "2048-04-02",
+                "2049-04-15",
+                "2050-04-07",
+                "2051-03-30",
+                "2052-04-18",
+                "2053-04-03",
+                "2054-03-26",
+                "2055-04-15",
+                "2056-03-30",
+                "2057-04-19",
+                "2058-04-11",
+                "2059-03-27",
+                "2060-04-15",
+                "2061-04-07",
+                "2062-03-23",
+                "2063-04-12",
+                "2064-04-03",
+                "2065-03-26",
+                "2066-04-08",
+                "2067-03-31",
+                "2068-04-19",
+                "2069-04-11",
+                "2070-03-27",
+                "2071-04-16",
+                "2072-04-07",
+                "2073-03-23",
+                "2074-04-12",
+                "2075-04-04",
+                "2076-04-16"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-las-instituciones-de-cantabria",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 28
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de las Instituciones de Cantabria",
+              "es": "Día de las Instituciones de Cantabria"
+            }
+          },
+          {
+            "id": "la-bien-aparecida",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 15
+            },
+            "type": "public",
+            "names": {
+              "en": "La Bien Aparecida",
+              "es": "La Bien Aparecida"
+            }
+          },
+          {
+            "id": "la-bien-aparecida-2",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2002-09-16",
+                "2013-09-16",
+                "2030-09-16",
+                "2041-09-16",
+                "2047-09-16",
+                "2052-09-16",
+                "2058-09-16",
+                "2069-09-16",
+                "2075-09-16"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "La Bien Aparecida",
+              "es": "La Bien Aparecida"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2009-12-07",
+                "2015-12-07",
+                "2026-12-07",
+                "2037-12-07",
+                "2043-12-07",
+                "2048-12-07",
+                "2054-12-07",
+                "2065-12-07",
+                "2071-12-07",
+                "2076-12-07"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          },
+          {
+            "id": "easter-monday",
+            "date": {
+              "kind": "oneOff",
+              "date": "2019-04-22"
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "easter-monday-2",
+            "date": {
+              "kind": "oneOff",
+              "date": "2020-04-13"
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "easter-monday-3",
+            "date": {
+              "kind": "oneOff",
+              "date": "2024-04-01"
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "santiago-apostol",
+            "date": {
+              "kind": "oneOff",
+              "date": "2019-07-25"
+            },
+            "type": "public",
+            "names": {
+              "en": "Santiago Apóstol",
+              "es": "Santiago Apóstol"
+            }
+          },
+          {
+            "id": "santiago-apostol-2",
+            "date": {
+              "kind": "oneOff",
+              "date": "2024-07-25"
+            },
+            "type": "public",
+            "names": {
+              "en": "Santiago Apóstol",
+              "es": "Santiago Apóstol"
+            }
+          },
+          {
+            "id": "immaculate-conception-3",
+            "date": {
+              "kind": "oneOff",
+              "date": "2019-12-09"
+            },
+            "type": "public",
+            "names": {
+              "en": "Immaculate Conception",
+              "de": "Mariä Empfängnis",
+              "es": "La inmaculada concepción"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-CE",
+        "names": {
+          "en": "Ciudad de Ceuta",
+          "es": "Ciudad de Ceuta"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "nuestra-senora-de-africa",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 5
+            },
+            "type": "public",
+            "names": {
+              "en": "Nuestra Señora de África",
+              "es": "Nuestra Señora de África"
+            }
+          },
+          {
+            "id": "nuestra-senora-de-africa-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 5
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Nuestra Señora de África",
+              "es": "Nuestra Señora de África"
+            }
+          },
+          {
+            "id": "dia-de-ceuta",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 2
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de Ceuta",
+              "es": "Día de Ceuta"
+            }
+          },
+          {
+            "id": "dia-de-ceuta-2",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 2
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de Ceuta",
+              "es": "Día de Ceuta"
+            }
+          },
+          {
+            "id": "arafat-day",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-03-15",
+                "2001-03-04",
+                "2002-02-21",
+                "2003-02-10",
+                "2004-01-31",
+                "2005-01-20",
+                "2006-01-09",
+                "2006-12-30",
+                "2007-12-19",
+                "2008-12-07",
+                "2009-11-26",
+                "2010-11-15",
+                "2011-11-05",
+                "2012-10-25",
+                "2013-10-14",
+                "2014-10-03",
+                "2015-09-22",
+                "2016-09-10",
+                "2017-08-31",
+                "2018-08-20",
+                "2019-08-10",
+                "2020-07-30",
+                "2021-07-19",
+                "2022-07-08",
+                "2023-06-27",
+                "2024-06-15",
+                "2025-06-05",
+                "2026-05-26",
+                "2027-05-15",
+                "2028-05-04",
+                "2029-04-23",
+                "2030-04-12",
+                "2031-04-01",
+                "2032-03-21",
+                "2033-03-10",
+                "2034-02-28",
+                "2035-02-17",
+                "2036-02-06",
+                "2037-01-25",
+                "2038-01-15",
+                "2039-01-04",
+                "2039-12-25",
+                "2040-12-13",
+                "2041-12-03",
+                "2042-11-22",
+                "2043-11-11",
+                "2044-10-30",
+                "2045-10-20",
+                "2046-10-09",
+                "2047-09-29",
+                "2048-09-18",
+                "2049-09-07",
+                "2050-08-27",
+                "2051-08-16",
+                "2052-08-04",
+                "2053-07-25",
+                "2054-07-14",
+                "2055-07-04",
+                "2056-06-22",
+                "2057-06-11",
+                "2058-05-31",
+                "2059-05-21",
+                "2060-05-09",
+                "2061-04-29",
+                "2062-04-19",
+                "2063-04-08",
+                "2064-03-27",
+                "2065-03-16",
+                "2066-03-05",
+                "2067-02-23",
+                "2068-02-12",
+                "2069-02-01",
+                "2070-01-21",
+                "2071-01-10",
+                "2071-12-30",
+                "2072-12-19",
+                "2073-12-08",
+                "2074-11-28",
+                "2075-11-17",
+                "2076-11-06"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Arafat Day",
+              "es": "Fiesta del Sacrificio-Eidul Adha"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-CL",
+        "names": {
+          "en": "Castile and León",
+          "es": "Castilla y León"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-aragon",
+            "date": {
+              "kind": "fixed",
+              "month": 4,
+              "day": 23
+            },
+            "type": "public",
+            "names": {
+              "en": "Fiesta de Castilla y León",
+              "es": "Fiesta de Castilla y León"
+            }
+          },
+          {
+            "id": "dia-de-aragon-2",
+            "date": {
+              "kind": "fixed",
+              "month": 4,
+              "day": 23
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Fiesta de Castilla y León",
+              "es": "Fiesta de Castilla y León"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "assumption-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Assumption (substitute day)",
+              "de": "Mariä Himmelfahrt (Ersatztag)",
+              "es": "Asunción (día sustituto)"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-CM",
+        "names": {
+          "en": "Castile-La Mancha",
+          "es": "Castile-La Mancha"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-castilla-la-mancha",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 31
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2020
+              }
+            ],
+            "names": {
+              "en": "Día de Castilla-La Mancha",
+              "es": "Día de Castilla-La Mancha"
+            }
+          },
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam",
+              "es": "Corpus Christi"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-CN",
+        "names": {
+          "en": "Canary Islands",
+          "es": "Islas Canarias"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "canary-islands-day",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 30
+            },
+            "type": "public",
+            "names": {
+              "en": "Canary Islands Day",
+              "es": "Día de Canarias"
+            }
+          },
+          {
+            "id": "canary-islands-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 30
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Canary Islands Day (substitute day)",
+              "de": "Día de Canarias (Ersatztag)",
+              "es": "Día de Canarias (día sustituto)"
+            }
+          },
+          {
+            "id": "assumption-2",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Assumption (substitute day)",
+              "de": "Mariä Himmelfahrt (Ersatztag)",
+              "es": "Asunción (día sustituto)"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "ES-CN-EH",
+            "names": {
+              "en": "El Hierro",
+              "es": "El Hierro"
+            },
+            "rules": [
+              {
+                "id": "nuestra-senora-de-los-reyes",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 24
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de los Reyes",
+                  "es": "Nuestra Señora de los Reyes"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-FU",
+            "names": {
+              "en": "Fuerteventura",
+              "es": "Fuerteventura"
+            },
+            "rules": [
+              {
+                "id": "nuestra-senora-de-la-pena",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 18
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de la Peña",
+                  "es": "Nuestra Señora de la Peña"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-GC",
+            "names": {
+              "en": "Gran Canaria",
+              "es": "Gran Canaria"
+            },
+            "rules": [
+              {
+                "id": "dia-de-asturias",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 8
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora del Pino",
+                  "es": "Nuestra Señora del Pino"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-LG",
+            "names": {
+              "en": "La Gomera",
+              "es": "La Gomera"
+            },
+            "rules": [
+              {
+                "id": "nuestra-senora-de-guadalupe",
+                "date": {
+                  "kind": "fixed",
+                  "month": 10,
+                  "day": 5
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de Guadalupe",
+                  "es": "Nuestra Señora de Guadalupe"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-LP",
+            "names": {
+              "en": "La Palma",
+              "es": "La Palma"
+            },
+            "rules": [
+              {
+                "id": "nuestra-senora-de-africa",
+                "date": {
+                  "kind": "fixed",
+                  "month": 8,
+                  "day": 5
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de las Nieves",
+                  "es": "Nuestra Señora de las Nieves"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-LA",
+            "names": {
+              "en": "Lanzarote",
+              "es": "Lanzarote"
+            },
+            "rules": [
+              {
+                "id": "la-bien-aparecida",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 15
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de los Dolores",
+                  "es": "Nuestra Señora de los Dolores"
+                }
+              }
+            ]
+          },
+          {
+            "code": "ES-CN-TE",
+            "names": {
+              "en": "Tenerife",
+              "es": "Tenerife"
+            },
+            "rules": [
+              {
+                "id": "la-bajada-de-la-virgen-del-socorro",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 7
+                },
+                "type": "public",
+                "names": {
+                  "en": "La Bajada de la Virgen del Socorro",
+                  "es": "La Bajada de la Virgen del Socorro"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ES-CT",
+        "names": {
+          "en": "Catalonia",
+          "es": "Cataluña"
+        },
+        "rules": [
+          {
+            "id": "dia-de-cataluna",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 11
+            },
+            "type": "public",
+            "names": {
+              "en": "Dia de Cataluña",
+              "es": "Dia de Cataluña"
+            }
+          },
+          {
+            "id": "san-juan",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 24
+            },
+            "type": "public",
+            "names": {
+              "en": "San Juan",
+              "es": "San Juan"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "observance",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "whit-monday",
+            "date": {
+              "kind": "easter",
+              "offset": 50
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2011,
+                "to": 2011
+              },
+              {
+                "from": 2016,
+                "to": 2016
+              },
+              {
+                "from": 2022,
+                "to": 2022
+              }
+            ],
+            "names": {
+              "en": "Whit Monday",
+              "de": "Pfingstmontag",
+              "es": "Lunes de Pentecostés"
+            }
+          },
+          {
+            "id": "labour-day-3",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "saturday",
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "san-esteban",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "public",
+            "names": {
+              "en": "San Esteban",
+              "es": "San Esteban"
+            }
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "ES-CT-B",
+            "names": {
+              "en": "Barcelona",
+              "es": "Barcelona"
+            },
+            "rules": [
+              {
+                "id": "whit-monday",
+                "date": {
+                  "kind": "dateList",
+                  "dates": [
+                    "2011-06-13",
+                    "2012-05-28",
+                    "2013-05-20",
+                    "2014-06-09",
+                    "2015-06-01",
+                    "2016-05-16",
+                    "2017-06-05",
+                    "2018-05-21",
+                    "2019-06-10",
+                    "2020-06-01",
+                    "2021-05-24",
+                    "2022-06-06",
+                    "2023-06-05",
+                    "2024-05-20",
+                    "2025-06-09",
+                    "2026-05-25",
+                    "2027-05-17",
+                    "2028-06-05",
+                    "2029-05-21",
+                    "2030-06-10",
+                    "2031-06-02",
+                    "2032-05-17",
+                    "2033-06-06",
+                    "2034-05-29",
+                    "2035-05-14",
+                    "2036-06-02",
+                    "2037-05-25",
+                    "2038-06-14",
+                    "2039-05-30",
+                    "2040-05-21",
+                    "2041-06-10",
+                    "2042-05-26",
+                    "2043-05-18",
+                    "2044-06-06",
+                    "2045-05-29",
+                    "2046-05-14",
+                    "2047-06-03",
+                    "2048-05-25",
+                    "2049-06-07",
+                    "2050-05-30",
+                    "2051-05-22",
+                    "2052-06-10",
+                    "2053-05-26",
+                    "2054-05-18",
+                    "2055-06-07",
+                    "2056-05-22",
+                    "2057-06-11",
+                    "2058-06-03",
+                    "2059-05-19",
+                    "2060-06-07",
+                    "2061-05-30",
+                    "2062-05-15",
+                    "2063-06-04",
+                    "2064-05-26",
+                    "2065-05-18",
+                    "2066-05-31",
+                    "2067-05-23",
+                    "2068-06-11",
+                    "2069-06-03",
+                    "2070-05-19",
+                    "2071-06-08",
+                    "2072-05-30",
+                    "2073-05-15",
+                    "2074-06-04",
+                    "2075-05-27",
+                    "2076-06-08"
+                  ]
+                },
+                "type": "public",
+                "names": {
+                  "en": "Whit Monday",
+                  "de": "Pfingstmontag",
+                  "es": "Lunes de Pentecostés"
+                }
+              },
+              {
+                "id": "nuestra-senora-de-la-merced",
+                "date": {
+                  "kind": "fixed",
+                  "month": 9,
+                  "day": 24
+                },
+                "type": "public",
+                "shift": {
+                  "substituteOnly": false,
+                  "cases": [
+                    {
+                      "on": [
+                        "sunday"
+                      ],
+                      "direction": "next",
+                      "weekday": "monday"
+                    }
+                  ]
+                },
+                "names": {
+                  "en": "Nuestra Señora de la Merced",
+                  "es": "Nuestra Señora de la Merced"
+                }
+              },
+              {
+                "id": "santa-eulalia",
+                "date": {
+                  "kind": "oneOff",
+                  "date": "2016-02-12"
+                },
+                "type": "public",
+                "names": {
+                  "en": "Santa Eulalia",
+                  "es": "Santa Eulalia"
+                }
+              },
+              {
+                "id": "nuestra-senora-de-la-merced-traslado",
+                "date": {
+                  "kind": "oneOff",
+                  "date": "2022-09-26"
+                },
+                "type": "public",
+                "names": {
+                  "en": "Nuestra Señora de la Merced (traslado)",
+                  "es": "Nuestra Señora de la Merced (traslado)"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ES-EX",
+        "names": {
+          "en": "Extremadura",
+          "es": "Extremadura"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-asturias",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 8
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de Extremadura",
+              "es": "Día de Extremadura"
+            }
+          },
+          {
+            "id": "dia-de-asturias-2",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 8
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de Extremadura",
+              "es": "Día de Extremadura"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-GA",
+        "names": {
+          "en": "Galicia",
+          "es": "Galicia"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "public",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag",
+              "es": "San José"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-las-letras-gallegas",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 17
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de las Letras Gallegas",
+              "es": "Día de las Letras Gallegas"
+            }
+          },
+          {
+            "id": "dia-nacional-de-galicia",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 25
+            },
+            "type": "public",
+            "names": {
+              "en": "Día Nacional de Galicia",
+              "es": "Día Nacional de Galicia"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-IB",
+        "names": {
+          "en": "Balearic Islands",
+          "es": "Illes Balears"
+        },
+        "rules": [
+          {
+            "id": "dia-de-les-illes-balears",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de les Illes Balears",
+              "es": "Día de les Illes Balears"
+            }
+          },
+          {
+            "id": "dia-de-les-illes-balears-2",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de les Illes Balears (substitute day)",
+              "de": "Día de les Illes Balears (Ersatztag)",
+              "es": "Día de les Illes Balears (día sustituto)"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "san-esteban",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "observance",
+            "names": {
+              "en": "Sant Esteve",
+              "es": "Sant Esteve"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-MC",
+        "names": {
+          "en": "Murcia Region",
+          "es": "Murcia Region"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-03-19",
+                "2001-03-19",
+                "2002-03-19",
+                "2003-03-19",
+                "2004-03-19",
+                "2005-03-19",
+                "2006-03-19",
+                "2007-03-19",
+                "2008-03-19",
+                "2009-03-19",
+                "2010-03-19",
+                "2011-03-19",
+                "2012-03-19",
+                "2013-03-19",
+                "2014-03-19",
+                "2015-03-19",
+                "2016-03-19",
+                "2017-03-19",
+                "2018-03-19",
+                "2019-03-19",
+                "2020-03-19",
+                "2021-03-19",
+                "2023-03-19",
+                "2024-03-19",
+                "2025-03-19",
+                "2026-03-19",
+                "2027-03-19",
+                "2028-03-19",
+                "2029-03-19",
+                "2030-03-19",
+                "2031-03-19",
+                "2032-03-19",
+                "2033-03-19",
+                "2034-03-19",
+                "2035-03-19",
+                "2036-03-19",
+                "2037-03-19",
+                "2038-03-19",
+                "2039-03-19",
+                "2040-03-19",
+                "2041-03-19",
+                "2042-03-19",
+                "2043-03-19",
+                "2044-03-19",
+                "2045-03-19",
+                "2046-03-19",
+                "2047-03-19",
+                "2048-03-19",
+                "2049-03-19",
+                "2050-03-19",
+                "2051-03-19",
+                "2052-03-19",
+                "2053-03-19",
+                "2054-03-19",
+                "2055-03-19",
+                "2056-03-19",
+                "2057-03-19",
+                "2058-03-19",
+                "2059-03-19",
+                "2060-03-19",
+                "2061-03-19",
+                "2062-03-19",
+                "2063-03-19",
+                "2064-03-19",
+                "2065-03-19",
+                "2066-03-19",
+                "2067-03-19",
+                "2068-03-19",
+                "2069-03-19",
+                "2070-03-19",
+                "2071-03-19",
+                "2072-03-19",
+                "2073-03-19",
+                "2074-03-19",
+                "2075-03-19",
+                "2076-03-19"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag",
+              "es": "San José"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "labour-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Labour Day (substitute day)",
+              "de": "Tag der Arbeit (Ersatztag)",
+              "es": "Día del Trabajador (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-region-de-murcia",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-06-09",
+                "2001-06-09",
+                "2002-06-09",
+                "2003-06-09",
+                "2004-06-09",
+                "2005-06-09",
+                "2006-06-09",
+                "2007-06-09",
+                "2008-06-09",
+                "2009-06-09",
+                "2010-06-09",
+                "2011-06-09",
+                "2012-06-09",
+                "2013-06-09",
+                "2014-06-09",
+                "2015-06-09",
+                "2016-06-09",
+                "2017-06-09",
+                "2018-06-09",
+                "2019-06-10",
+                "2020-06-09",
+                "2021-06-09",
+                "2022-06-09",
+                "2023-06-09",
+                "2024-06-09",
+                "2025-06-09",
+                "2026-06-09",
+                "2027-06-09",
+                "2028-06-09",
+                "2029-06-09",
+                "2030-06-09",
+                "2031-06-09",
+                "2032-06-09",
+                "2033-06-09",
+                "2034-06-09",
+                "2035-06-09",
+                "2036-06-09",
+                "2037-06-09",
+                "2038-06-09",
+                "2039-06-09",
+                "2040-06-09",
+                "2041-06-09",
+                "2042-06-09",
+                "2043-06-09",
+                "2044-06-09",
+                "2045-06-09",
+                "2046-06-09",
+                "2047-06-09",
+                "2048-06-09",
+                "2049-06-09",
+                "2050-06-09",
+                "2051-06-09",
+                "2052-06-09",
+                "2053-06-09",
+                "2054-06-09",
+                "2055-06-09",
+                "2056-06-09",
+                "2057-06-09",
+                "2058-06-09",
+                "2059-06-09",
+                "2060-06-09",
+                "2061-06-09",
+                "2062-06-09",
+                "2063-06-09",
+                "2064-06-09",
+                "2065-06-09",
+                "2066-06-09",
+                "2067-06-09",
+                "2068-06-09",
+                "2069-06-09",
+                "2070-06-09",
+                "2071-06-09",
+                "2072-06-09",
+                "2073-06-09",
+                "2074-06-09",
+                "2075-06-09",
+                "2076-06-09"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de la Región de Murcia",
+              "es": "Día de la Región de Murcia"
+            }
+          },
+          {
+            "id": "epiphany-3",
+            "date": {
+              "kind": "oneOff",
+              "date": "2019-01-07"
+            },
+            "type": "public",
+            "names": {
+              "en": "Epiphany",
+              "de": "Heilige Drei Könige",
+              "es": "Día de los Reyes Magos"
+            }
+          },
+          {
+            "id": "new-years-day-3",
+            "date": {
+              "kind": "oneOff",
+              "date": "2023-01-02"
+            },
+            "type": "public",
+            "names": {
+              "en": "New Year’s Day",
+              "de": "Neujahr",
+              "es": "Año Nuevo"
+            }
+          },
+          {
+            "id": "immaculate-conception-4",
+            "date": {
+              "kind": "oneOff",
+              "date": "2024-12-09"
+            },
+            "type": "public",
+            "names": {
+              "en": "Immaculate Conception",
+              "de": "Mariä Empfängnis",
+              "es": "La inmaculada concepción"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-MD",
+        "names": {
+          "en": "Comunidad de Madrid",
+          "es": "Comunidad de Madrid"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "dia-de-la-comunidad-de-madrid",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 2
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": false,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Comunidad de Madrid",
+              "es": "Día de la Comunidad de Madrid"
+            }
+          },
+          {
+            "id": "dia-de-la-comunidad-de-madrid-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 2
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Comunidad de Madrid (substitute day)",
+              "de": "Día de la Comunidad de Madrid (Ersatztag)",
+              "es": "Día de la Comunidad de Madrid (día sustituto)"
+            }
+          },
+          {
+            "id": "san-isidro-labrador",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 16
+            },
+            "type": "observance",
+            "names": {
+              "en": "San Isidro Labrador",
+              "es": "San Isidro Labrador"
+            }
+          },
+          {
+            "id": "nuestra-senora-de-la-almudena",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 9
+            },
+            "type": "observance",
+            "shift": {
+              "substituteOnly": false,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Nuestra Señora de la Almudena",
+              "es": "Nuestra Señora de la Almudena"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-ML",
+        "names": {
+          "en": "Ciudad de Melilla",
+          "es": "Ciudad de Melilla"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "end-of-ramadan-eid-al-fitr",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-01-08",
+                "2000-12-27",
+                "2001-12-16",
+                "2002-12-05",
+                "2003-11-25",
+                "2004-11-14",
+                "2005-11-03",
+                "2006-10-23",
+                "2007-10-13",
+                "2008-10-01",
+                "2009-09-20",
+                "2010-09-10",
+                "2011-08-30",
+                "2012-08-19",
+                "2013-08-08",
+                "2014-07-28",
+                "2015-07-17",
+                "2016-07-06",
+                "2017-06-25",
+                "2018-06-15",
+                "2019-06-04",
+                "2020-05-24",
+                "2021-05-13",
+                "2022-05-02",
+                "2023-04-21",
+                "2024-04-10",
+                "2025-03-30",
+                "2026-03-20",
+                "2027-03-09",
+                "2028-02-26",
+                "2029-02-14",
+                "2030-02-04",
+                "2031-01-24",
+                "2032-01-14",
+                "2033-01-02",
+                "2033-12-23",
+                "2034-12-12",
+                "2035-12-01",
+                "2036-11-19",
+                "2037-11-08",
+                "2038-10-29",
+                "2039-10-19",
+                "2040-10-07",
+                "2041-09-26",
+                "2042-09-15",
+                "2043-09-04",
+                "2044-08-24",
+                "2045-08-14",
+                "2046-08-03",
+                "2047-07-24",
+                "2048-07-12",
+                "2049-07-01",
+                "2050-06-20",
+                "2051-06-10",
+                "2052-05-29",
+                "2053-05-19",
+                "2054-05-09",
+                "2055-04-28",
+                "2056-04-16",
+                "2057-04-05",
+                "2058-03-25",
+                "2059-03-15",
+                "2060-03-04",
+                "2061-02-21",
+                "2062-02-10",
+                "2063-01-31",
+                "2064-01-20",
+                "2065-01-08",
+                "2065-12-28",
+                "2066-12-18",
+                "2067-12-08",
+                "2068-11-26",
+                "2069-11-15",
+                "2070-11-04",
+                "2071-10-24",
+                "2072-10-13",
+                "2073-10-02",
+                "2074-09-22",
+                "2075-09-11",
+                "2076-08-30"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "End of Ramadan (Eid al-Fitr)",
+              "de": "Zuckerfest",
+              "es": "Fiesta del Eid Fitr"
+            }
+          },
+          {
+            "id": "feast-of-the-sacrifice-eid-al-adha",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-03-16",
+                "2001-03-05",
+                "2002-02-22",
+                "2003-02-11",
+                "2004-02-01",
+                "2005-01-21",
+                "2006-01-10",
+                "2006-12-31",
+                "2007-12-20",
+                "2008-12-08",
+                "2009-11-27",
+                "2010-11-16",
+                "2011-11-06",
+                "2012-10-26",
+                "2013-10-15",
+                "2014-10-04",
+                "2015-09-23",
+                "2016-09-11",
+                "2017-09-01",
+                "2018-08-21",
+                "2019-08-11",
+                "2020-07-31",
+                "2021-07-20",
+                "2022-07-09",
+                "2023-06-28",
+                "2024-06-16",
+                "2025-06-06",
+                "2026-05-27",
+                "2027-05-16",
+                "2028-05-05",
+                "2029-04-24",
+                "2030-04-13",
+                "2031-04-02",
+                "2032-03-22",
+                "2033-03-11",
+                "2034-03-01",
+                "2035-02-18",
+                "2036-02-07",
+                "2037-01-26",
+                "2038-01-16",
+                "2039-01-05",
+                "2039-12-26",
+                "2040-12-14",
+                "2041-12-04",
+                "2042-11-23",
+                "2043-11-12",
+                "2044-10-31",
+                "2045-10-21",
+                "2046-10-10",
+                "2047-09-30",
+                "2048-09-19",
+                "2049-09-08",
+                "2050-08-28",
+                "2051-08-17",
+                "2052-08-05",
+                "2053-07-26",
+                "2054-07-15",
+                "2055-07-05",
+                "2056-06-23",
+                "2057-06-12",
+                "2058-06-01",
+                "2059-05-22",
+                "2060-05-10",
+                "2061-04-30",
+                "2062-04-20",
+                "2063-04-09",
+                "2064-03-28",
+                "2065-03-17",
+                "2066-03-06",
+                "2067-02-24",
+                "2068-02-13",
+                "2069-02-02",
+                "2070-01-22",
+                "2071-01-11",
+                "2071-12-31",
+                "2072-12-20",
+                "2073-12-09",
+                "2074-11-29",
+                "2075-11-18",
+                "2076-11-07"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Feast of the Sacrifice (Eid al-Adha)",
+              "de": "Opferfest",
+              "es": "Fiesta del Sacrificio-Aid Al Adha"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-NC",
+        "names": {
+          "en": "Navarra Chartered Community",
+          "es": "Comunidad Foral de Navarra"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "public",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag",
+              "es": "San José"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "all-saints-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "All Saints’ Day (substitute day)",
+              "de": "Allerheiligen (Ersatztag)",
+              "es": "Todos los Santos (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-PV",
+        "names": {
+          "en": "Basque Country",
+          "es": "País Vasco"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "public",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag",
+              "es": "San José"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "dia-nacional-de-galicia",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 25
+            },
+            "type": "public",
+            "names": {
+              "en": "Santiago Apóstol",
+              "es": "Santiago Apóstol"
+            }
+          },
+          {
+            "id": "v-centenario-vuelta-al-mundo",
+            "date": {
+              "kind": "oneOff",
+              "date": "2022-09-06"
+            },
+            "type": "public",
+            "names": {
+              "en": "V Centenario Vuelta al Mundo",
+              "es": "V Centenario Vuelta al Mundo"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-RI",
+        "names": {
+          "en": "La Rioja",
+          "es": "La Rioja"
+        },
+        "rules": [
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "dia-de-la-region-de-murcia",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 9
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de La Rioja",
+              "es": "Día de La Rioja"
+            }
+          },
+          {
+            "id": "dia-de-la-constitucion-espanola-2",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 6
+            },
+            "type": "public",
+            "shift": {
+              "substituteOnly": true,
+              "cases": [
+                {
+                  "on": [
+                    "sunday"
+                  ],
+                  "direction": "next",
+                  "weekday": "monday"
+                }
+              ]
+            },
+            "names": {
+              "en": "Día de la Constitución Española (substitute day)",
+              "de": "Día de la Constitución Española (Ersatztag)",
+              "es": "Día de la Constitución Española (día sustituto)"
+            }
+          }
+        ]
+      },
+      {
+        "code": "ES-VC",
+        "names": {
+          "en": "Valencian Community",
+          "es": "Comunitat Valenciana"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "public",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag",
+              "es": "San José"
+            }
+          },
+          {
+            "id": "easter-monday-4",
+            "date": {
+              "kind": "easter",
+              "offset": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Monday",
+              "de": "Ostermontag",
+              "es": "Lunes de Pascua"
+            }
+          },
+          {
+            "id": "san-juan",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-06-24",
+                "2001-06-24",
+                "2002-06-24",
+                "2003-06-24",
+                "2004-06-24",
+                "2005-06-24",
+                "2006-06-24",
+                "2007-06-24",
+                "2008-06-24",
+                "2009-06-24",
+                "2010-06-24",
+                "2011-06-24",
+                "2012-06-24",
+                "2013-06-24",
+                "2014-06-24",
+                "2015-06-24",
+                "2016-06-24",
+                "2017-06-24",
+                "2018-06-24",
+                "2019-06-24",
+                "2020-06-24",
+                "2021-06-24",
+                "2022-06-24",
+                "2023-06-24",
+                "2024-06-24",
+                "2025-06-24",
+                "2026-06-24",
+                "2028-06-24",
+                "2029-06-24",
+                "2030-06-24",
+                "2031-06-24",
+                "2032-06-24",
+                "2033-06-24",
+                "2034-06-24",
+                "2035-06-24",
+                "2036-06-24",
+                "2037-06-24",
+                "2038-06-24",
+                "2039-06-24",
+                "2040-06-24",
+                "2041-06-24",
+                "2042-06-24",
+                "2043-06-24",
+                "2044-06-24",
+                "2045-06-24",
+                "2046-06-24",
+                "2047-06-24",
+                "2048-06-24",
+                "2049-06-24",
+                "2050-06-24",
+                "2051-06-24",
+                "2052-06-24",
+                "2053-06-24",
+                "2054-06-24",
+                "2055-06-24",
+                "2056-06-24",
+                "2057-06-24",
+                "2058-06-24",
+                "2059-06-24",
+                "2060-06-24",
+                "2061-06-24",
+                "2062-06-24",
+                "2063-06-24",
+                "2064-06-24",
+                "2065-06-24",
+                "2066-06-24",
+                "2067-06-24",
+                "2068-06-24",
+                "2069-06-24",
+                "2070-06-24",
+                "2071-06-24",
+                "2072-06-24",
+                "2073-06-24",
+                "2074-06-24",
+                "2075-06-24",
+                "2076-06-24"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "San Juan",
+              "es": "San Juan"
+            }
+          },
+          {
+            "id": "dia-de-la-comunitat-valenciana",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 9
+            },
+            "type": "public",
+            "names": {
+              "en": "Día de la Comunitat Valenciana",
+              "es": "Día de la Comunitat Valenciana"
+            }
+          },
+          {
+            "id": "christmas-day-2",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2005-12-26",
+                "2011-12-26",
+                "2016-12-26",
+                "2033-12-26",
+                "2039-12-26",
+                "2044-12-26",
+                "2050-12-26",
+                "2061-12-26",
+                "2067-12-26",
+                "2072-12-26"
+              ]
+            },
+            "type": "public",
+            "names": {
+              "en": "Christmas Day (substitute day)",
+              "de": "Weihnachten (Ersatztag)",
+              "es": "Navidad (día sustituto)"
+            }
+          },
+          {
+            "id": "maundy-thursday-2",
+            "date": {
+              "kind": "oneOff",
+              "date": "2022-04-14"
+            },
+            "type": "public",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag",
+              "es": "Jueves Santo"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
