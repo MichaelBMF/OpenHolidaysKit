@@ -1,0 +1,1541 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "DE",
+    "names": {
+      "en": "Germany",
+      "de": "Deutschland"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "valentines-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Valentine’s Day",
+          "de": "Valentinstag"
+        }
+      },
+      {
+        "id": "womens-carnival-day",
+        "date": {
+          "kind": "easter",
+          "offset": -52
+        },
+        "type": "observance",
+        "names": {
+          "en": "Women’s Carnival Day",
+          "de": "Weiberfastnacht"
+        }
+      },
+      {
+        "id": "shrove-monday",
+        "date": {
+          "kind": "easter",
+          "offset": -48
+        },
+        "type": "observance",
+        "names": {
+          "en": "Shrove Monday",
+          "de": "Rosenmontag"
+        }
+      },
+      {
+        "id": "shrove-tuesday",
+        "date": {
+          "kind": "easter",
+          "offset": -47
+        },
+        "type": "observance",
+        "names": {
+          "en": "Shrove Tuesday",
+          "de": "Faschingsdienstag"
+        }
+      },
+      {
+        "id": "ash-wednesday",
+        "date": {
+          "kind": "easter",
+          "offset": -46
+        },
+        "type": "observance",
+        "names": {
+          "en": "Ash Wednesday",
+          "de": "Aschermittwoch"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "observance",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Maifeiertag"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag"
+        }
+      },
+      {
+        "id": "national-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 3
+        },
+        "type": "public",
+        "names": {
+          "en": "National Holiday",
+          "de": "Tag der Deutschen Einheit"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen"
+        }
+      },
+      {
+        "id": "all-souls-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Souls’ Day",
+          "de": "Allerseelen"
+        }
+      },
+      {
+        "id": "saint-martin",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 11
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Martin",
+          "de": "Sankt Martin (Faschingsbeginn)"
+        }
+      },
+      {
+        "id": "day-of-prayer-and-repentance",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "wednesday",
+          "direction": "before",
+          "nth": 1,
+          "month": 11,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of Prayer and Repentance",
+          "de": "Buß- und Bettag"
+        }
+      },
+      {
+        "id": "memorial-day",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-11-19",
+            "2001-11-18",
+            "2002-11-17",
+            "2003-11-16",
+            "2004-11-14",
+            "2005-11-13",
+            "2006-11-19",
+            "2007-11-18",
+            "2008-11-16",
+            "2009-11-15",
+            "2010-11-14",
+            "2011-11-13",
+            "2012-11-18",
+            "2013-11-17",
+            "2014-11-16",
+            "2015-11-15",
+            "2016-11-13",
+            "2017-11-19",
+            "2018-11-18",
+            "2019-11-17",
+            "2020-11-15",
+            "2021-11-14",
+            "2022-11-13",
+            "2023-11-19",
+            "2024-11-17",
+            "2025-11-16",
+            "2026-11-15",
+            "2027-11-14",
+            "2028-11-19",
+            "2029-11-18",
+            "2030-11-17",
+            "2031-11-16",
+            "2032-11-14",
+            "2033-11-13",
+            "2034-11-19",
+            "2035-11-18",
+            "2036-11-16",
+            "2037-11-15",
+            "2038-11-14",
+            "2039-11-13",
+            "2040-11-18",
+            "2041-11-17",
+            "2042-11-16",
+            "2043-11-15",
+            "2044-11-13",
+            "2045-11-19",
+            "2046-11-18",
+            "2047-11-17",
+            "2048-11-15",
+            "2049-11-14",
+            "2050-11-13",
+            "2051-11-19",
+            "2052-11-17",
+            "2053-11-16",
+            "2054-11-15",
+            "2055-11-14",
+            "2056-11-19",
+            "2057-11-18",
+            "2058-11-17",
+            "2059-11-16",
+            "2060-11-14",
+            "2061-11-13",
+            "2062-11-19",
+            "2063-11-18",
+            "2064-11-16",
+            "2065-11-15",
+            "2066-11-14",
+            "2067-11-13",
+            "2068-11-18",
+            "2069-11-17",
+            "2070-11-16",
+            "2071-11-15",
+            "2072-11-13",
+            "2073-11-19",
+            "2074-11-18",
+            "2075-11-17",
+            "2076-11-15",
+            "2077-11-14",
+            "2078-11-13",
+            "2079-11-19",
+            "2080-11-17",
+            "2081-11-16",
+            "2082-11-15",
+            "2083-11-14",
+            "2084-11-19",
+            "2085-11-18",
+            "2086-11-17",
+            "2087-11-16",
+            "2088-11-14",
+            "2089-11-13",
+            "2090-11-19",
+            "2091-11-18",
+            "2092-11-16",
+            "2093-11-15",
+            "2094-11-14",
+            "2095-11-13",
+            "2096-11-18",
+            "2097-11-17",
+            "2098-11-16",
+            "2099-11-15"
+          ]
+        },
+        "type": "observance",
+        "names": {
+          "en": "Memorial Day",
+          "de": "Volkstrauertag"
+        }
+      },
+      {
+        "id": "totensonntag",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 5,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "Totensonntag",
+          "de": "Totensonntag"
+        }
+      },
+      {
+        "id": "1-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 4,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "1. Advent",
+          "de": "1. Advent"
+        }
+      },
+      {
+        "id": "2-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 3,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "2. Advent",
+          "de": "2. Advent"
+        }
+      },
+      {
+        "id": "3-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 2,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "3. Advent",
+          "de": "3. Advent"
+        }
+      },
+      {
+        "id": "4-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 1,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "4. Advent",
+          "de": "4. Advent"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "1. Weihnachtstag"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "bank",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester"
+        }
+      },
+      {
+        "id": "reformation-day",
+        "date": {
+          "kind": "oneOff",
+          "date": "2017-10-31"
+        },
+        "type": "public",
+        "names": {
+          "en": "Reformation Day",
+          "de": "Reformationstag"
+        }
+      }
+    ],
+    "languages": [
+      "de"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "DE-BB",
+        "names": {
+          "en": "Brandenburg",
+          "de": "Brandenburg"
+        },
+        "rules": [
+          {
+            "id": "easter-sunday",
+            "date": {
+              "kind": "easter",
+              "offset": 0
+            },
+            "type": "public",
+            "names": {
+              "en": "Easter Sunday",
+              "de": "Ostersonntag"
+            }
+          },
+          {
+            "id": "pentecost",
+            "date": {
+              "kind": "easter",
+              "offset": 49
+            },
+            "type": "public",
+            "names": {
+              "en": "Pentecost",
+              "de": "Pfingstsonntag"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "reformation-day",
+            "removed": true
+          }
+        ]
+      },
+      {
+        "code": "DE-BE",
+        "names": {
+          "en": "Berlin",
+          "de": "Berlin"
+        },
+        "rules": [
+          {
+            "id": "international-womens-day",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 8
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2019
+              }
+            ],
+            "names": {
+              "en": "International Women’s Day",
+              "de": "Internationaler Frauentag"
+            }
+          },
+          {
+            "id": "easter-sunday",
+            "date": {
+              "kind": "easter",
+              "offset": 0
+            },
+            "type": "observance",
+            "names": {
+              "en": "Easter Sunday",
+              "de": "Ostersonntag"
+            }
+          },
+          {
+            "id": "pentecost",
+            "date": {
+              "kind": "easter",
+              "offset": 49
+            },
+            "type": "observance",
+            "names": {
+              "en": "Pentecost",
+              "de": "Pfingstsonntag"
+            }
+          },
+          {
+            "id": "liberation-day-75th-anniversary",
+            "date": {
+              "kind": "oneOff",
+              "date": "2020-05-08"
+            },
+            "type": "public",
+            "names": {
+              "en": "Liberation Day (75th Anniversary)",
+              "de": "Tag der Befreiung (75. Jahrestag)"
+            }
+          },
+          {
+            "id": "liberation-day-80th-anniversary",
+            "date": {
+              "kind": "oneOff",
+              "date": "2025-05-08"
+            },
+            "type": "public",
+            "names": {
+              "en": "Liberation Day (80th Anniversary)",
+              "de": "Tag der Befreiung (80. Jahrestag)"
+            }
+          },
+          {
+            "id": "75th-anniversary-of-the-gdr-uprising",
+            "date": {
+              "kind": "oneOff",
+              "date": "2028-06-17"
+            },
+            "type": "public",
+            "names": {
+              "en": "75th anniversary of the GDR uprising",
+              "de": "75-jähriges Jubiläum des Volksaufstands in der DDR"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-BW",
+        "names": {
+          "en": "Baden-Württemberg",
+          "de": "Baden-Württemberg"
+        },
+        "rules": [
+          {
+            "id": "epiphany",
+            "date": {
+              "kind": "fixed",
+              "month": 1,
+              "day": 6
+            },
+            "type": "public",
+            "names": {
+              "en": "Epiphany",
+              "de": "Heilige Drei Könige"
+            }
+          },
+          {
+            "id": "maundy-thursday",
+            "date": {
+              "kind": "easter",
+              "offset": -3
+            },
+            "type": "school",
+            "names": {
+              "en": "Maundy Thursday",
+              "de": "Gründonnerstag"
+            }
+          },
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "dateList",
+              "dates": [
+                "2000-10-31",
+                "2001-10-31",
+                "2002-10-31",
+                "2003-10-31",
+                "2004-10-31",
+                "2005-10-31",
+                "2006-10-31",
+                "2007-10-31",
+                "2008-10-31",
+                "2009-10-31",
+                "2010-10-31",
+                "2011-10-31",
+                "2012-10-31",
+                "2013-10-31",
+                "2014-10-31",
+                "2015-10-31",
+                "2016-10-31",
+                "2018-10-31",
+                "2019-10-31",
+                "2020-10-31",
+                "2021-10-31",
+                "2022-10-31",
+                "2023-10-31",
+                "2024-10-31",
+                "2025-10-31",
+                "2026-10-31",
+                "2027-10-31",
+                "2028-10-31",
+                "2029-10-31",
+                "2030-10-31",
+                "2031-10-31",
+                "2032-10-31",
+                "2033-10-31",
+                "2034-10-31",
+                "2035-10-31",
+                "2036-10-31",
+                "2037-10-31",
+                "2038-10-31",
+                "2039-10-31",
+                "2040-10-31",
+                "2041-10-31",
+                "2042-10-31",
+                "2043-10-31",
+                "2044-10-31",
+                "2045-10-31",
+                "2046-10-31",
+                "2047-10-31",
+                "2048-10-31",
+                "2049-10-31",
+                "2050-10-31",
+                "2051-10-31",
+                "2052-10-31",
+                "2053-10-31",
+                "2054-10-31",
+                "2055-10-31",
+                "2056-10-31",
+                "2057-10-31",
+                "2058-10-31",
+                "2059-10-31",
+                "2060-10-31",
+                "2061-10-31",
+                "2062-10-31",
+                "2063-10-31",
+                "2064-10-31",
+                "2065-10-31",
+                "2066-10-31",
+                "2067-10-31",
+                "2068-10-31",
+                "2069-10-31",
+                "2070-10-31",
+                "2071-10-31",
+                "2072-10-31",
+                "2073-10-31",
+                "2074-10-31",
+                "2075-10-31",
+                "2076-10-31",
+                "2077-10-31",
+                "2078-10-31",
+                "2079-10-31",
+                "2080-10-31",
+                "2081-10-31",
+                "2082-10-31",
+                "2083-10-31",
+                "2084-10-31",
+                "2085-10-31",
+                "2086-10-31",
+                "2087-10-31",
+                "2088-10-31",
+                "2089-10-31",
+                "2090-10-31",
+                "2091-10-31",
+                "2092-10-31",
+                "2093-10-31",
+                "2094-10-31",
+                "2095-10-31",
+                "2096-10-31",
+                "2097-10-31",
+                "2098-10-31",
+                "2099-10-31"
+              ]
+            },
+            "type": "school",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "all-saints-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "All Saints’ Day",
+              "de": "Allerheiligen"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-BY",
+        "names": {
+          "en": "Bayern",
+          "de": "Bayern"
+        },
+        "rules": [
+          {
+            "id": "epiphany",
+            "date": {
+              "kind": "fixed",
+              "month": 1,
+              "day": 6
+            },
+            "type": "public",
+            "names": {
+              "en": "Epiphany",
+              "de": "Heilige Drei Könige"
+            }
+          },
+          {
+            "id": "candlemas",
+            "date": {
+              "kind": "fixed",
+              "month": 2,
+              "day": 2
+            },
+            "type": "observance",
+            "names": {
+              "en": "Candlemas",
+              "de": "Lichtmess"
+            }
+          },
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "assumption",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "observance",
+            "names": {
+              "en": "Assumption",
+              "de": "Mariä Himmelfahrt"
+            }
+          },
+          {
+            "id": "all-saints-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "All Saints’ Day",
+              "de": "Allerheiligen"
+            }
+          },
+          {
+            "id": "day-of-prayer-and-repentance",
+            "date": {
+              "kind": "weekdayRelative",
+              "weekday": "wednesday",
+              "direction": "before",
+              "nth": 1,
+              "month": 11,
+              "day": 23
+            },
+            "type": "school",
+            "names": {
+              "en": "Day of Prayer and Repentance",
+              "de": "Buß- und Bettag"
+            }
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "DE-BY-A",
+            "names": {
+              "en": "Stadt Augsburg",
+              "de": "Stadt Augsburg"
+            },
+            "rules": [
+              {
+                "id": "assumption",
+                "date": {
+                  "kind": "fixed",
+                  "month": 8,
+                  "day": 15
+                },
+                "type": "public",
+                "names": {
+                  "en": "Assumption",
+                  "de": "Mariä Himmelfahrt"
+                }
+              },
+              {
+                "id": "augsburg-peace-festival",
+                "date": {
+                  "kind": "fixed",
+                  "month": 8,
+                  "day": 8
+                },
+                "type": "public",
+                "names": {
+                  "en": "Augsburg Peace Festival",
+                  "de": "Augsburger Friedensfest"
+                }
+              }
+            ]
+          },
+          {
+            "code": "DE-BY-KATH",
+            "names": {
+              "en": "Predominantly catholic communities",
+              "de": "Überwiegend katholische Gemeinden"
+            },
+            "rules": [
+              {
+                "id": "assumption",
+                "date": {
+                  "kind": "fixed",
+                  "month": 8,
+                  "day": 15
+                },
+                "type": "public",
+                "names": {
+                  "en": "Assumption",
+                  "de": "Mariä Himmelfahrt"
+                }
+              }
+            ]
+          },
+          {
+            "code": "DE-BY-EVANG",
+            "names": {
+              "en": "Predominantly protestant communities",
+              "de": "Überwiegend evangelische Gemeinden"
+            },
+            "rules": [
+              {
+                "id": "assumption",
+                "date": {
+                  "kind": "fixed",
+                  "month": 8,
+                  "day": 15
+                },
+                "type": "school",
+                "names": {
+                  "en": "Assumption",
+                  "de": "Mariä Himmelfahrt"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "DE-HB",
+        "names": {
+          "en": "Hansestadt Bremen",
+          "de": "Hansestadt Bremen"
+        },
+        "rules": [
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2018
+              }
+            ],
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-HE",
+        "names": {
+          "en": "Hessen",
+          "de": "Hessen"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-HH",
+        "names": {
+          "en": "Hansestadt Hamburg",
+          "de": "Hansestadt Hamburg"
+        },
+        "rules": [
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2018
+              }
+            ],
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-MV",
+        "names": {
+          "en": "Mecklenburg-Vorpommern",
+          "de": "Mecklenburg-Vorpommern"
+        },
+        "rules": [
+          {
+            "id": "international-womens-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 8
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2023
+              }
+            ],
+            "names": {
+              "en": "International Women’s Day",
+              "de": "Internationaler Frauentag"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "reformation-day",
+            "removed": true
+          }
+        ]
+      },
+      {
+        "code": "DE-NI",
+        "names": {
+          "en": "Niedersachsen",
+          "de": "Niedersachsen"
+        },
+        "rules": [
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2018
+              }
+            ],
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-NW",
+        "names": {
+          "en": "Nordrhein-Westfalen",
+          "de": "Nordrhein-Westfalen"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "all-saints-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "All Saints’ Day",
+              "de": "Allerheiligen"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-RP",
+        "names": {
+          "en": "Rheinland-Pfalz",
+          "de": "Rheinland-Pfalz"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "all-saints-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "All Saints’ Day",
+              "de": "Allerheiligen"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-SH",
+        "names": {
+          "en": "Schleswig-Holstein",
+          "de": "Schleswig-Holstein"
+        },
+        "rules": [
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2018
+              }
+            ],
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-SL",
+        "names": {
+          "en": "Saarland",
+          "de": "Saarland"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "public",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "assumption",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 15
+            },
+            "type": "public",
+            "names": {
+              "en": "Assumption",
+              "de": "Mariä Himmelfahrt"
+            }
+          },
+          {
+            "id": "all-saints-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 1
+            },
+            "type": "public",
+            "names": {
+              "en": "All Saints’ Day",
+              "de": "Allerheiligen"
+            }
+          }
+        ]
+      },
+      {
+        "code": "DE-SN",
+        "names": {
+          "en": "Sachsen",
+          "de": "Sachsen"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "observance",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "day-of-prayer-and-repentance",
+            "date": {
+              "kind": "weekdayRelative",
+              "weekday": "wednesday",
+              "direction": "before",
+              "nth": 1,
+              "month": 11,
+              "day": 23
+            },
+            "type": "public",
+            "names": {
+              "en": "Day of Prayer and Repentance",
+              "de": "Buß- und Bettag"
+            }
+          },
+          {
+            "id": "reformation-day",
+            "removed": true
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "DE-SN-BZ",
+            "names": {
+              "en": "Landkreis Bautzen",
+              "de": "Landkreis Bautzen"
+            },
+            "rules": [
+              {
+                "id": "corpus-christi",
+                "date": {
+                  "kind": "easter",
+                  "offset": 60
+                },
+                "type": "public",
+                "names": {
+                  "en": "Corpus Christi",
+                  "de": "Fronleichnam"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "DE-ST",
+        "names": {
+          "en": "Sachsen-Anhalt",
+          "de": "Sachsen-Anhalt"
+        },
+        "rules": [
+          {
+            "id": "epiphany",
+            "date": {
+              "kind": "fixed",
+              "month": 1,
+              "day": 6
+            },
+            "type": "public",
+            "names": {
+              "en": "Epiphany",
+              "de": "Heilige Drei Könige"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "reformation-day",
+            "removed": true
+          }
+        ]
+      },
+      {
+        "code": "DE-TH",
+        "names": {
+          "en": "Thüringen",
+          "de": "Thüringen"
+        },
+        "rules": [
+          {
+            "id": "corpus-christi",
+            "date": {
+              "kind": "easter",
+              "offset": 60
+            },
+            "type": "observance",
+            "names": {
+              "en": "Corpus Christi",
+              "de": "Fronleichnam"
+            }
+          },
+          {
+            "id": "international-childrens-day",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 20
+            },
+            "type": "public",
+            "active": [
+              {
+                "from": 2019
+              }
+            ],
+            "names": {
+              "en": "International Children’s Day",
+              "de": "Weltkindertag"
+            }
+          },
+          {
+            "id": "reformation-day-2",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day",
+              "de": "Reformationstag"
+            }
+          },
+          {
+            "id": "reformation-day",
+            "removed": true
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "DE-TH-EIC",
+            "names": {
+              "en": "Landkreis Eichfeld",
+              "de": "Landkreis Eichfeld"
+            },
+            "rules": [
+              {
+                "id": "corpus-christi",
+                "date": {
+                  "kind": "easter",
+                  "offset": 60
+                },
+                "type": "public",
+                "names": {
+                  "en": "Corpus Christi",
+                  "de": "Fronleichnam"
+                }
+              }
+            ]
+          },
+          {
+            "code": "DE-TH-UH",
+            "names": {
+              "en": "Unstrut-Hainich-Kreis",
+              "de": "Unstrut-Hainich-Kreis"
+            },
+            "rules": [
+              {
+                "id": "corpus-christi",
+                "date": {
+                  "kind": "easter",
+                  "offset": 60
+                },
+                "type": "public",
+                "names": {
+                  "en": "Corpus Christi",
+                  "de": "Fronleichnam"
+                }
+              }
+            ]
+          },
+          {
+            "code": "DE-TH-WAK",
+            "names": {
+              "en": "Wartburgkreis",
+              "de": "Wartburgkreis"
+            },
+            "rules": [
+              {
+                "id": "corpus-christi",
+                "date": {
+                  "kind": "easter",
+                  "offset": 60
+                },
+                "type": "public",
+                "names": {
+                  "en": "Corpus Christi",
+                  "de": "Fronleichnam"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

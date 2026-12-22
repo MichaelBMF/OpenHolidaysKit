@@ -65,7 +65,7 @@ python3 tools/generate-fixtures/generate.py tests/fixtures/valid/ZZ.json data/co
 
 - **Import parity** (CI-gated): the importer's own check that the generated data reproduces
   `date-holidays` for every profile and every year 2000–2099 (see date-holidays-sync.md).
-- **Law check** (manual, per data pull request): `tests/law/<COUNTRY>/` holds hand-written
+- **Law check** (CI-gated): `tests/law/<COUNTRY>/` holds hand-written
   expectations taken directly from the holiday laws, for the public holidays of selected profiles
   and years (V1: all German states and sub-regions, 2017–2035), with the legal source per entry.
   A test compares them with the bundled data. A deviation is a data bug (fixed upstream in

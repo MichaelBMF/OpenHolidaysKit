@@ -39,6 +39,7 @@ jobs:
           npm run import -- --date "$(date -u +%F)"
           npm run golden
           npm test
+          ../sync-resources.sh
       - uses: peter-evans/create-pull-request@v7
         with:
           branch: chore/sync-date-holidays
@@ -48,6 +49,7 @@ jobs:
           add-paths: |
             tools/import-date-holidays/package*.json
             data/core
+            swift/Sources/OpenHolidaysKit/Resources/data
             data/generated
             data/sources/date-holidays
             tests/golden

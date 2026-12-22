@@ -7,8 +7,8 @@ implementations for Swift and Kotlin.
 ## Status
 
 The [Swift 6 engine](swift/README.md) implements the [V1 specifications](specs/) and accepts
-injected country files. Bundled data for 55 countries in Europe and North America is pending
-the separate `date-holidays` import (CC BY-SA 4.0). See the [compatibility matrix](specs/compatibility.md).
+injected country files. It bundles data for 55 countries in Europe and North America, imported
+from `date-holidays` (CC BY-SA 4.0). See the [compatibility matrix](specs/compatibility.md).
 Kotlin follows later.
 
 ## Goals

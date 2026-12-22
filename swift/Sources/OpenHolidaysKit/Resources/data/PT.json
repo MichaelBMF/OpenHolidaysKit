@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "PT",
+    "names": {
+      "en": "Portugal",
+      "pt": "Portugal"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "pt": "Ano Novo"
+        }
+      },
+      {
+        "id": "shrove-tuesday",
+        "date": {
+          "kind": "easter",
+          "offset": -47
+        },
+        "type": "observance",
+        "names": {
+          "en": "Shrove Tuesday",
+          "de": "Faschingsdienstag",
+          "pt": "Carnaval"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "pt": "Sexta-Feira Santa"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "pt": "Páscoa"
+        }
+      },
+      {
+        "id": "liberty-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Liberty Day",
+          "pt": "Dia da Liberdade"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "pt": "Dia do trabalhador"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "pt": "Dia das Mães"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "pt": "Corpo de Deus"
+        }
+      },
+      {
+        "id": "portugal-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 10
+        },
+        "type": "public",
+        "names": {
+          "en": "Portugal Day",
+          "pt": "Dia de Portugal"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "pt": "Assunção de Maria"
+        }
+      },
+      {
+        "id": "implantacao-da-republica",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "Implantação da República",
+          "pt": "Implantação da República"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "pt": "Todos os santos"
+        }
+      },
+      {
+        "id": "restauracao-da-independencia",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Restauração da Independência",
+          "pt": "Restauração da Independência"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "pt": "Imaculada Conceição"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "observance",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "pt": "Noite de Natal"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "pt": "Natal"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "observance",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "pt": "Véspera de Ano Novo"
+        }
+      }
+    ],
+    "languages": [
+      "pt"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

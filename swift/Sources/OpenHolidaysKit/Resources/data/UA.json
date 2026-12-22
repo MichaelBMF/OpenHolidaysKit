@@ -1,0 +1,937 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "UA",
+    "names": {
+      "en": "Ukraine",
+      "uk": "Україна"
+    },
+    "rules": [
+      {
+        "id": "new-year",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year",
+          "de": "Neujahr",
+          "uk": "Новий Рік"
+        }
+      },
+      {
+        "id": "new-year-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
+        },
+        "names": {
+          "en": "New Year (substitute day)",
+          "de": "Neujahr (Ersatztag)",
+          "uk": "Новий Рік (замінити день)"
+        }
+      },
+      {
+        "id": "new-year-2",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 2
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year",
+          "de": "Neujahr",
+          "uk": "Новий Рік"
+        }
+      },
+      {
+        "id": "new-year-2-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 2
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "New Year (substitute day)",
+          "de": "Neujahr (Ersatztag)",
+          "uk": "Новий Рік (замінити день)"
+        }
+      },
+      {
+        "id": "orthodox-christmas",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-01-07",
+            "2001-01-07",
+            "2002-01-07",
+            "2003-01-07",
+            "2004-01-07",
+            "2005-01-07",
+            "2006-01-07",
+            "2007-01-07",
+            "2008-01-07",
+            "2009-01-07",
+            "2010-01-07",
+            "2011-01-07",
+            "2012-01-07",
+            "2013-01-07",
+            "2014-01-07",
+            "2015-01-07",
+            "2016-01-07",
+            "2017-01-07",
+            "2018-01-07",
+            "2019-01-07",
+            "2020-01-07",
+            "2021-01-07",
+            "2022-01-07"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Orthodox Christmas",
+          "uk": "Різдво"
+        }
+      },
+      {
+        "id": "orthodox-christmas-substitute",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2001-01-08",
+            "2006-01-09",
+            "2007-01-08",
+            "2012-01-09",
+            "2017-01-09",
+            "2018-01-08"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Orthodox Christmas (substitute day)",
+          "de": "Різдво (Ersatztag)",
+          "uk": "Різдво (замінити день)"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "uk": "Міжнародний жіночий день"
+        }
+      },
+      {
+        "id": "international-womens-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "uk": "Міжнародний жіночий день"
+        }
+      },
+      {
+        "id": "orthodox-easter",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1995,
+            "to": 1997
+          }
+        ],
+        "names": {
+          "en": "Orthodox Easter",
+          "uk": "Великдень"
+        }
+      },
+      {
+        "id": "orthodox-easter-substitute",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1995,
+            "to": 1997
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Orthodox Easter",
+          "uk": "Великдень"
+        }
+      },
+      {
+        "id": "orthodox-easter-2",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1991,
+            "to": 1994
+          }
+        ],
+        "names": {
+          "en": "Orthodox Easter",
+          "uk": "Великдень"
+        }
+      },
+      {
+        "id": "orthodox-easter-3",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1998,
+            "to": 1999
+          }
+        ],
+        "names": {
+          "en": "Orthodox Easter",
+          "uk": "Великдень"
+        }
+      },
+      {
+        "id": "orthodox-easter-4",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2000
+          }
+        ],
+        "names": {
+          "en": "Orthodox Easter",
+          "uk": "Великдень"
+        }
+      },
+      {
+        "id": "orthodox-easter-4-substitute",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2000
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Orthodox Easter (substitute day)",
+          "de": "Великдень (Ersatztag)",
+          "uk": "Великдень (замінити день)"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1995,
+            "to": 1997
+          }
+        ],
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "uk": "Трійця"
+        }
+      },
+      {
+        "id": "pentecost-substitute",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1995,
+            "to": 1997
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "uk": "Трійця"
+        }
+      },
+      {
+        "id": "pentecost-2",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1991,
+            "to": 1994
+          }
+        ],
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "uk": "Трійця"
+        }
+      },
+      {
+        "id": "pentecost-3",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1998,
+            "to": 1999
+          }
+        ],
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "uk": "Трійця"
+        }
+      },
+      {
+        "id": "pentecost-4",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2000
+          }
+        ],
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "uk": "Трійця"
+        }
+      },
+      {
+        "id": "pentecost-4-substitute",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 49
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2000
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Pentecost (substitute day)",
+          "de": "Pfingstsonntag (Ersatztag)",
+          "uk": "Трійця (замінити день)"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "uk": "День міжнародної солідарності трудящих"
+        }
+      },
+      {
+        "id": "labour-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Labour Day (substitute day)",
+          "de": "Tag der Arbeit (Ersatztag)",
+          "uk": "День міжнародної солідарності трудящих (замінити день)"
+        }
+      },
+      {
+        "id": "labour-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 2
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2017
+          }
+        ],
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "uk": "День міжнародної солідарності трудящих"
+        }
+      },
+      {
+        "id": "labour-day-2-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 2
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2017
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Labour Day (substitute day)",
+          "de": "Tag der Arbeit (Ersatztag)",
+          "uk": "День міжнародної солідарності трудящих (замінити день)"
+        }
+      },
+      {
+        "id": "victory-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 9
+        },
+        "type": "public",
+        "names": {
+          "en": "Victory Day",
+          "uk": "День перемоги над нацизмом у Другій світовій війні"
+        }
+      },
+      {
+        "id": "victory-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 9
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Victory Day (substitute day)",
+          "de": "День перемоги над нацизмом у Другій світовій війні (Ersatztag)",
+          "uk": "День перемоги над нацизмом у Другій світовій війні (замінити день)"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 28
+        },
+        "type": "public",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "uk": "День Конституції"
+        }
+      },
+      {
+        "id": "constitution-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 28
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Constitution Day (substitute day)",
+          "de": "Tag der Verfassung (Ersatztag)",
+          "uk": "День Конституції (замінити день)"
+        }
+      },
+      {
+        "id": "statehood-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 15
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2023
+          }
+        ],
+        "names": {
+          "en": "Statehood Day",
+          "uk": "День Української Державності"
+        }
+      },
+      {
+        "id": "statehood-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 15
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2023
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Statehood Day",
+          "uk": "День Української Державності"
+        }
+      },
+      {
+        "id": "statehood-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 28
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2022
+          }
+        ],
+        "names": {
+          "en": "Statehood Day",
+          "uk": "День Української Державності"
+        }
+      },
+      {
+        "id": "statehood-day-2-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 28
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2022
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Statehood Day",
+          "uk": "День Української Державності"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "uk": "День Незалежності"
+        }
+      },
+      {
+        "id": "independence-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 24
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Independence Day (substitute day)",
+          "de": "Unabhängigkeitstag (Ersatztag)",
+          "uk": "День Незалежності (замінити день)"
+        }
+      },
+      {
+        "id": "defenders-of-ukraine-day",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 14
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2015,
+            "to": 2022
+          }
+        ],
+        "names": {
+          "en": "Defenders of Ukraine Day",
+          "uk": "День захисника України"
+        }
+      },
+      {
+        "id": "defenders-of-ukraine-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 14
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2015,
+            "to": 2022
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Defenders of Ukraine Day (substitute day)",
+          "de": "День захисника України (Ersatztag)",
+          "uk": "День захисника України (замінити день)"
+        }
+      },
+      {
+        "id": "defenders-of-ukraine-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2023
+          }
+        ],
+        "names": {
+          "en": "Defenders of Ukraine Day",
+          "uk": "День захисників і захисниць України"
+        }
+      },
+      {
+        "id": "defenders-of-ukraine-day-2-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2023
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Defenders of Ukraine Day (substitute day)",
+          "de": "День захисників і захисниць України (Ersatztag)",
+          "uk": "День захисників і захисниць України (замінити день)"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "uk": "Різдво Христове"
+        }
+      },
+      {
+        "id": "christmas-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "uk": "Різдво Христове"
+        }
+      }
+    ],
+    "languages": [
+      "uk"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

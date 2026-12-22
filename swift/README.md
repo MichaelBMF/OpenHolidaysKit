@@ -34,8 +34,7 @@ Use `countries()` and `regions(in:)` to discover available profiles.
 
 ## Bundled data
 
-Once country files are available, use `try HolidayEngine.bundled()`. It throws
-`HolidayDataError.missingBundledData` while the package has no country files.
+`try HolidayEngine.bundled()` loads the 55 countries that ship with the package.
 Each country's optional `source` describes its attribution and license.
 [Data licensing](../data/LICENSE.md) is separate from the MIT license for the engine.
 

@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "FR",
+    "names": {
+      "en": "France",
+      "fr": "France"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du travail"
+        }
+      },
+      {
+        "id": "victory-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Victory Day",
+          "fr": "Fête de la Victoire 1945"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "fr": "Ascension"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "fr": "Lundi de Pentecôte"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 1,
+          "month": 6,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "fr": "Fête des Mères"
+        }
+      },
+      {
+        "id": "bastille-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 14
+        },
+        "type": "public",
+        "names": {
+          "en": "Bastille Day",
+          "fr": "Fête Nationale de la France"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint"
+        }
+      },
+      {
+        "id": "armistice-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 11
+        },
+        "type": "public",
+        "names": {
+          "en": "Armistice Day",
+          "fr": "Armistice 1918"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël"
+        }
+      }
+    ],
+    "languages": [
+      "fr"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "FR-57",
+        "names": {
+          "en": "Département Moselle",
+          "fr": "Département Moselle"
+        },
+        "rules": [
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "public",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "boxing-day",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "public",
+            "names": {
+              "en": "Boxing Day",
+              "de": "2. Weihnachtstag",
+              "fr": "Lendemain de Noël"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-67",
+        "names": {
+          "en": "Département Bas-Rhin",
+          "fr": "Département Bas-Rhin"
+        },
+        "rules": [
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "public",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "boxing-day",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "public",
+            "names": {
+              "en": "Boxing Day",
+              "de": "2. Weihnachtstag",
+              "fr": "Lendemain de Noël"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-68",
+        "names": {
+          "en": "Département Haut-Rhin",
+          "fr": "Département Haut-Rhin"
+        },
+        "rules": [
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "public",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "boxing-day",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "public",
+            "names": {
+              "en": "Boxing Day",
+              "de": "2. Weihnachtstag",
+              "fr": "Lendemain de Noël"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-YT",
+        "names": {
+          "en": "Département et région d'outre-mer Mayotte",
+          "fr": "Département et région d'outre-mer Mayotte"
+        },
+        "rules": [
+          {
+            "id": "abolition-of-slavery",
+            "date": {
+              "kind": "fixed",
+              "month": 4,
+              "day": 27
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-MQ",
+        "names": {
+          "en": "Département et région d'outre-mer Martinique",
+          "fr": "Département et région d'outre-mer Martinique"
+        },
+        "rules": [
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "public",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "abolition-of-slavery-2",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 22
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          },
+          {
+            "id": "victor-schoelcher-day",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 21
+            },
+            "type": "optional",
+            "names": {
+              "en": "Victor Schoelcher Day",
+              "fr": "Jour de Victor Schoelcher"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-GP",
+        "names": {
+          "en": "Département et région d'outre-mer Guadeloupe",
+          "fr": "Département et région d'outre-mer Guadeloupe"
+        },
+        "rules": [
+          {
+            "id": "pentecost",
+            "removed": true
+          },
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "public",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "abolition-of-slavery-3",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 27
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          },
+          {
+            "id": "victor-schoelcher-day",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 21
+            },
+            "type": "optional",
+            "names": {
+              "en": "Victor Schoelcher Day",
+              "fr": "Jour de Victor Schoelcher"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-GF",
+        "names": {
+          "en": "Département et région d'outre-mer Guyane",
+          "fr": "Département et région d'outre-mer Guyane"
+        },
+        "rules": [
+          {
+            "id": "abolition-of-slavery-4",
+            "date": {
+              "kind": "fixed",
+              "month": 6,
+              "day": 10
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-RE",
+        "names": {
+          "en": "Département et région d'outre-mer La Réunion",
+          "fr": "Département et région d'outre-mer La Réunion"
+        },
+        "rules": [
+          {
+            "id": "abolition-of-slavery-5",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 20
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-MF",
+        "names": {
+          "en": "Département et région d'outre-mer Saint Martin",
+          "fr": "Département et région d'outre-mer Saint Martin"
+        },
+        "rules": [
+          {
+            "id": "abolition-of-slavery-3",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 27
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          }
+        ]
+      },
+      {
+        "code": "FR-BL",
+        "names": {
+          "en": "Département et région d'outre-mer Saint Barthélemy",
+          "fr": "Département et région d'outre-mer Saint Barthélemy"
+        },
+        "rules": [
+          {
+            "id": "shrove-monday",
+            "date": {
+              "kind": "easter",
+              "offset": -48
+            },
+            "type": "observance",
+            "names": {
+              "en": "Shrove Monday",
+              "de": "Rosenmontag",
+              "fr": "Lundi de Carnaval"
+            }
+          },
+          {
+            "id": "ash-wednesday",
+            "date": {
+              "kind": "easter",
+              "offset": -46
+            },
+            "type": "observance",
+            "names": {
+              "en": "Ash Wednesday",
+              "de": "Aschermittwoch",
+              "fr": "Mercredi des Cendres"
+            }
+          },
+          {
+            "id": "laetare-sunday",
+            "date": {
+              "kind": "easter",
+              "offset": -21
+            },
+            "type": "observance",
+            "names": {
+              "en": "Laetare Sunday",
+              "fr": "Mi-Carême"
+            }
+          },
+          {
+            "id": "good-friday",
+            "date": {
+              "kind": "easter",
+              "offset": -2
+            },
+            "type": "bank",
+            "names": {
+              "en": "Good Friday",
+              "de": "Karfreitag",
+              "fr": "Vendredi saint"
+            }
+          },
+          {
+            "id": "easter-sunday",
+            "date": {
+              "kind": "easter",
+              "offset": 0
+            },
+            "type": "observance",
+            "names": {
+              "en": "Easter Sunday",
+              "de": "Ostersonntag",
+              "fr": "Pâques"
+            }
+          },
+          {
+            "id": "saint-barth",
+            "date": {
+              "kind": "fixed",
+              "month": 8,
+              "day": 24
+            },
+            "type": "observance",
+            "names": {
+              "en": "Saint Barth",
+              "fr": "Fête de Saint Barthélemy"
+            }
+          },
+          {
+            "id": "abolition-of-slavery-6",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 9
+            },
+            "type": "public",
+            "names": {
+              "en": "Abolition of Slavery",
+              "fr": "Abolition de l’esclavage"
+            }
+          },
+          {
+            "id": "christmas-day",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 25
+            },
+            "type": "public",
+            "names": {
+              "en": "Christmas Day",
+              "de": "Weihnachten",
+              "fr": "Noël"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

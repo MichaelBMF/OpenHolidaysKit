@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "IE",
+    "names": {
+      "en": "Ireland"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "st-brigids-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2023
+          }
+        ],
+        "shift": {
+          "substituteOnly": false,
+          "cases": [
+            {
+              "on": [
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "saturday",
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "St. Brigid’s Day"
+        }
+      },
+      {
+        "id": "st-patricks-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 17
+        },
+        "type": "public",
+        "names": {
+          "en": "St. Patrick’s Day"
+        }
+      },
+      {
+        "id": "st-patricks-day-2-substitute",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2001-03-19",
+            "2002-03-18",
+            "2007-03-19",
+            "2012-03-19",
+            "2013-03-18",
+            "2018-03-19",
+            "2019-03-18",
+            "2024-03-18",
+            "2029-03-19",
+            "2030-03-18",
+            "2035-03-19",
+            "2040-03-19",
+            "2041-03-18",
+            "2046-03-19",
+            "2047-03-18",
+            "2052-03-18",
+            "2057-03-19",
+            "2058-03-18",
+            "2063-03-19",
+            "2068-03-19",
+            "2069-03-18",
+            "2074-03-19",
+            "2075-03-18",
+            "2080-03-18",
+            "2085-03-19",
+            "2086-03-18",
+            "2091-03-19",
+            "2096-03-19",
+            "2097-03-18"
+          ]
+        },
+        "type": "bank",
+        "names": {
+          "en": "St. Patrick’s Day (substitute day)",
+          "de": "St. Patrick’s Day (Ersatztag)"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "easter",
+          "offset": -21
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "bank",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag"
+        }
+      },
+      {
+        "id": "first-monday-in-may",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "monday",
+          "nth": 1,
+          "month": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "First Monday in May"
+        }
+      },
+      {
+        "id": "first-monday-in-june",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "monday",
+          "nth": 1,
+          "month": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "First Monday in June"
+        }
+      },
+      {
+        "id": "first-monday-in-august",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "monday",
+          "nth": 1,
+          "month": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "First Monday in August"
+        }
+      },
+      {
+        "id": "last-monday-in-october",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "monday",
+          "direction": "before",
+          "nth": 1,
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Last Monday in October"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten"
+        }
+      },
+      {
+        "id": "st-stephens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "St. Stephen’s Day",
+          "de": "2. Weihnachtstag"
+        }
+      },
+      {
+        "id": "st-stephens-day-2-substitute",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2004-12-27",
+            "2009-12-28",
+            "2010-12-27",
+            "2015-12-28",
+            "2020-12-28",
+            "2021-12-27",
+            "2026-12-28",
+            "2027-12-27",
+            "2032-12-27",
+            "2037-12-28",
+            "2038-12-27",
+            "2043-12-28",
+            "2048-12-28",
+            "2049-12-27",
+            "2054-12-28",
+            "2055-12-27",
+            "2060-12-27",
+            "2065-12-28",
+            "2066-12-27",
+            "2071-12-28",
+            "2076-12-28",
+            "2077-12-27",
+            "2082-12-28",
+            "2083-12-27",
+            "2088-12-27",
+            "2093-12-28",
+            "2094-12-27",
+            "2099-12-28"
+          ]
+        },
+        "type": "bank",
+        "names": {
+          "en": "St. Stephen’s Day (substitute day)",
+          "de": "2. Weihnachtstag (Ersatztag)"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 3,
+          "month": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day"
+        }
+      }
+    ],
+    "languages": [
+      "en"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}
