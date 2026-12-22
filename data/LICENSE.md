@@ -2,28 +2,26 @@
 
 OpenHolidaysKit separates engine code from holiday data.
 
-## Core Data and Own Fixtures
+## Runtime Data (`data/core/`)
 
-The hand-maintained runtime data in `data/core/`, the schema in `data/schema/`, and the fixtures
-and golden files in `tests/` are dedicated to the public domain under
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). They are compiled from the
-holiday laws of the respective countries and regions; every data pull request names its legal
-sources. They contain no data copied from `date-holidays` or other share-alike sources.
+The runtime data in `data/core/` is generated from the `date-holidays` project by
+`tools/import-date-holidays/`. It is derived from data licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and is therefore distributed under
+CC BY-SA 4.0 as well, with attribution to `date-holidays` (commenthol and contributors). The
+upstream release, license copy and attribution are recorded in `data/sources/date-holidays/`.
 
-## Imported Data
+Apps that bundle this data must show the attribution, for example: "Holiday data: date-holidays
+(https://github.com/commenthol/date-holidays), CC BY-SA 4.0". Each data file names its source in its
+`source` field, and the engines expose it (`HolidayCountry.source`).
 
-Imported data keeps the applicable upstream license. Do not copy imported data
-into MIT- or CC0-licensed files unless the upstream license explicitly allows that.
+## Own Fixtures
 
-## date-holidays Data
+The schema in `data/schema/`, the synthetic fixtures in `tests/fixtures/`, the golden files for the
+test country `ZZ`, and the law expectations in `tests/law/` are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Golden files for real countries are
+generated from `data/core` and share its license.
 
-YAML snapshots imported from `commenthol/date-holidays` and data generated from
-those snapshots are treated as derived data. They must keep attribution and the
-applicable upstream data license (CC BY-SA 4.0 as of December 2026). Nothing derived from them is
-bundled in the runtime packages.
+## Imported Snapshots
 
-Every snapshot must include:
-
-- `data/sources/date-holidays/UPSTREAM.md`
-- `data/sources/date-holidays/LICENSE`
-- attribution notes under `data/attributions/`
+Files under `data/sources/` keep their upstream license. Do not copy imported data into MIT- or
+CC0-licensed files.

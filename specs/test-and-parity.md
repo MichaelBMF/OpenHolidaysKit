@@ -37,20 +37,21 @@ Define how behavior is verified across rule logic, data, Swift and Kotlin.
   "profile": "DE-BY-KATH",
   "dataVersion": "2026.12.0",
   "types": ["bank", "observance", "optional", "public", "school"],
+  "names": {
+    "new-years-day": { "de": "Neujahr", "en": "New Year's Day" }
+  },
   "years": {
-    "2026": [
-      { "date": "2026-01-01", "id": "new-years-day", "type": "public",
-        "names": { "de": "Neujahr", "en": "New Year's Day" } }
-    ]
+    "2026": [["2026-01-01", "new-years-day", "public"]]
   }
 }
 ```
 
-- `types` lists the requested type set (sorted). V1 golden files request all types.
-- `years` covers every year from 2000 to 2040, each with the full sorted result.
-- `names` holds all translations from the data, not a localized pick.
-- Tests compare `date`, `id`, `type` and `names` for every year and fail with profile, year and a
-  readable diff.
+- `types` lists the requested type set (sorted). Golden files request all types.
+- `years` covers every year from 2010 to 2040 (within the country's supported range); each entry is
+  `[date, id, type]`, in result order.
+- `names` maps every `id` that occurs to all its translations from the data.
+- Tests compare the full result of every year, including the names, and fail with profile, year
+  and a readable diff.
 
 Regenerate golden files with:
 
@@ -58,18 +59,22 @@ Regenerate golden files with:
 python3 tools/generate-fixtures/generate.py tests/fixtures/valid/ZZ.json data/core/*.json --out tests/golden
 ```
 
-## Reference Check
+(The generator's defaults are `--from 2010 --to 2040`.)
 
-`tools/reference-check/` compares the golden files with the `date-holidays` npm package for the
-same profiles and years and writes a report of every difference. Known, explained differences are
-listed in `tools/reference-check/known-differences.json` with a reason and a source. The check runs
-manually and in data pull requests; it is not a runtime dependency, and no `date-holidays` data is
-copied into `data/core`.
+## Reference Checks
+
+- **Import parity** (CI-gated): the importer's own check that the generated data reproduces
+  `date-holidays` for every profile and every year 2000–2099 (see date-holidays-sync.md).
+- **Law check** (manual, per data pull request): `tests/law/<COUNTRY>/` holds hand-written
+  expectations taken directly from the holiday laws, for the public holidays of selected profiles
+  and years (V1: all German states and sub-regions, 2018–2035), with the legal source per entry.
+  A test compares them with the bundled data. A deviation is a data bug (fixed upstream in
+  `date-holidays` or by an importer override) or a documented exception.
 
 ## Non-Goals
 
 - Parity tests do not replace unit tests.
-- The reference check does not make `date-holidays` authoritative; the law is.
+- `date-holidays` is the data source, not the authority; the law is.
 
 ## Verify
 

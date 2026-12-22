@@ -66,6 +66,15 @@ public struct HolidayCountry: Hashable, Sendable {
     public let name: HolidayName
     public let languages: [String]       // ["de"]
     public let supportedYears: ClosedRange<Int>
+    /// Where the data comes from, for attribution. Nil when the file names no source.
+    public let source: HolidayDataSource?
+}
+
+public struct HolidayDataSource: Hashable, Sendable {
+    public let name: String              // "date-holidays"
+    public let url: String               // "https://github.com/commenthol/date-holidays"
+    public let license: String           // SPDX id, "CC-BY-SA-4.0"
+    public let revision: String          // "4.0.1"
 }
 
 public struct HolidayRegion: Hashable, Sendable {
@@ -135,6 +144,8 @@ public struct HolidayEngine: Sendable {
   initializer returns. When a file has several problems, which error is thrown is unspecified;
   each invalid fixture has exactly one problem.
 - Profile codes are case-sensitive and exact.
+- Implementations decode a removal (`{ "id", "removed": true }`) in any rules array; a removal in a
+  country's rules is `invalidValue`, not `malformedData`.
 - Engines may evaluate lazily or cache; results must not differ.
 
 ### Error Mapping
@@ -143,7 +154,7 @@ public struct HolidayEngine: Sendable {
 |---|---|
 | not decodable, missing field, wrong type, unknown `kind` / `type` / `weekday` / `direction` | `malformedData` |
 | `schemaVersion` ≠ 1 | `unsupportedSchemaVersion` |
-| range or pattern violation (except codes) | `invalidValue` |
+| range or pattern violation (except codes), invalid removal, invalid `shift` | `invalidValue` |
 | date that exists in no year, invalid `oneOff` date | `invalidDate` |
 | `weekdayRelative` could leave the year | `yearCrossingRule` |
 | duplicate rule id in one rules array | `duplicateRuleID` |

@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "dataVersion": "2026.12.0",
+  "source": {
+    "name": "OpenHolidaysKit test data",
+    "url": "https://github.com/MichaelBMF/OpenHolidaysKit",
+    "license": "CC0-1.0",
+    "revision": "1"
+  },
   "country": {
     "code": "ZZ",
     "names": {
@@ -25,6 +31,37 @@
         }
       },
       {
+        "id": "new-years-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year's Day (substitute day)"
+        },
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "previous",
+              "weekday": "friday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        }
+      },
+      {
         "id": "good-friday",
         "date": {
           "kind": "easter",
@@ -34,6 +71,47 @@
         "names": {
           "en": "Good Friday",
           "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "orthodox-easter",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Orthodox Easter"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 4
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day"
+        },
+        "shift": {
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "previous",
+              "weekday": "friday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
         }
       },
       {
@@ -63,6 +141,21 @@
         }
       },
       {
+        "id": "feast-of-sacrifice",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2006-01-10",
+            "2006-12-31",
+            "2026-05-27"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Feast of the Sacrifice"
+        }
+      },
+      {
         "id": "mothers-day",
         "date": {
           "kind": "nthWeekdayInMonth",
@@ -85,6 +178,49 @@
         "type": "bank",
         "names": {
           "en": "Christmas Eve"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day"
+        }
+      },
+      {
+        "id": "christmas-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day (substitute day)"
+        },
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
         }
       }
     ],
@@ -144,7 +280,13 @@
         "code": "ZZ-SO",
         "names": {
           "en": "South"
-        }
+        },
+        "rules": [
+          {
+            "id": "christmas-eve",
+            "removed": true
+          }
+        ]
       }
     ]
   }

@@ -6,7 +6,7 @@ neither the Swift nor the Kotlin engine becomes the reference for the other. It 
 library only.
 
 Usage:
-    tools/generate-fixtures/generate.py <data-file.json>... --out tests/golden [--from 2000 --to 2040]
+    tools/generate-fixtures/generate.py <data-file.json>... --out tests/golden [--from 2010 --to 2040]
 
 For every country and subdivision code in the given files it writes
 <out>/<COUNTRY>/<PROFILE>.json in the format of specs/test-and-parity.md.
@@ -37,6 +37,16 @@ def easter_sunday(year):
     return datetime.date(year, month, day + 1)
 
 
+def orthodox_easter_sunday(year):
+    """Meeus' Julian algorithm, converted to the Gregorian calendar."""
+    a, b, c = year % 4, year % 7, year % 19
+    d = (19 * c + 15) % 30
+    e = (2 * a + 4 * b - d + 34) % 7
+    month, day = divmod(d + e + 114, 31)
+    julian = datetime.date(year, month, day + 1)
+    return julian + datetime.timedelta(days=year // 100 - year // 400 - 2)
+
+
 def make_date(year, month, day):
     try:
         return datetime.date(year, month, day)
@@ -50,6 +60,8 @@ def evaluate(expr, year):
         return make_date(year, expr["month"], expr["day"])
     if kind == "easter":
         return easter_sunday(year) + datetime.timedelta(days=expr["offset"])
+    if kind == "orthodoxEaster":
+        return orthodox_easter_sunday(year) + datetime.timedelta(days=expr["offset"])
     if kind == "oneOff":
         date = datetime.date.fromisoformat(expr["date"])
         return date if date.year == year else None
@@ -78,6 +90,22 @@ def evaluate(expr, year):
     raise ValueError(f"unknown kind {kind}")
 
 
+def apply_shift(rule, date):
+    shift = rule.get("shift")
+    if shift is None or date is None:
+        return date
+    weekday = WEEKDAYS[date.weekday()]
+    for case in shift["cases"]:
+        if weekday in case["on"]:
+            step = 1 if case["direction"] == "next" else -1
+            target = WEEKDAYS.index(case["weekday"])
+            current = date + datetime.timedelta(days=step)
+            while current.weekday() != target:
+                current += datetime.timedelta(days=step)
+            return current
+    return None if shift.get("substituteOnly", False) else date
+
+
 def is_active(rule, year):
     intervals = rule.get("active")
     if intervals is None:
@@ -90,7 +118,10 @@ def profiles(country):
     def merged(base, rules):
         result = dict(base)
         for rule in rules:
-            result[rule["id"]] = rule
+            if rule.get("removed"):
+                del result[rule["id"]]
+            else:
+                result[rule["id"]] = rule
         return result
 
     root = merged({}, country["rules"])
@@ -106,29 +137,52 @@ def profiles(country):
 
 
 def holidays(rules, year):
+    """Evaluate every rule for the previous, the requested and the next year; keep dates in year."""
     result = []
     for rule in rules.values():
-        if not is_active(rule, year):
-            continue
-        date = evaluate(rule["date"], year)
-        if date is None:
-            continue
-        assert date.year == year, (rule["id"], year)
-        result.append({
-            "date": date.isoformat(),
-            "id": rule["id"],
-            "type": rule["type"],
-            "names": dict(sorted(rule["names"].items())),
-        })
-    result.sort(key=lambda h: (h["date"], h["id"].encode("utf-8")))
+        for rule_year in (year - 1, year, year + 1):
+            if not is_active(rule, rule_year):
+                continue
+            if rule["date"]["kind"] == "dateList":
+                dates = [datetime.date.fromisoformat(d) for d in rule["date"]["dates"]]
+                dates = [d for d in dates if d.year == rule_year]
+            else:
+                dates = [apply_shift(rule, evaluate(rule["date"], rule_year))]
+            for date in dates:
+                if date is None or date.year != year:
+                    continue
+                result.append((date.isoformat(), rule["id"], rule["type"], rule["names"]))
+    result.sort(key=lambda h: (h[0], h[1].encode("utf-8")))
     return result
+
+
+def write_golden(path, golden):
+    """One line per year keeps diffs readable and files small."""
+    lines = ["{"]
+    for key in ("profile", "dataVersion", "types"):
+        lines.append(f"  {json.dumps(key)}: {json.dumps(golden[key], ensure_ascii=False)},")
+    lines.append('  "names": {')
+    names = list(golden["names"].items())
+    for index, (rule_id, translations) in enumerate(names):
+        comma = "," if index < len(names) - 1 else ""
+        lines.append(f"    {json.dumps(rule_id)}: {json.dumps(translations, ensure_ascii=False)}{comma}")
+    lines.append("  },")
+    lines.append('  "years": {')
+    years = list(golden["years"].items())
+    for index, (year, entries) in enumerate(years):
+        comma = "," if index < len(years) - 1 else ""
+        lines.append(f"    {json.dumps(year)}: {json.dumps(entries, ensure_ascii=False)}{comma}")
+    lines.append("  }")
+    lines.append("}")
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write("\n".join(lines) + "\n")
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("files", nargs="+")
     parser.add_argument("--out", required=True)
-    parser.add_argument("--from", dest="first", type=int, default=2000)
+    parser.add_argument("--from", dest="first", type=int, default=2010)
     parser.add_argument("--to", dest="last", type=int, default=2040)
     args = parser.parse_args()
 
@@ -140,20 +194,22 @@ def main():
         out_dir = os.path.join(args.out, country["code"])
         os.makedirs(out_dir, exist_ok=True)
         for code, rules in profiles(country):
-            years = {
-                str(year): holidays(rules, year)
-                for year in range(args.first, args.last + 1)
-                if year in supported
-            }
+            names, years = {}, {}
+            for year in range(args.first, args.last + 1):
+                if year not in supported:
+                    continue
+                entries = holidays(rules, year)
+                for _, rule_id, _, rule_names in entries:
+                    names[rule_id] = dict(sorted(rule_names.items()))
+                years[str(year)] = [[date, rule_id, kind] for date, rule_id, kind, _ in entries]
             golden = {
                 "profile": code,
                 "dataVersion": data["dataVersion"],
                 "types": ALL_TYPES,
+                "names": dict(sorted(names.items())),
                 "years": years,
             }
-            with open(os.path.join(out_dir, f"{code}.json"), "w", encoding="utf-8") as handle:
-                json.dump(golden, handle, ensure_ascii=False, indent=1)
-                handle.write("\n")
+            write_golden(os.path.join(out_dir, f"{code}.json"), golden)
     return 0
 
 

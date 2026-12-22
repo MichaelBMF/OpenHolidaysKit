@@ -4,75 +4,159 @@
   "title": "OpenHolidaysKit country data, schema version 1",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "dataVersion", "country"],
+  "required": [
+    "schemaVersion",
+    "dataVersion",
+    "country"
+  ],
   "properties": {
-    "schemaVersion": { "const": 1 },
-    "dataVersion": { "type": "string", "pattern": "^[0-9]{4}\\.(0[1-9]|1[0-2])\\.[0-9]+$" },
-    "country": { "$ref": "#/$defs/country" }
+    "schemaVersion": {
+      "const": 1
+    },
+    "dataVersion": {
+      "type": "string",
+      "pattern": "^[0-9]{4}\\.(0[1-9]|1[0-2])\\.[0-9]+$"
+    },
+    "country": {
+      "$ref": "#/$defs/country"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    }
   },
   "$defs": {
     "names": {
       "type": "object",
-      "required": ["en"],
+      "required": [
+        "en"
+      ],
       "minProperties": 1,
-      "propertyNames": { "pattern": "^[a-z]{2}$" },
-      "additionalProperties": { "type": "string", "minLength": 1 }
+      "propertyNames": {
+        "pattern": "^[a-z]{2}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
     },
     "country": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["code", "names", "languages", "years", "rules"],
+      "required": [
+        "code",
+        "names",
+        "languages",
+        "years",
+        "rules"
+      ],
       "properties": {
-        "code": { "type": "string", "pattern": "^[A-Z]{2}$" },
-        "names": { "$ref": "#/$defs/names" },
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
         "languages": {
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "type": "string", "pattern": "^[a-z]{2}$" }
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]{2}$"
+          }
         },
         "years": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["from", "to"],
+          "required": [
+            "from",
+            "to"
+          ],
           "properties": {
-            "from": { "type": "integer" },
-            "to": { "type": "integer" }
+            "from": {
+              "type": "integer"
+            },
+            "to": {
+              "type": "integer"
+            }
           }
         },
-        "rules": { "$ref": "#/$defs/rules" },
-        "subdivisions": { "$ref": "#/$defs/subdivisions" }
+        "rules": {
+          "$ref": "#/$defs/rules"
+        },
+        "subdivisions": {
+          "$ref": "#/$defs/subdivisions"
+        }
       }
     },
     "subdivisions": {
       "type": "array",
-      "items": { "$ref": "#/$defs/subdivision" }
+      "items": {
+        "$ref": "#/$defs/subdivision"
+      }
     },
     "subdivision": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["code", "names"],
+      "required": [
+        "code",
+        "names"
+      ],
       "properties": {
-        "code": { "type": "string", "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,6})+$" },
-        "names": { "$ref": "#/$defs/names" },
-        "isDefault": { "type": "boolean" },
-        "rules": { "$ref": "#/$defs/rules" },
-        "subdivisions": { "$ref": "#/$defs/subdivisions" }
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,6})+$"
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
+        "isDefault": {
+          "type": "boolean"
+        },
+        "rules": {
+          "$ref": "#/$defs/subdivisionRules"
+        },
+        "subdivisions": {
+          "$ref": "#/$defs/subdivisions"
+        }
       }
     },
     "rules": {
       "type": "array",
-      "items": { "$ref": "#/$defs/rule" }
+      "items": {
+        "$ref": "#/$defs/rule"
+      }
     },
     "rule": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "date", "type", "names"],
+      "required": [
+        "id",
+        "date",
+        "type",
+        "names"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-        "date": { "$ref": "#/$defs/dateExpression" },
-        "type": { "enum": ["public", "bank", "school", "observance", "optional"] },
-        "names": { "$ref": "#/$defs/names" },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "date": {
+          "$ref": "#/$defs/dateExpression"
+        },
+        "type": {
+          "enum": [
+            "public",
+            "bank",
+            "school",
+            "observance",
+            "optional"
+          ]
+        },
+        "names": {
+          "$ref": "#/$defs/names"
+        },
         "active": {
           "type": "array",
           "minItems": 1,
@@ -80,71 +164,309 @@
             "type": "object",
             "additionalProperties": false,
             "properties": {
-              "from": { "type": "integer" },
-              "to": { "type": "integer" }
+              "from": {
+                "type": "integer"
+              },
+              "to": {
+                "type": "integer"
+              }
             }
           }
+        },
+        "shift": {
+          "$ref": "#/$defs/shift"
         }
       }
     },
-    "month": { "type": "integer", "minimum": 1, "maximum": 12 },
-    "day": { "type": "integer", "minimum": 1, "maximum": 31 },
-    "weekday": { "enum": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] },
+    "month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 31
+    },
+    "weekday": {
+      "enum": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ]
+    },
     "dateExpression": {
       "oneOf": [
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "month", "day"],
+          "required": [
+            "kind",
+            "month",
+            "day"
+          ],
           "properties": {
-            "kind": { "const": "fixed" },
-            "month": { "$ref": "#/$defs/month" },
-            "day": { "$ref": "#/$defs/day" }
+            "kind": {
+              "const": "fixed"
+            },
+            "month": {
+              "$ref": "#/$defs/month"
+            },
+            "day": {
+              "$ref": "#/$defs/day"
+            }
           }
         },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "offset"],
+          "required": [
+            "kind",
+            "offset"
+          ],
           "properties": {
-            "kind": { "const": "easter" },
-            "offset": { "type": "integer", "minimum": -400, "maximum": 400 }
+            "kind": {
+              "const": "easter"
+            },
+            "offset": {
+              "type": "integer",
+              "minimum": -400,
+              "maximum": 400
+            }
           }
         },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "date"],
+          "required": [
+            "kind",
+            "offset"
+          ],
           "properties": {
-            "kind": { "const": "oneOff" },
-            "date": { "type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" }
+            "kind": {
+              "const": "orthodoxEaster"
+            },
+            "offset": {
+              "type": "integer",
+              "minimum": -400,
+              "maximum": 400
+            }
           }
         },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "weekday", "direction", "nth", "month", "day"],
+          "required": [
+            "kind",
+            "date"
+          ],
           "properties": {
-            "kind": { "const": "weekdayRelative" },
-            "weekday": { "$ref": "#/$defs/weekday" },
-            "direction": { "enum": ["before", "after"] },
-            "nth": { "type": "integer", "minimum": 1, "maximum": 5 },
-            "month": { "$ref": "#/$defs/month" },
-            "day": { "$ref": "#/$defs/day" }
+            "kind": {
+              "const": "oneOff"
+            },
+            "date": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+            }
           }
         },
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "weekday", "nth", "month"],
+          "required": [
+            "kind",
+            "dates"
+          ],
           "properties": {
-            "kind": { "const": "nthWeekdayInMonth" },
-            "weekday": { "$ref": "#/$defs/weekday" },
-            "nth": { "enum": [1, 2, 3, 4, 5, -1] },
-            "month": { "$ref": "#/$defs/month" }
+            "kind": {
+              "const": "dateList"
+            },
+            "dates": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "weekday",
+            "direction",
+            "nth",
+            "month",
+            "day"
+          ],
+          "properties": {
+            "kind": {
+              "const": "weekdayRelative"
+            },
+            "weekday": {
+              "$ref": "#/$defs/weekday"
+            },
+            "direction": {
+              "enum": [
+                "before",
+                "after"
+              ]
+            },
+            "nth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "month": {
+              "$ref": "#/$defs/month"
+            },
+            "day": {
+              "$ref": "#/$defs/day"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "weekday",
+            "nth",
+            "month"
+          ],
+          "properties": {
+            "kind": {
+              "const": "nthWeekdayInMonth"
+            },
+            "weekday": {
+              "$ref": "#/$defs/weekday"
+            },
+            "nth": {
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                -1
+              ]
+            },
+            "month": {
+              "$ref": "#/$defs/month"
+            }
           }
         }
       ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url",
+        "license",
+        "revision"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "shift": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cases"
+      ],
+      "properties": {
+        "substituteOnly": {
+          "type": "boolean"
+        },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "on",
+              "direction",
+              "weekday"
+            ],
+            "properties": {
+              "on": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "$ref": "#/$defs/weekday"
+                }
+              },
+              "direction": {
+                "enum": [
+                  "next",
+                  "previous"
+                ]
+              },
+              "weekday": {
+                "$ref": "#/$defs/weekday"
+              }
+            }
+          }
+        }
+      }
+    },
+    "removal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "removed"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "removed": {
+          "const": true
+        }
+      }
+    },
+    "subdivisionRules": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/rule"
+          },
+          {
+            "$ref": "#/$defs/removal"
+          }
+        ]
+      }
     }
   }
 }

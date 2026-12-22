@@ -6,8 +6,9 @@ implementations for Swift and Kotlin.
 
 ## Status
 
-The V1 specifications are in `specs/`. The first release targets the Swift package with complete
-data for Germany (all 16 states and their sub-regions). Kotlin follows later.
+The V1 specifications are in `specs/`. The first release targets the Swift package with data for
+55 countries in Europe and North America, imported from `date-holidays` (CC BY-SA 4.0). Kotlin
+follows later.
 
 ## Goals
 
@@ -22,8 +23,6 @@ data for Germany (all 16 states and their sub-regions). Kotlin follows later.
 - No public web API.
 - No UI.
 - No app-specific integration.
-- No full `date-holidays` data import before the data license strategy is
-  finalized.
 - No school holiday support in the first MVP.
 
 ## Repository Layout
