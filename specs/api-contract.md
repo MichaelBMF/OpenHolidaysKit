@@ -108,6 +108,10 @@ public enum HolidayDataError: Error, Hashable, Sendable {
 public struct HolidayEngine: Sendable {
     /// Loads every country file bundled with the package (Resources/data/*.json).
     public static func bundled() throws -> HolidayEngine
+    /// Loads only the bundled files of these countries.
+    public static func bundled(countryCodes: Set<String>) throws -> HolidayEngine
+    /// The codes of all bundled countries, sorted, without reading the files.
+    public static func bundledCountryCodes() -> [String]
     /// Loads the given country files (each one complete JSON document). Order does not matter.
     public init(jsonData: [Data]) throws
 
@@ -149,6 +153,10 @@ public struct HolidayEngine: Sendable {
 - Implementations decode a removal (`{ "id", "removed": true }`) in any rules array; a removal in a
   country's rules is `invalidValue`, not `malformedData`.
 - Engines may evaluate lazily or cache; results must not differ.
+- `bundled(countryCodes:)` reads no other country's file and throws `missingBundledData` when the
+  set is empty or a code has no bundled file. Its results equal those of `bundled()` for the loaded
+  countries.
+- `bundledCountryCodes()` is empty when no data is bundled.
 
 ### Error Mapping
 
@@ -166,6 +174,11 @@ public struct HolidayEngine: Sendable {
 | different `dataVersion` values | `inconsistentDataVersion` |
 
 The shared fixtures in `tests/fixtures/invalid/` name these cases by their Swift case name.
+
+## Loading Cost
+
+Applications load one country at launch, so `bundled(countryCodes:)` with one country must stay
+cheap: at most 20 ms for the largest file (`US`) in a release build on a CI runner.
 
 ## Non-Goals
 
