@@ -47,7 +47,8 @@ For a profile and a year:
    intervals do not contain that rule year, or when its date expression (after `shift`) yields no
    date. Only occurrences whose date lies in the requested year are kept. This is how a holiday
    shifted across New Year (January 1 on a Saturday, observed on Friday, December 31) is reported
-   in the year of its date.
+   in the year of its date. The supported range limits only the requested year: a neighboring rule
+   year outside the range still contributes its dates.
 4. Occurrences whose `type` is not in the requested type set are dropped.
 5. The result is sorted by date ascending, then by `id` ascending (byte-wise comparison of the
    UTF-8 string). Two different rules may fall on the same date; both are returned. The pair

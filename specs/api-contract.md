@@ -144,6 +144,8 @@ public struct HolidayEngine: Sendable {
   initializer returns. When a file has several problems, which error is thrown is unspecified;
   each invalid fixture has exactly one problem.
 - Profile codes are case-sensitive and exact.
+- `HolidayDate` accepts the years 1–9999.
+- `HolidayEngine(jsonData: [])` throws `invalidValue`; only `bundled()` throws `missingBundledData`.
 - Implementations decode a removal (`{ "id", "removed": true }`) in any rules array; a removal in a
   country's rules is `invalidValue`, not `malformedData`.
 - Engines may evaluate lazily or cache; results must not differ.
@@ -159,7 +161,7 @@ public struct HolidayEngine: Sendable {
 | `weekdayRelative` could leave the year | `yearCrossingRule` |
 | duplicate rule id in one rules array | `duplicateRuleID` |
 | duplicate country or subdivision code across loaded files | `duplicateRegionCode` |
-| malformed subdivision code or code not prefixed by its parent's code | `invalidRegionCode` |
+| malformed country or subdivision code, subdivision code not prefixed by its parent's code, bundled file name that differs from its country code | `invalidRegionCode` |
 | more than one `isDefault` sibling | `multipleDefaults` |
 | different `dataVersion` values | `inconsistentDataVersion` |
 
