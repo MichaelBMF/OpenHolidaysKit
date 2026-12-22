@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "GI",
+    "names": {
+      "en": "Gibraltar"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "new-years-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "New Year’s Day (substitute day)",
+          "de": "Neujahr (Ersatztag)"
+        }
+      },
+      {
+        "id": "new-years-day-3",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "New Year’s Day (substitute day)",
+          "de": "Neujahr (Ersatztag)"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "easter",
+          "offset": -21
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag"
+        }
+      },
+      {
+        "id": "spring-bank-holiday",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-05-29",
+            "2001-05-28",
+            "2002-05-27",
+            "2003-05-26",
+            "2004-05-31",
+            "2005-05-30",
+            "2006-05-29",
+            "2007-05-28",
+            "2008-05-26",
+            "2009-05-25",
+            "2010-05-31",
+            "2011-05-30",
+            "2012-05-28",
+            "2013-05-27",
+            "2014-05-26",
+            "2015-05-25",
+            "2016-05-30",
+            "2017-05-29",
+            "2018-05-28",
+            "2019-05-27",
+            "2020-05-25",
+            "2021-05-31",
+            "2022-06-02",
+            "2023-05-29",
+            "2024-05-27",
+            "2025-05-26",
+            "2026-05-25",
+            "2027-05-31",
+            "2028-05-29",
+            "2029-05-28",
+            "2030-05-27",
+            "2031-05-26",
+            "2032-05-31",
+            "2033-05-30",
+            "2034-05-29",
+            "2035-05-28",
+            "2036-05-26",
+            "2037-05-25",
+            "2038-05-31",
+            "2039-05-30",
+            "2040-05-28",
+            "2041-05-27",
+            "2042-05-26",
+            "2043-05-25",
+            "2044-05-30",
+            "2045-05-29",
+            "2046-05-28",
+            "2047-05-27",
+            "2048-05-25",
+            "2049-05-31",
+            "2050-05-30",
+            "2051-05-29",
+            "2052-05-27",
+            "2053-05-26",
+            "2054-05-25",
+            "2055-05-31",
+            "2056-05-29",
+            "2057-05-28",
+            "2058-05-27",
+            "2059-05-26",
+            "2060-05-31",
+            "2061-05-30",
+            "2062-05-29",
+            "2063-05-28",
+            "2064-05-26",
+            "2065-05-25",
+            "2066-05-31",
+            "2067-05-30",
+            "2068-05-28",
+            "2069-05-27",
+            "2070-05-26",
+            "2071-05-25",
+            "2072-05-30",
+            "2073-05-29",
+            "2074-05-28",
+            "2075-05-27",
+            "2076-05-25",
+            "2077-05-31",
+            "2078-05-30",
+            "2079-05-29",
+            "2080-05-27",
+            "2081-05-26",
+            "2082-05-25",
+            "2083-05-31",
+            "2084-05-29",
+            "2085-05-28",
+            "2086-05-27",
+            "2087-05-26",
+            "2088-05-31",
+            "2089-05-30",
+            "2090-05-29",
+            "2091-05-28",
+            "2092-05-26",
+            "2093-05-25",
+            "2094-05-31",
+            "2095-05-30",
+            "2096-05-28",
+            "2097-05-27",
+            "2098-05-26",
+            "2099-05-25"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Spring bank holiday"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten"
+        }
+      },
+      {
+        "id": "christmas-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Christmas Day (substitute day)",
+          "de": "Weihnachten (Ersatztag)"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag"
+        }
+      },
+      {
+        "id": "boxing-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Boxing Day (substitute day)",
+          "de": "2. Weihnachtstag (Ersatztag)"
+        }
+      },
+      {
+        "id": "queens-diamond-jubilee",
+        "date": {
+          "kind": "oneOff",
+          "date": "2012-06-05"
+        },
+        "type": "public",
+        "names": {
+          "en": "Queen’s Diamond Jubilee"
+        }
+      },
+      {
+        "id": "victory-in-europe-day-ve-day",
+        "date": {
+          "kind": "oneOff",
+          "date": "2020-05-08"
+        },
+        "type": "public",
+        "names": {
+          "en": "Victory in Europe Day (VE Day)"
+        }
+      },
+      {
+        "id": "queens-platinum-jubilee",
+        "date": {
+          "kind": "oneOff",
+          "date": "2022-06-03"
+        },
+        "type": "public",
+        "names": {
+          "en": "Queen’s Platinum Jubilee"
+        }
+      },
+      {
+        "id": "queen-elizabeths-funeral-day",
+        "date": {
+          "kind": "oneOff",
+          "date": "2022-09-19"
+        },
+        "type": "public",
+        "names": {
+          "en": "Queen Elizabeth’s Funeral Day"
+        }
+      },
+      {
+        "id": "king-charles-iiis-coronation",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-05-08"
+        },
+        "type": "public",
+        "names": {
+          "en": "King Charles III’s Coronation"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 3,
+          "month": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day"
+        }
+      },
+      {
+        "id": "commonwealth-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "monday",
+          "nth": 2,
+          "month": 3
+        },
+        "type": "public",
+        "names": {
+          "en": "Commonwealth Day"
+        }
+      },
+      {
+        "id": "workers-memorial-day",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-04-28",
+            "2001-04-28",
+            "2002-04-28",
+            "2003-04-28",
+            "2004-04-28",
+            "2005-04-28",
+            "2006-04-28",
+            "2007-04-28",
+            "2008-04-28",
+            "2009-04-28",
+            "2010-04-28",
+            "2011-04-28",
+            "2012-04-28",
+            "2013-04-28",
+            "2014-04-28",
+            "2015-04-27",
+            "2016-04-28",
+            "2017-04-28",
+            "2018-04-28",
+            "2019-04-28",
+            "2020-04-28",
+            "2021-04-28",
+            "2022-04-28",
+            "2023-04-28",
+            "2024-04-28",
+            "2025-04-28",
+            "2026-04-28",
+            "2027-04-28",
+            "2028-04-28",
+            "2029-04-28",
+            "2030-04-28",
+            "2031-04-28",
+            "2032-04-28",
+            "2033-04-28",
+            "2034-04-28",
+            "2035-04-28",
+            "2036-04-28",
+            "2037-04-28",
+            "2038-04-28",
+            "2039-04-28",
+            "2040-04-28",
+            "2041-04-28",
+            "2042-04-28",
+            "2043-04-28",
+            "2044-04-28",
+            "2045-04-28",
+            "2046-04-28",
+            "2047-04-28",
+            "2048-04-28",
+            "2049-04-28",
+            "2050-04-28",
+            "2051-04-28",
+            "2052-04-28",
+            "2053-04-28",
+            "2054-04-28",
+            "2055-04-28",
+            "2056-04-28",
+            "2057-04-28",
+            "2058-04-28",
+            "2059-04-28",
+            "2060-04-28",
+            "2061-04-28",
+            "2062-04-28",
+            "2063-04-28",
+            "2064-04-28",
+            "2065-04-28",
+            "2066-04-28",
+            "2067-04-28",
+            "2068-04-28",
+            "2069-04-28",
+            "2070-04-28",
+            "2071-04-28",
+            "2072-04-28",
+            "2073-04-28",
+            "2074-04-28",
+            "2075-04-28",
+            "2076-04-28",
+            "2077-04-28",
+            "2078-04-28",
+            "2079-04-28",
+            "2080-04-28",
+            "2081-04-28",
+            "2082-04-28",
+            "2083-04-28",
+            "2084-04-28",
+            "2085-04-28",
+            "2086-04-28",
+            "2087-04-28",
+            "2088-04-28",
+            "2089-04-28",
+            "2090-04-28",
+            "2091-04-28",
+            "2092-04-28",
+            "2093-04-28",
+            "2094-04-28",
+            "2095-04-28",
+            "2096-04-28",
+            "2097-04-28",
+            "2098-04-28",
+            "2099-04-28"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Workers Memorial Day"
+        }
+      },
+      {
+        "id": "may-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": false,
+          "cases": [
+            {
+              "on": [
+                "sunday",
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "May Day"
+        }
+      },
+      {
+        "id": "queens-birthday",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "monday",
+          "direction": "before",
+          "nth": 1,
+          "month": 6,
+          "day": 20
+        },
+        "type": "public",
+        "names": {
+          "en": "Queen’s Birthday"
+        }
+      },
+      {
+        "id": "late-summer-bank-holiday",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-08-28",
+            "2001-08-27",
+            "2002-08-26",
+            "2003-08-25",
+            "2004-08-30",
+            "2005-08-29",
+            "2006-08-28",
+            "2007-08-27",
+            "2008-08-25",
+            "2009-08-31",
+            "2010-08-30",
+            "2011-08-29",
+            "2012-08-27",
+            "2013-08-26",
+            "2014-08-25",
+            "2015-08-31",
+            "2016-08-29",
+            "2017-08-28",
+            "2018-08-27",
+            "2019-08-26",
+            "2020-08-31",
+            "2021-08-30",
+            "2022-08-29",
+            "2023-08-28",
+            "2024-08-26",
+            "2025-08-25",
+            "2026-08-31",
+            "2027-08-30",
+            "2028-08-28",
+            "2029-08-27",
+            "2030-08-26",
+            "2031-08-25",
+            "2032-08-30",
+            "2033-08-29",
+            "2034-08-28",
+            "2035-08-27",
+            "2036-08-25",
+            "2037-08-31",
+            "2038-08-30",
+            "2039-08-29",
+            "2040-08-27",
+            "2041-08-26",
+            "2042-08-25",
+            "2043-08-31",
+            "2044-08-29",
+            "2045-08-28",
+            "2046-08-27",
+            "2047-08-26",
+            "2048-08-31",
+            "2049-08-30",
+            "2050-08-29",
+            "2051-08-28",
+            "2052-08-26",
+            "2053-08-25",
+            "2054-08-31",
+            "2055-08-30",
+            "2056-08-28",
+            "2057-08-27",
+            "2058-08-26",
+            "2059-08-25",
+            "2060-08-30",
+            "2061-08-29",
+            "2062-08-28",
+            "2063-08-27",
+            "2064-08-25",
+            "2065-08-31",
+            "2066-08-30",
+            "2067-08-29",
+            "2068-08-27",
+            "2069-08-26",
+            "2070-08-25",
+            "2071-08-31",
+            "2072-08-29",
+            "2073-08-28",
+            "2074-08-27",
+            "2075-08-26",
+            "2076-08-31",
+            "2077-08-30",
+            "2078-08-29",
+            "2079-08-28",
+            "2080-08-26",
+            "2081-08-25",
+            "2082-08-31",
+            "2083-08-30",
+            "2084-08-28",
+            "2085-08-27",
+            "2086-08-26",
+            "2087-08-25",
+            "2088-08-30",
+            "2089-08-29",
+            "2090-08-28",
+            "2091-08-27",
+            "2092-08-25",
+            "2093-08-31",
+            "2094-08-30",
+            "2095-08-29",
+            "2096-08-27",
+            "2097-08-26",
+            "2098-08-25",
+            "2099-08-31"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Late Summer Bank Holiday"
+        }
+      },
+      {
+        "id": "gibraltar-national-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 10
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2014
+          }
+        ],
+        "names": {
+          "en": "Gibraltar National Day"
+        }
+      },
+      {
+        "id": "gibraltar-national-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 10
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2015
+          }
+        ],
+        "names": {
+          "en": "Gibraltar National Day"
+        }
+      },
+      {
+        "id": "gibraltar-national-day-2-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 10
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2015
+          }
+        ],
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday",
+                "saturday"
+              ],
+              "direction": "previous",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Gibraltar National Day (substitute day)",
+          "de": "Gibraltar National Day (Ersatztag)"
+        }
+      }
+    ],
+    "languages": [
+      "en"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "MT",
+    "names": {
+      "en": "Malta",
+      "mt": "Malta"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "mt": "L-Ewwel tas-Sena"
+        }
+      },
+      {
+        "id": "feast-of-saint-pauls-shipwreck-in-malta",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 10
+        },
+        "type": "public",
+        "names": {
+          "en": "Feast of Saint Paul’s Shipwreck in Malta",
+          "mt": "Nawfraġju ta' San Pawl"
+        }
+      },
+      {
+        "id": "saint-joseph",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 19
+        },
+        "type": "public",
+        "names": {
+          "en": "Saint Joseph",
+          "de": "Josefstag",
+          "mt": "San Ġużepp"
+        }
+      },
+      {
+        "id": "freedom-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 31
+        },
+        "type": "public",
+        "names": {
+          "en": "Freedom Day",
+          "mt": "Jum il-Ħelsien"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "mt": "Il-Ġimgħa l-Kbira"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "mt": "Jum il-Ħaddiem"
+        }
+      },
+      {
+        "id": "june-7th",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 7
+        },
+        "type": "public",
+        "names": {
+          "en": "June 7th",
+          "mt": "Sette Giugno"
+        }
+      },
+      {
+        "id": "saints-peter-and-paul",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 29
+        },
+        "type": "public",
+        "names": {
+          "en": "Saints Peter and Paul",
+          "de": "Peter und Paul",
+          "mt": "L-Imnarja"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "mt": "Santa Marija"
+        }
+      },
+      {
+        "id": "victory-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Victory Day",
+          "mt": "Jum il-Vitorja"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 21
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "mt": "Jum l-Indipendenza"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "mt": "Il-Kunċizzjoni"
+        }
+      },
+      {
+        "id": "republic-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 13
+        },
+        "type": "public",
+        "names": {
+          "en": "Republic Day",
+          "mt": "Jum ir-Repubblika"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "mt": "Il-Milied"
+        }
+      }
+    ],
+    "languages": [
+      "mt"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

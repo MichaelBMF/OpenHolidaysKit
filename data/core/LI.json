@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "LI",
+    "names": {
+      "en": "Liechtenstein",
+      "de": "Liechtenstein"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "berchtold-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 2
+        },
+        "type": "bank",
+        "names": {
+          "en": "Berchtold Day",
+          "de": "Berchtoldstag"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige"
+        }
+      },
+      {
+        "id": "candlemas",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "Candlemas",
+          "de": "Lichtmess"
+        }
+      },
+      {
+        "id": "saint-joseph",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 19
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Joseph",
+          "de": "Josefstag"
+        }
+      },
+      {
+        "id": "shrove-tuesday",
+        "date": {
+          "kind": "easter",
+          "offset": -47
+        },
+        "type": "bank",
+        "names": {
+          "en": "Shrove Tuesday",
+          "de": "Faschingsdienstag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Auffahrt"
+        }
+      },
+      {
+        "id": "feiertagsbrucke",
+        "date": {
+          "kind": "easter",
+          "offset": 40
+        },
+        "type": "public",
+        "names": {
+          "en": "Feiertagsbrücke",
+          "de": "Feiertagsbrücke"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam"
+        }
+      },
+      {
+        "id": "feiertagsbrucke-2",
+        "date": {
+          "kind": "easter",
+          "offset": 61
+        },
+        "type": "public",
+        "names": {
+          "en": "Feiertagsbrücke",
+          "de": "Feiertagsbrücke"
+        }
+      },
+      {
+        "id": "staatsfeiertag",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "observance",
+        "names": {
+          "en": "Staatsfeiertag",
+          "de": "Staatsfeiertag"
+        }
+      },
+      {
+        "id": "maria-geburt",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Mariä Geburt",
+          "de": "Mariä Geburt"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "Stephanstag"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "bank",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester"
+        }
+      }
+    ],
+    "languages": [
+      "de"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

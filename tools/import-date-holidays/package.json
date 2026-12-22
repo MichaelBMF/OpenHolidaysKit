@@ -1,0 +1,14 @@
+{
+  "name": "import-date-holidays",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "import": "node import.js",
+    "golden": "python3 -I ../generate-fixtures/generate.py ../../data/core/*.json --out ../../tests/golden",
+    "test": "node --test && python3 -I validate.py && node parity.js"
+  },
+  "dependencies": {
+    "date-holidays": "4.0.1"
+  }
+}

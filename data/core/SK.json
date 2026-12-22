@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "SK",
+    "names": {
+      "en": "Slovakia",
+      "sk": "Slovenská republika"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "sk": "Deň vzniku Slovenskej republiky"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "sk": "Zjavenie Pána"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "sk": "Veľký piatok"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "sk": "Veľká noc"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "sk": "Veľkonočný pondelok"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "sk": "Sviatok práce"
+        }
+      },
+      {
+        "id": "day-of-victory-over-fascism",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2025
+          }
+        ],
+        "names": {
+          "en": "Day of victory over fascism",
+          "sk": "Deň víťazstva nad fašizmom"
+        }
+      },
+      {
+        "id": "day-of-victory-over-fascism-2",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2026
+          }
+        ],
+        "names": {
+          "en": "Day of victory over fascism",
+          "sk": "Deň víťazstva nad fašizmom"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "saints-cyril-and-methodius-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "Saints Cyril and Methodius Day",
+          "sk": "Sviatok svätého Cyrila a Metoda"
+        }
+      },
+      {
+        "id": "slovak-national-uprising-anniversary",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 29
+        },
+        "type": "public",
+        "names": {
+          "en": "Slovak National Uprising anniversary",
+          "sk": "Výročie Slovenského národného povstania"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1994,
+            "to": 2023
+          }
+        ],
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "sk": "Deň Ústavy"
+        }
+      },
+      {
+        "id": "constitution-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 1
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2024
+          }
+        ],
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "sk": "Deň Ústavy"
+        }
+      },
+      {
+        "id": "day-of-our-lady-of-the-seven-sorrows",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 15
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2025
+          }
+        ],
+        "names": {
+          "en": "Day of Our Lady of the Seven Sorrows",
+          "sk": "Sviatok Panny Márie Sedembolestnej"
+        }
+      },
+      {
+        "id": "day-of-our-lady-of-the-seven-sorrows-2",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 15
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2026
+          }
+        ],
+        "names": {
+          "en": "Day of Our Lady of the Seven Sorrows",
+          "sk": "Sviatok Panny Márie Sedembolestnej"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "sk": "Sviatok všetkých svätých"
+        }
+      },
+      {
+        "id": "struggle-for-freedom-and-democracy-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 17
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2024
+          }
+        ],
+        "names": {
+          "en": "Struggle for Freedom and Democracy Day",
+          "sk": "Deň boja za slobodu a demokraciu"
+        }
+      },
+      {
+        "id": "struggle-for-freedom-and-democracy-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 17
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2025
+          }
+        ],
+        "names": {
+          "en": "Struggle for Freedom and Democracy Day",
+          "sk": "Deň boja za slobodu a demokraciu"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "sk": "Štedrý deň"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "sk": "Prvý sviatok vianočný"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "sk": "Druhý sviatok vianočný"
+        }
+      }
+    ],
+    "languages": [
+      "sk"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

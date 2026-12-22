@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "NO",
+    "names": {
+      "en": "Norway",
+      "no": "Norge"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "no": "Første nyttårsdag"
+        }
+      },
+      {
+        "id": "birthday-of-princess-ingrid-alexandra",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 21
+        },
+        "type": "observance",
+        "names": {
+          "en": "Birthday of Princess Ingrid Alexandra",
+          "no": "H.K.H. prinsesse Ingrid Alexandra"
+        }
+      },
+      {
+        "id": "day-of-the-sami-people",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of the Sami people",
+          "no": "Samefolkets dag"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "no": "Morsdag"
+        }
+      },
+      {
+        "id": "valentines-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Valentine’s Day",
+          "de": "Valentinstag",
+          "no": "Valentinsdag"
+        }
+      },
+      {
+        "id": "birthday-of-king-harald-v",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 21
+        },
+        "type": "observance",
+        "names": {
+          "en": "Birthday of King Harald V",
+          "no": "H.M. kong Harald V"
+        }
+      },
+      {
+        "id": "carnival",
+        "date": {
+          "kind": "easter",
+          "offset": -49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Carnival",
+          "de": "Karneval",
+          "no": "Fastelavn"
+        }
+      },
+      {
+        "id": "ash-wednesday",
+        "date": {
+          "kind": "easter",
+          "offset": -46
+        },
+        "type": "observance",
+        "names": {
+          "en": "Ash Wednesday",
+          "de": "Aschermittwoch",
+          "no": "Askeonsdag"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "no": "Kvinnedagen"
+        }
+      },
+      {
+        "id": "palm-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": -7
+        },
+        "type": "observance",
+        "names": {
+          "en": "Palm Sunday",
+          "de": "Palmsonntag",
+          "no": "Palmesøndag"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "public",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "no": "Skjærtorsdag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "no": "Langfredag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "no": "Første påskedag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "no": "Andre påskedag"
+        }
+      },
+      {
+        "id": "april-fools-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "April Fools’ Day",
+          "de": "1. April",
+          "no": "Aprilsnarr"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "no": "Arbeidernes dag"
+        }
+      },
+      {
+        "id": "liberation-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "Liberation Day",
+          "no": "Frigjøringsdagen"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 17
+        },
+        "type": "public",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "no": "Grunnlovsdagen"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "no": "Kristi himmelfartsdag"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "no": "Første pinsedag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "no": "Andre pinsedag"
+        }
+      },
+      {
+        "id": "union-dissolution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 7
+        },
+        "type": "observance",
+        "names": {
+          "en": "Union Dissolution Day",
+          "no": "Unionsoppløsningen"
+        }
+      },
+      {
+        "id": "midsummar-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "Midsummar Eve",
+          "no": "Sankthansaften"
+        }
+      },
+      {
+        "id": "birthday-of-queen-sonja",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 4
+        },
+        "type": "observance",
+        "names": {
+          "en": "Birthday of Queen Sonja",
+          "no": "H.M. dronning Sonja"
+        }
+      },
+      {
+        "id": "birthday-of-crown-prince-haakon-magnus",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 20
+        },
+        "type": "observance",
+        "names": {
+          "en": "Birthday of Crown Prince Haakon Magnus",
+          "no": "H.K.H. kronprins Haakon Magnus"
+        }
+      },
+      {
+        "id": "olsok",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 29
+        },
+        "type": "optional",
+        "names": {
+          "en": "Olsok",
+          "no": "Olsok"
+        }
+      },
+      {
+        "id": "birthday-of-crown-princess-mette-marit",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 19
+        },
+        "type": "observance",
+        "names": {
+          "en": "Birthday of Crown Princess Mette-Marit",
+          "no": "H.K.H. kronprinsesse Mette-Marit"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 11
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Saints’ Day",
+          "no": "Allehelgensaften"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 11
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day",
+          "no": "Farsdag"
+        }
+      },
+      {
+        "id": "first-sunday-of-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 4,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "First Sunday of Advent",
+          "no": "Første søndag i advent"
+        }
+      },
+      {
+        "id": "second-sunday-of-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 3,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "Second Sunday of Advent",
+          "no": "Andre søndag i advent"
+        }
+      },
+      {
+        "id": "third-sunday-of-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 2,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "Third Sunday of Advent",
+          "no": "Tredje søndag i advent"
+        }
+      },
+      {
+        "id": "fourth-sunday-of-advent",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "sunday",
+          "direction": "before",
+          "nth": 1,
+          "month": 12,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "Fourth Sunday of Advent",
+          "no": "Fjerde søndag i advent"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "no": "Julaften"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "no": "Første juledag"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "no": "Andre juledag"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "bank",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "no": "Nyttårsaften"
+        }
+      }
+    ],
+    "languages": [
+      "no"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

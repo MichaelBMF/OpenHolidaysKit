@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "SM",
+    "names": {
+      "en": "San Marino",
+      "it": "San Marino"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "it": "Capodanno"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "it": "Epifania"
+        }
+      },
+      {
+        "id": "feast-of-saint-agatha",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "Feast of Saint Agatha",
+          "it": "Festa di Sant’Agata"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "it": "Domenica di Pasqua"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "it": "Lunedì dell’Angelo"
+        }
+      },
+      {
+        "id": "anniversary-of-the-arengo",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Anniversary of the Arengo",
+          "it": "Anniversario dell'Arengo"
+        }
+      },
+      {
+        "id": "inauguration-ceremony",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Inauguration Ceremony",
+          "it": "Cerimonia di investitura dei Capitani Reggenti"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "it": "Festa del lavoro"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "it": "Festa della mamma"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "it": "Corpus Domini"
+        }
+      },
+      {
+        "id": "liberation-from-fascism",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 28
+        },
+        "type": "public",
+        "names": {
+          "en": "Liberation from Fascism",
+          "it": "Anniversario della caduta del Fascismo e Festa della Libertà"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "it": "Assunzione di Maria"
+        }
+      },
+      {
+        "id": "the-feast-of-san-marino-and-the-republic",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 3
+        },
+        "type": "public",
+        "names": {
+          "en": "The Feast of San Marino and the Republic",
+          "it": "Festa di San Marino e di Fondazione della Repubblica"
+        }
+      },
+      {
+        "id": "cerimonia-di-investitura-dei-capitani-reggenti",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Cerimonia di investitura dei Capitani Reggenti",
+          "it": "Cerimonia di investitura dei Capitani Reggenti"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "it": "Tutti i Santi"
+        }
+      },
+      {
+        "id": "commemoration-of-the-deceased",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 2
+        },
+        "type": "public",
+        "names": {
+          "en": "Commemoration of the deceased",
+          "it": "Commemorazione dei defunti"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "it": "Immacolata Concezione"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "it": "Natale di Gesù"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "it": "Santo Stefano"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "optional",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "it": "Ultimo dell’anno"
+        }
+      }
+    ],
+    "languages": [
+      "it"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

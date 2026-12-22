@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "PL",
+    "names": {
+      "en": "Poland",
+      "pl": "Polska"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "pl": "Nowy Rok"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2011
+          }
+        ],
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige",
+          "pl": "Święto Trzech Króli"
+        }
+      },
+      {
+        "id": "grandmothers-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 21
+        },
+        "type": "observance",
+        "names": {
+          "en": "Grandmother’s Day",
+          "pl": "Dzień Babci"
+        }
+      },
+      {
+        "id": "grandfathers-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 22
+        },
+        "type": "observance",
+        "names": {
+          "en": "Grandfather’s Day",
+          "pl": "Dzień Dziadka"
+        }
+      },
+      {
+        "id": "valentines-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Valentine’s Day",
+          "de": "Valentinstag",
+          "pl": "Walentynki"
+        }
+      },
+      {
+        "id": "polish-science-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 19
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2020
+          }
+        ],
+        "names": {
+          "en": "Polish Science Day",
+          "pl": "Dzień Nauki Polskiej"
+        }
+      },
+      {
+        "id": "national-cursed-soldiers-remembrance-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 1
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2011
+          }
+        ],
+        "names": {
+          "en": "National Cursed Soldiers Remembrance Day",
+          "pl": "Narodowy Dzień Pamięci „Żołnierzy Wyklętych”"
+        }
+      },
+      {
+        "id": "fat-thursday",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2000-03-02",
+            "2001-02-22",
+            "2002-02-07",
+            "2003-02-27",
+            "2004-02-19",
+            "2005-02-03",
+            "2006-02-23",
+            "2007-02-15",
+            "2008-01-31",
+            "2009-02-19",
+            "2010-02-11",
+            "2011-03-03",
+            "2012-02-16",
+            "2013-02-07",
+            "2014-02-27",
+            "2015-02-12",
+            "2016-02-04",
+            "2017-02-23",
+            "2018-02-08",
+            "2019-02-28",
+            "2020-02-20",
+            "2021-02-11",
+            "2022-02-24",
+            "2023-02-16",
+            "2024-02-08",
+            "2025-02-27",
+            "2026-02-12",
+            "2027-02-04",
+            "2028-02-24",
+            "2029-02-08",
+            "2030-02-28",
+            "2031-02-20",
+            "2032-02-05",
+            "2033-02-24",
+            "2034-02-16",
+            "2035-02-01",
+            "2036-02-21",
+            "2037-02-12",
+            "2038-03-04",
+            "2039-02-17",
+            "2040-02-09",
+            "2041-02-28",
+            "2042-02-13",
+            "2043-02-05",
+            "2044-02-25",
+            "2045-02-16",
+            "2046-02-01",
+            "2047-02-21",
+            "2048-02-13",
+            "2049-02-25",
+            "2050-02-17",
+            "2051-02-09",
+            "2052-02-29",
+            "2053-02-13",
+            "2054-02-05",
+            "2055-02-25",
+            "2056-02-10",
+            "2057-03-01",
+            "2058-02-21",
+            "2059-02-06",
+            "2060-02-26",
+            "2061-02-17",
+            "2062-02-02",
+            "2063-02-22",
+            "2064-02-14",
+            "2065-02-05",
+            "2066-02-18",
+            "2067-02-10",
+            "2068-03-01",
+            "2069-02-21",
+            "2070-02-06",
+            "2071-02-26",
+            "2072-02-18",
+            "2073-02-02",
+            "2074-02-22",
+            "2075-02-14",
+            "2076-02-27",
+            "2077-02-18",
+            "2078-02-10",
+            "2079-03-02",
+            "2080-02-15",
+            "2081-02-06",
+            "2082-02-26",
+            "2083-02-11",
+            "2084-02-03",
+            "2085-02-22",
+            "2086-02-07",
+            "2087-02-27",
+            "2088-02-19",
+            "2089-02-10",
+            "2090-02-23",
+            "2091-02-15",
+            "2092-02-07",
+            "2093-02-19",
+            "2094-02-11",
+            "2095-03-03",
+            "2096-02-23",
+            "2097-02-07",
+            "2098-02-27",
+            "2099-02-19"
+          ]
+        },
+        "type": "observance",
+        "names": {
+          "en": "Fat Thursday",
+          "pl": "Tłusty Czwartek"
+        }
+      },
+      {
+        "id": "shrove-tuesday",
+        "date": {
+          "kind": "easter",
+          "offset": -47
+        },
+        "type": "observance",
+        "names": {
+          "en": "Shrove Tuesday",
+          "de": "Faschingsdienstag",
+          "pl": "Ostatki"
+        }
+      },
+      {
+        "id": "ash-wednesday",
+        "date": {
+          "kind": "easter",
+          "offset": -46
+        },
+        "type": "observance",
+        "names": {
+          "en": "Ash Wednesday",
+          "de": "Aschermittwoch",
+          "pl": "Środa Popielcowa"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "pl": "Dzień Kobiet"
+        }
+      },
+      {
+        "id": "mens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 10
+        },
+        "type": "observance",
+        "names": {
+          "en": "Men’s Day",
+          "pl": "Dzień Mężczyzny"
+        }
+      },
+      {
+        "id": "first-day-of-spring-truants-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 21
+        },
+        "type": "observance",
+        "names": {
+          "en": "First Day of Spring / Truant’s Day",
+          "pl": "pierwszy dzień wiosny / Dzień Wagarowicza"
+        }
+      },
+      {
+        "id": "national-day-for-the-remembrance-of-poles-rescuing-jews-under-german-occupation",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 24
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2018
+          }
+        ],
+        "names": {
+          "en": "National Day for the Remembrance of Poles Rescuing Jews under German Occupation",
+          "pl": "Narodowy Dzień Pamięci Polaków ratujących Żydów pod okupacją niemiecką"
+        }
+      },
+      {
+        "id": "baptism-of-poland-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 14
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2019
+          }
+        ],
+        "names": {
+          "en": "Baptism of Poland Day",
+          "pl": "Święto Chrztu Polski"
+        }
+      },
+      {
+        "id": "palm-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": -7
+        },
+        "type": "observance",
+        "names": {
+          "en": "Palm Sunday",
+          "de": "Palmsonntag",
+          "pl": "Niedziela Palmowa"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "school",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "pl": "Wielki Czwartek"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "school",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "pl": "Wielki Piątek"
+        }
+      },
+      {
+        "id": "easter-saturday",
+        "date": {
+          "kind": "easter",
+          "offset": -1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Saturday",
+          "de": "Karsamstag",
+          "pl": "Wielka Sobota"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "pl": "pierwszy dzień Wielkiej Nocy"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "pl": "drugi dzień Wielkiej Nocy"
+        }
+      },
+      {
+        "id": "warsaw-ghetto-uprising-remembrance-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 19
+        },
+        "type": "observance",
+        "names": {
+          "en": "Warsaw Ghetto Uprising Remembrance Day",
+          "pl": "Dzień Pamięci Ofiar Holocaustu i Powstania w Getcie Warszawskim"
+        }
+      },
+      {
+        "id": "international-mother-earth-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 22
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Mother Earth Day",
+          "pl": "Dzień Ziemi"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "pl": "Święto Państwowe"
+        }
+      },
+      {
+        "id": "flag-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 2
+        },
+        "type": "optional",
+        "active": [
+          {
+            "from": 2004
+          }
+        ],
+        "names": {
+          "en": "Flag Day",
+          "pl": "Dzień Flagi Rzeczypospolitej Polskiej"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 3
+        },
+        "type": "public",
+        "names": {
+          "en": "Constitution Day",
+          "pl": "Święto Narodowe Trzeciego Maja"
+        }
+      },
+      {
+        "id": "national-victory-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 8
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2015
+          }
+        ],
+        "names": {
+          "en": "National Victory Day",
+          "pl": "Narodowy Dzień Zwycięstwa"
+        }
+      },
+      {
+        "id": "europe-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 9
+        },
+        "type": "observance",
+        "names": {
+          "en": "Europe Day",
+          "de": "Europatag",
+          "pl": "Dzień Europy"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 26
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "pl": "Dzień Matki"
+        }
+      },
+      {
+        "id": "childrens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Children’s Day",
+          "pl": "Dzień Dziecka"
+        }
+      },
+      {
+        "id": "day-of-struggle-and-martyrdom-of-the-polish-villages",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 12
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "Day of Struggle and Martyrdom of the Polish Villages",
+          "pl": "Dzień Walki i Męczeństwa Wsi Polskiej"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day",
+          "pl": "Dzień Ojca"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "pl": "pierwszy dzień Zielonych Świątek"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "pl": "dzień Bożego Ciała"
+        }
+      },
+      {
+        "id": "national-warsaw-uprising-remembrance-day",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 1
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2009
+          }
+        ],
+        "names": {
+          "en": "National Warsaw Uprising Remembrance Day",
+          "pl": "Narodowy Dzień Pamięci Powstania Warszawskiego"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "pl": "Wniebowzięcie Najświętszej Maryi Panny"
+        }
+      },
+      {
+        "id": "day-of-solidarity-and-freedom",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 31
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2005
+          }
+        ],
+        "names": {
+          "en": "Day of Solidarity and Freedom",
+          "pl": "Dzień Solidarności i Wolności"
+        }
+      },
+      {
+        "id": "anniversary-of-the-outbreak-of-the-second-world-war-in-poland",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Anniversary of the outbreak of the Second World War in Poland",
+          "pl": "Rocznica wybuchu II wojny światowej"
+        }
+      },
+      {
+        "id": "anniversary-of-the-soviet-invasion-of-poland",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 17
+        },
+        "type": "observance",
+        "names": {
+          "en": "Anniversary of the Soviet invasion of Poland",
+          "pl": "Rocznica agresji ZSRR na Polskę"
+        }
+      },
+      {
+        "id": "boys-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 30
+        },
+        "type": "observance",
+        "names": {
+          "en": "Boy’s Day",
+          "pl": "Dzień Chłopaka"
+        }
+      },
+      {
+        "id": "national-day-of-remembrance-for-steadfast-clergy",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 19
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2018
+          }
+        ],
+        "names": {
+          "en": "National Day of Remembrance for Steadfast Clergy",
+          "pl": "Narodowy Dzień Pamięci Duchownych Niezłomnych"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "pl": "Wszystkich Świętych"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 11
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day",
+          "de": "Unabhängigkeitstag",
+          "pl": "Narodowe Święto Niepodległości"
+        }
+      },
+      {
+        "id": "saint-nicholas",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Nicholas",
+          "de": "Sankt Nikolaus",
+          "pl": "Mikołajki"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2025
+          }
+        ],
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "pl": "Wigilia Bożego Narodzenia"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "pl": "pierwszy dzień Bożego Narodzenia"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "pl": "drugi dzień Bożego Narodzenia"
+        }
+      },
+      {
+        "id": "greater-poland-uprising-remebrence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 27
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2021
+          }
+        ],
+        "names": {
+          "en": "Greater Poland Uprising Remebrence Day",
+          "pl": "Narodowy Dzień Pamięci Zwycięskiego Powstania Wielkopolskiego"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "observance",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "pl": "Sylwester"
+        }
+      }
+    ],
+    "languages": [
+      "pl"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

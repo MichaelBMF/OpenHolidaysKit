@@ -3,15 +3,51 @@ name: Sync date-holidays data
 on:
   workflow_dispatch:
     inputs:
-      upstream_ref:
-        description: "date-holidays ref, tag, or commit"
-        required: false
-        default: "master"
+      version:
+        description: Exact date-holidays npm release (x.y.z)
+        type: string
+        required: true
+        default: '4.0.1'
+
+permissions:
+  contents: write
+  pull-requests: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/import-date-holidays
     steps:
       - uses: actions/checkout@v4
-      - name: Sync placeholder
-        run: ./tools/sync-date-holidays/sync.sh
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python3 -m pip install jsonschema==4.26.0
+      - name: Pin release and regenerate data
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          npm install --ignore-scripts --save-exact "date-holidays@$VERSION"
+          npm run import -- --date "$(date -u +%F)"
+          npm run golden
+          npm test
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/sync-date-holidays
+          title: Sync date-holidays ${{ inputs.version }}
+          commit-message: Sync date-holidays ${{ inputs.version }}
+          body-path: data/generated/import-report.md
+          add-paths: |
+            tools/import-date-holidays/package*.json
+            data/core
+            data/generated
+            data/sources/date-holidays
+            tests/golden
