@@ -30,8 +30,9 @@ private struct LawExpectations: Decodable {
     }
 }
 
-@Test func bundledDataLoads() throws {
+@Test func measureBundledLoading() throws {
     let clock = ContinuousClock()
-    let duration = try clock.measure { _ = try HolidayEngine.bundled() }
-    print("HolidayEngine.bundled() took \(duration)")
+    let all = try clock.measure { _ = try HolidayEngine.bundled() }
+    let us = try clock.measure { _ = try HolidayEngine.bundled(countryCodes: ["US"]) }
+    print("Bundled loading: all countries \(all), US only \(us)")
 }

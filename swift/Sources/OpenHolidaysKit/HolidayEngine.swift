@@ -81,8 +81,7 @@ private struct Profile: Sendable {
             throw HolidayDataError.multipleDefaults(parentCode: code)
         }
         return try children.map { child in
-            guard child.code.hasPrefix(code + "-"),
-                  child.code.wholeMatch(of: /[A-Z]{2}(-[A-Z0-9]{1,6})+/) != nil else {
+            guard child.hasValidCode(parent: code) else {
                 throw HolidayDataError.invalidRegionCode(child.code)
             }
             let name = try validatedName(child.names, primary: primary, fallback: child.code)
@@ -138,13 +137,34 @@ extension HolidayEngine {
 }
 
 extension HolidayEngine {
+    private static let bundledResources = (Bundle.module.urls(
+        forResourcesWithExtension: "json", subdirectory: "data"
+    ) ?? []).map { resource in
+        let url = resource as URL
+        return (code: url.deletingPathExtension().lastPathComponent, url: url)
+    }
+
+    /// The sorted country codes from the bundled filenames, without reading the files.
+    public static func bundledCountryCodes() -> [String] {
+        bundledResources.map(\.code).sorted()
+    }
+
     /// Loads the country files shipped with this package, checking their filenames.
     public static func bundled() throws -> HolidayEngine {
-        let resources = Bundle.module.urls(forResourcesWithExtension: "json", subdirectory: "data") ?? []
+        try loadBundled(bundledResources)
+    }
+
+    /// Loads only the requested countries. An empty set or a missing file throws missingBundledData.
+    public static func bundled(countryCodes: Set<String>) throws -> HolidayEngine {
+        let selected = bundledResources.filter { countryCodes.contains($0.code) }
+        guard Set(selected.map(\.code)) == countryCodes else { throw HolidayDataError.missingBundledData }
+        return try loadBundled(selected)
+    }
+
+    private static func loadBundled(_ resources: [(code: String, url: URL)]) throws -> HolidayEngine {
         guard !resources.isEmpty else { throw HolidayDataError.missingBundledData }
         let files = try resources.map { resource in
-            let url = resource as URL
-            return (url.deletingPathExtension().lastPathComponent, try Data(contentsOf: url))
+            (resource.code, try Data(contentsOf: resource.url))
         }
         return try HolidayEngine(files: files)
     }
