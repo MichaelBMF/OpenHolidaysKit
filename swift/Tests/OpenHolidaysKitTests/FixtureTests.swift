@@ -94,6 +94,8 @@ private struct Golden: Decodable {
     let core = sharedTests.deletingLastPathComponent().appendingPathComponent("data/core")
     let files = try FileManager.default.contentsOfDirectory(at: core, includingPropertiesForKeys: nil)
         .filter { $0.pathExtension == "json" }
+    let codes = files.map { $0.deletingPathExtension().lastPathComponent }.sorted()
+    #expect(HolidayEngine.bundledCountryCodes() == codes)
     if files.isEmpty {
         #expect(folders.isEmpty)
         #expect(throws: HolidayDataError.missingBundledData) { try HolidayEngine.bundled() }
@@ -101,10 +103,40 @@ private struct Golden: Decodable {
     }
 
     let engine = try HolidayEngine.bundled()
-    let codes = files.map { $0.deletingPathExtension().lastPathComponent }.sorted()
     #expect(engine.countries().map(\.code) == codes)
     #expect(folders.map(\.lastPathComponent).sorted() == codes)
     try compareGoldenFiles(engine)
+}
+
+@Test func singleCountriesMatchFullBundle() throws {
+    let all = try HolidayEngine.bundled()
+    let types = Set(HolidayType.allCases)
+    for country in all.countries() {
+        let single = try HolidayEngine.bundled(countryCodes: [country.code])
+        #expect(single.countries() == [country])
+        #expect(single.dataVersion == all.dataVersion)
+        let regions = all.regions(in: country.code)
+        #expect(single.regions(in: country.code) == regions)
+        for profile in [country.code] + regionCodes(regions) {
+            #expect(single.holidays(year: 2026, profile: profile, types: types)
+                    == all.holidays(year: 2026, profile: profile, types: types), "\(profile)")
+        }
+    }
+}
+
+@Test func bundledCountrySelection() throws {
+    let engine = try HolidayEngine.bundled(countryCodes: ["US", "DE"])
+    #expect(engine.countries().map(\.code) == ["DE", "US"])
+    #expect(engine.holidays(year: 2026, profile: "FR") == .unsupportedRegion)
+    for codes: Set<String> in [[], ["ZZ"], ["US", "ZZ"], ["us"]] {
+        #expect(throws: HolidayDataError.missingBundledData) {
+            try HolidayEngine.bundled(countryCodes: codes)
+        }
+    }
+}
+
+private func regionCodes(_ regions: [HolidayRegion]) -> [String] {
+    regions.flatMap { [$0.code] + regionCodes($0.children) }
 }
 
 private func compareGoldenFiles(_ engine: HolidayEngine) throws {
@@ -117,10 +149,7 @@ private func compareGoldenFiles(_ engine: HolidayEngine, country: HolidayCountry
     let folder = sharedTests.appendingPathComponent("golden").appendingPathComponent(country.code)
     let files = try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)
         .filter { $0.pathExtension == "json" }
-    func codes(_ regions: [HolidayRegion]) -> [String] {
-        regions.flatMap { [$0.code] + codes($0.children) }
-    }
-    let profiles = [country.code] + codes(engine.regions(in: country.code))
+    let profiles = [country.code] + regionCodes(engine.regions(in: country.code))
     #expect(files.map { $0.deletingPathExtension().lastPathComponent }.sorted() == profiles.sorted())
     for file in files {
         let golden = try JSONDecoder().decode(Golden.self, from: Data(contentsOf: file))

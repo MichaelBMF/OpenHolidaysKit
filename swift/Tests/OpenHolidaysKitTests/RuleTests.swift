@@ -169,6 +169,37 @@ private func dates(_ engine: HolidayEngine, _ year: Int, _ id: String, profile: 
     #expect(dates(engine, 2025, "minus") == ["2025-03-08"])
 }
 
+@Test(arguments: ["", "-a", "a-", "a--b", "a_1", "café", "A1"])
+func invalidRuleIDs(_ id: String) {
+    let item = rule(id, #"{"kind":"fixed","month":1,"day":1}"#)
+    #expect(throws: HolidayDataError.invalidValue("id: \(id)")) {
+        try HolidayEngine(jsonData: [country(item)])
+    }
+}
+
+@Test func invalidCountryFilePatterns() throws {
+    let example = String(decoding: try exampleData(), as: UTF8.self)
+    func replacing(_ original: String, with value: String) -> Data {
+        Data(example.replacingOccurrences(of: original, with: value).utf8)
+    }
+    for version in ["2026.00.1", "2026.13.1", "2026.+1.0", "2026.01.", "2026.01.1.2"] {
+        #expect(throws: HolidayDataError.invalidValue("dataVersion")) {
+            try HolidayEngine(jsonData: [replacing("2026.12.0", with: version)])
+        }
+    }
+    for code in ["ZZ-", "ZZ-X-", "ZZ-X--Y", "ZZ-1234567", "ZZ-Xy", "ZZ-Ä"] {
+        #expect(throws: HolidayDataError.invalidRegionCode(code)) {
+            try HolidayEngine(jsonData: [replacing("ZZ-NO", with: code)])
+        }
+    }
+    #expect(throws: HolidayDataError.invalidValue("languages")) {
+        try HolidayEngine(jsonData: [replacing(#"["en"]"#, with: #"["EN"]"#)])
+    }
+    #expect(throws: HolidayDataError.invalidValue("names")) {
+        try HolidayEngine(jsonData: [replacing(#""de""#, with: #""deu""#)])
+    }
+}
+
 @Test func invalidValuesBeyondFixtures() throws {
     #expect(throws: HolidayDataError.invalidRegionCode("Aa")) {
         try HolidayEngine(jsonData: [country("", code: "Aa")])

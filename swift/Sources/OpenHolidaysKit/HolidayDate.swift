@@ -15,9 +15,19 @@ public struct HolidayDate: Hashable, Comparable, Codable, Sendable, CustomString
     }
 
     public init?(isoString: String) {
-        guard let match = isoString.wholeMatch(of: /([0-9]{4})-([0-9]{2})-([0-9]{2})/),
-              let year = Int(match.1), let month = Int(match.2), let day = Int(match.3)
-        else { return nil }
+        var bytes = isoString.utf8.makeIterator()
+        func number(_ width: Int) -> Int? {
+            var value = 0
+            for _ in 0..<width {
+                guard let byte = bytes.next(), (UInt8(ascii: "0")...UInt8(ascii: "9")).contains(byte)
+                else { return nil }
+                value = value * 10 + Int(byte - UInt8(ascii: "0"))
+            }
+            return value
+        }
+        guard let year = number(4), bytes.next() == UInt8(ascii: "-"),
+              let month = number(2), bytes.next() == UInt8(ascii: "-"),
+              let day = number(2), bytes.next() == nil else { return nil }
         self.init(year: year, month: month, day: day)
     }
 

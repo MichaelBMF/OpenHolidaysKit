@@ -15,8 +15,16 @@ struct Omissible<Value: Decodable & Sendable>: Decodable, Sendable {
 extension KeyedDecodingContainer {
     func decode<T>(_ type: Omissible<T>.Type, forKey key: Key) throws -> Omissible<T> {
         guard contains(key) else { return Omissible(wrappedValue: nil) }
-        return try Omissible(from: superDecoder(forKey: key))
+        return Omissible(wrappedValue: try decode(T.self, forKey: key))
     }
+}
+
+private let lowercase = UInt8(ascii: "a")...UInt8(ascii: "z")
+private let uppercase = UInt8(ascii: "A")...UInt8(ascii: "Z")
+private let digits = UInt8(ascii: "0")...UInt8(ascii: "9")
+
+private func isLanguageCode(_ code: String) -> Bool {
+    code.utf8.count == 2 && code.utf8.allSatisfy(lowercase.contains)
 }
 
 struct CountryFile: Decodable {
@@ -59,19 +67,32 @@ struct CountryFile: Decodable {
         @Omissible var isDefault: Bool?
         @Omissible var rules: [RuleEntry]?
         @Omissible var subdivisions: [Subdivision]?
+
+        func hasValidCode(parent: String) -> Bool {
+            let prefix = (parent + "-").utf8
+            guard code.utf8.starts(with: prefix) else { return false }
+            let suffix = code.utf8.dropFirst(prefix.count)
+            let parts = suffix.split(separator: UInt8(ascii: "-"), omittingEmptySubsequences: false)
+            return parts.allSatisfy { part in
+                (1...6).contains(part.count) && part.allSatisfy { uppercase.contains($0) || digits.contains($0) }
+            }
+        }
     }
 
     func validatedCountry() throws -> HolidayCountry {
         guard schemaVersion == 1 else { throw HolidayDataError.unsupportedSchemaVersion(schemaVersion) }
-        guard dataVersion.wholeMatch(of: /[0-9]{4}\.(0[1-9]|1[0-2])\.[0-9]+/) != nil else {
+        let version = dataVersion.split(separator: ".", maxSplits: 2, omittingEmptySubsequences: false)
+        guard version.count == 3, version[0].utf8.count == 4, version[1].utf8.count == 2,
+              !version[2].isEmpty, version.allSatisfy({ $0.utf8.allSatisfy(digits.contains) }),
+              let month = Int(version[1]), (1...12).contains(month) else {
             throw HolidayDataError.invalidValue("dataVersion")
         }
-        guard country.code.wholeMatch(of: /[A-Z]{2}/) != nil else {
+        guard country.code.utf8.count == 2, country.code.utf8.allSatisfy(uppercase.contains) else {
             throw HolidayDataError.invalidRegionCode(country.code)
         }
         let languages = country.languages
         guard let primary = languages.first, Set(languages).count == languages.count,
-              languages.allSatisfy({ $0.wholeMatch(of: /[a-z]{2}/) != nil }) else {
+              languages.allSatisfy(isLanguageCode) else {
             throw HolidayDataError.invalidValue("languages")
         }
         let years = country.years
@@ -89,7 +110,7 @@ struct CountryFile: Decodable {
 
 func validatedName(_ names: [String: String], primary: String, fallback: String) throws -> HolidayName {
     guard names["en"] != nil,
-          names.allSatisfy({ $0.key.wholeMatch(of: /[a-z]{2}/) != nil && !$0.value.isEmpty }) else {
+          names.allSatisfy({ isLanguageCode($0.key) && !$0.value.isEmpty }) else {
         throw HolidayDataError.invalidValue("names")
     }
     return HolidayName(translations: names, primaryLanguage: primary, fallback: fallback)
@@ -106,7 +127,10 @@ struct RuleEntry: Decodable, Sendable {
     init(from decoder: Decoder) throws {
         let fields = try decoder.container(keyedBy: Keys.self)
         id = try fields.decode(String.self, forKey: .id)
-        guard id.wholeMatch(of: /[a-z0-9]+(-[a-z0-9]+)*/) != nil else {
+        let parts = id.utf8.split(separator: UInt8(ascii: "-"), omittingEmptySubsequences: false)
+        guard parts.allSatisfy({ part in
+            !part.isEmpty && part.allSatisfy { lowercase.contains($0) || digits.contains($0) }
+        }) else {
             throw HolidayDataError.invalidValue("id: \(id)")
         }
         if fields.contains(.removed) {
