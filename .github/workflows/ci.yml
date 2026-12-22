@@ -3,22 +3,45 @@ name: CI
 on:
   pull_request:
   push:
-    branches:
-      - main
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
-  scaffold:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build
+      - run: swift test
+
+  linux:
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build
+      - run: swift test
+
+  resources:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate scaffold
+      - name: Compare bundled data with data/core
+        run: diff -ru data/core swift/Sources/OpenHolidaysKit/Resources/data
+      - name: Validate country files and fixtures against the V1 schema
         run: |
-          test -f README.md
-          test -f LICENSE
-          test -f NOTICE.md
-          test -f data/LICENSE.md
-          test -d specs
-          test -d swift
-          test -d kotlin
-          test -d tests
-          test -d tools
+          python3 -m pip install jsonschema==4.23.0
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator
+
+          schema = json.loads(Path("data/schema/holidays.schema.json").read_text())
+          validator = Draft202012Validator(schema)
+          for folder in ("data/core", "tests/fixtures/valid"):
+              for path in Path(folder).glob("*.json"):
+                  print(path)
+                  validator.validate(json.loads(path.read_text()))
+          PY

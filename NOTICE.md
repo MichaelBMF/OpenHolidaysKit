@@ -27,5 +27,9 @@ Its implementation code is ISC licensed. Its holiday YAML data has separate
 data licensing and attribution requirements. Imported YAML snapshots and data
 derived from them must not be relicensed as MIT.
 
-The exact upstream commit and license copy must be stored under
-`data/sources/date-holidays/` for every imported snapshot.
+The exact upstream release and license copy must be stored under
+`data/sources/date-holidays/` for every import.
+
+The runtime data in `data/core/` is derived from `date-holidays` data by commenthol and
+contributors (https://github.com/commenthol/date-holidays), licensed under CC BY-SA 4.0, and is
+distributed under the same license.

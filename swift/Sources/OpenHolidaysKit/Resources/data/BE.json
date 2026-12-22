@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "BE",
+    "names": {
+      "en": "Belgium",
+      "de": "Belgien",
+      "fr": "Belgique",
+      "nl": "België"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An",
+          "nl": "Nieuwjaar"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Epiphany",
+          "de": "Erscheinung des Herrn",
+          "fr": "l’Épiphanie",
+          "nl": "Driekoningen"
+        }
+      },
+      {
+        "id": "valentines-day",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 14
+        },
+        "type": "observance",
+        "names": {
+          "en": "Valentine’s Day",
+          "de": "Valentinstag",
+          "fr": "Saint-Valentin",
+          "nl": "Valentijnsdag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques",
+          "nl": "Pasen"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques",
+          "nl": "Paasmaandag"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "Fête du travail",
+          "nl": "Dag van de Arbeid"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "fr": "Fête des Mères",
+          "nl": "Moederdag"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "fr": "Ascension",
+          "nl": "Hemelvaartsdag"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "fr": "Pentecôte",
+          "nl": "Pinksteren"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "fr": "Lundi de Pentecôte",
+          "nl": "Pinkstermaandag"
+        }
+      },
+      {
+        "id": "national-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 21
+        },
+        "type": "public",
+        "names": {
+          "en": "National Holiday",
+          "de": "Nationalfeiertag",
+          "fr": "Fête nationale",
+          "nl": "Nationale feestdag"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption",
+          "nl": "Tenhemelopneming"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint",
+          "nl": "Allerheiligen"
+        }
+      },
+      {
+        "id": "all-souls-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 2
+        },
+        "type": "observance",
+        "names": {
+          "en": "All Souls’ Day",
+          "de": "Allerseelen",
+          "fr": "Fête des morts",
+          "nl": "Allerzielen"
+        }
+      },
+      {
+        "id": "armistice-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 11
+        },
+        "type": "public",
+        "names": {
+          "en": "Armistice Day",
+          "de": "Waffenstillstand",
+          "fr": "Armistice",
+          "nl": "Wapenstilstand"
+        }
+      },
+      {
+        "id": "kings-feast",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 15
+        },
+        "type": "observance",
+        "names": {
+          "en": "King’s Feast",
+          "de": "Festtag des Königs",
+          "fr": "Fête du Roi",
+          "nl": "Koningsdag"
+        }
+      },
+      {
+        "id": "saint-nicholas",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Nicholas",
+          "de": "Sankt Nikolaus",
+          "fr": "Saint-Nicolas",
+          "nl": "Sinterklaas"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël",
+          "nl": "Kerstmis"
+        }
+      }
+    ],
+    "languages": [
+      "fr",
+      "nl",
+      "de"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "BE-BRU",
+        "names": {
+          "en": "Bruxelles",
+          "fr": "Bruxelles"
+        },
+        "rules": [
+          {
+            "id": "iris-festival",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 8
+            },
+            "type": "observance",
+            "names": {
+              "en": "Iris Festival",
+              "de": "Iris Festival",
+              "fr": "Fête de l'Iris",
+              "nl": "Feest van de Iris"
+            }
+          }
+        ]
+      },
+      {
+        "code": "BE-DE",
+        "names": {
+          "en": "Deutschsprachige Gemeinschaft",
+          "fr": "Deutschsprachige Gemeinschaft"
+        },
+        "rules": [
+          {
+            "id": "kings-feast",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 15
+            },
+            "type": "observance",
+            "names": {
+              "en": "Day of the German-speaking Community",
+              "de": "Tag der Deutschsprachigen Gemeinschaft",
+              "fr": "Jour de la Communauté Germanophone",
+              "nl": "Feestdag van de Duitstalige Gemeenschap"
+            }
+          }
+        ]
+      },
+      {
+        "code": "BE-VLG",
+        "names": {
+          "en": "Vlaamse Gemeenschap",
+          "fr": "Vlaamse Gemeenschap"
+        },
+        "rules": [
+          {
+            "id": "day-of-the-flemish-community",
+            "date": {
+              "kind": "fixed",
+              "month": 7,
+              "day": 11
+            },
+            "type": "observance",
+            "names": {
+              "en": "Day of the Flemish Community",
+              "de": "Feiertag der Flämischen Gemeinschaft",
+              "fr": "Fête de la Communauté flamande",
+              "nl": "Feestdag van de Vlaamse Gemeenschap"
+            }
+          },
+          {
+            "id": "all-souls-day",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 2
+            },
+            "type": "observance",
+            "names": {
+              "en": "All Souls’ Day",
+              "de": "Allerseelen",
+              "fr": "Fête des morts",
+              "nl": "Allerzielen"
+            }
+          },
+          {
+            "id": "kings-feast",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 15
+            },
+            "type": "observance",
+            "names": {
+              "en": "King’s Feast",
+              "de": "Festtag des Königs",
+              "fr": "Fête du Roi",
+              "nl": "Koningsdag"
+            }
+          },
+          {
+            "id": "boxing-day",
+            "date": {
+              "kind": "fixed",
+              "month": 12,
+              "day": 26
+            },
+            "type": "observance",
+            "names": {
+              "en": "Boxing Day",
+              "de": "2. Weihnachtstag",
+              "fr": "Lendemain de Noël",
+              "nl": "Tweede kerstdag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "BE-WAL",
+        "names": {
+          "en": "Communauté française",
+          "fr": "Communauté française"
+        },
+        "rules": [
+          {
+            "id": "french-community-holiday",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 27
+            },
+            "type": "observance",
+            "names": {
+              "en": "French Community Holiday",
+              "de": "Tag der Französischsprachigen Gemeinschaft",
+              "fr": "La fête de la communauté française",
+              "nl": "Feestdag van de Franse Gemeenschap"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

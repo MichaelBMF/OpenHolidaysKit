@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "HU",
+    "names": {
+      "en": "Hungary",
+      "hu": "Magyarország"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "hu": "újév"
+        }
+      },
+      {
+        "id": "memorial-day-of-the-republic",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Memorial Day of the Republic",
+          "hu": "a köztársaság emléknapja"
+        }
+      },
+      {
+        "id": "memorial-day-for-the-victims-of-the-communist-dictatorships",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 25
+        },
+        "type": "observance",
+        "names": {
+          "en": "Memorial Day for the Victims of the Communist Dictatorships",
+          "hu": "a kommunista diktatúrák áldozatainak emléknapja"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "hu": "nemzetközi nőnap"
+        }
+      },
+      {
+        "id": "national-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "National Day",
+          "hu": "1848-as forradalom"
+        }
+      },
+      {
+        "id": "memorial-day-for-the-victims-of-the-holocaust",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 16
+        },
+        "type": "observance",
+        "names": {
+          "en": "Memorial Day for the Victims of the Holocaust",
+          "hu": "a holokauszt áldozatainak emléknapja"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "hu": "nagypéntek"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "hu": "húsvétvasárnap"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "hu": "húsvéthétfő"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "hu": "a munka ünnepe"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "hu": "anyák napja"
+        }
+      },
+      {
+        "id": "national-defense-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 21
+        },
+        "type": "observance",
+        "names": {
+          "en": "National Defense Day",
+          "hu": "honvédelmi nap"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "hu": "pünkösdvasárnap"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "hu": "pünkösdhétfő"
+        }
+      },
+      {
+        "id": "day-of-national-unity",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 4
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of National Unity",
+          "hu": "a nemzeti összetartozás napja"
+        }
+      },
+      {
+        "id": "day-of-the-independent-hungary",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 19
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of the Independent Hungary",
+          "hu": "a független Magyarország napja"
+        }
+      },
+      {
+        "id": "saint-stephens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 20
+        },
+        "type": "public",
+        "names": {
+          "en": "Saint Stephen’s Day",
+          "hu": "Szent István ünnepe"
+        }
+      },
+      {
+        "id": "memorial-day-for-the-martyrs-of-arad",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Memorial Day for the Martyrs of Arad",
+          "hu": "az aradi vértanúk emléknapja"
+        }
+      },
+      {
+        "id": "national-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 23
+        },
+        "type": "public",
+        "names": {
+          "en": "National Day",
+          "hu": "1956-os forradalom"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "hu": "mindenszentek"
+        }
+      },
+      {
+        "id": "saint-nicholas",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Nicholas",
+          "de": "Sankt Nikolaus",
+          "hu": "Mikulás"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "optional",
+        "active": [
+          {
+            "to": 2023
+          }
+        ],
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "hu": "szenteste"
+        }
+      },
+      {
+        "id": "christmas-eve-2",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2026
+          }
+        ],
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "hu": "szenteste"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "hu": "karácsony"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "hu": "karácsony másnapja"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "observance",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "hu": "Szilveszter"
+        }
+      },
+      {
+        "id": "autumn-school-holiday",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-10-30"
+        },
+        "type": "school",
+        "names": {
+          "en": "Autumn school holiday",
+          "hu": "Őszi szünet"
+        }
+      },
+      {
+        "id": "autumn-school-holiday-2",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-10-31"
+        },
+        "type": "school",
+        "names": {
+          "en": "Autumn school holiday",
+          "hu": "Őszi szünet"
+        }
+      },
+      {
+        "id": "autumn-school-holiday-3",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-11-02"
+        },
+        "type": "school",
+        "names": {
+          "en": "Autumn school holiday",
+          "hu": "Őszi szünet"
+        }
+      },
+      {
+        "id": "autumn-school-holiday-4",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-11-03"
+        },
+        "type": "school",
+        "names": {
+          "en": "Autumn school holiday",
+          "hu": "Őszi szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-12-22"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday-2",
+        "date": {
+          "kind": "oneOff",
+          "date": "2023-12-27"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday-3",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-01-02"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday-4",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-01-03"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday-5",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-01-04"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "winter-school-holiday-6",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-01-05"
+        },
+        "type": "school",
+        "names": {
+          "en": "Winter school holiday",
+          "hu": "Téli szünet"
+        }
+      },
+      {
+        "id": "bridge-day",
+        "date": {
+          "kind": "oneOff",
+          "date": "2022-03-14"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "bridge-day-2",
+        "date": {
+          "kind": "oneOff",
+          "date": "2022-10-31"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "bridge-day-3",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-08-19"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "christmas-eve-3",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-12-24"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "hu": "szenteste"
+        }
+      },
+      {
+        "id": "bridge-day-4",
+        "date": {
+          "kind": "oneOff",
+          "date": "2024-12-27"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "bridge-day-5",
+        "date": {
+          "kind": "oneOff",
+          "date": "2025-05-02"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "bridge-day-6",
+        "date": {
+          "kind": "oneOff",
+          "date": "2025-10-24"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "christmas-eve-4",
+        "date": {
+          "kind": "oneOff",
+          "date": "2025-12-24"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "hu": "szenteste"
+        }
+      },
+      {
+        "id": "bridge-day-7",
+        "date": {
+          "kind": "oneOff",
+          "date": "2026-01-02"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      },
+      {
+        "id": "bridge-day-8",
+        "date": {
+          "kind": "oneOff",
+          "date": "2026-08-21"
+        },
+        "type": "bank",
+        "names": {
+          "en": "Bridge Day",
+          "hu": "Pihenőnap"
+        }
+      }
+    ],
+    "languages": [
+      "hu"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "OpenHolidaysKit test data",
+    "url": "https://github.com/MichaelBMF/OpenHolidaysKit",
+    "license": "CC0-1.0",
+    "revision": "1"
+  },
+  "country": {
+    "code": "ZZ",
+    "names": {
+      "en": "Example Country",
+      "de": "Beispielland"
+    },
+    "languages": [
+      "en"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year's Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "new-years-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year's Day (substitute day)"
+        },
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "previous",
+              "weekday": "friday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "orthodox-easter",
+        "date": {
+          "kind": "orthodoxEaster",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Orthodox Easter"
+        }
+      },
+      {
+        "id": "independence-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 4
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence Day"
+        },
+        "shift": {
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "previous",
+              "weekday": "friday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        }
+      },
+      {
+        "id": "repentance-day",
+        "date": {
+          "kind": "weekdayRelative",
+          "weekday": "wednesday",
+          "direction": "before",
+          "nth": 1,
+          "month": 11,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "Day of Repentance and Prayer"
+        }
+      },
+      {
+        "id": "jubilee-2017",
+        "date": {
+          "kind": "oneOff",
+          "date": "2017-10-31"
+        },
+        "type": "public",
+        "names": {
+          "en": "Jubilee Day"
+        }
+      },
+      {
+        "id": "feast-of-sacrifice",
+        "date": {
+          "kind": "dateList",
+          "dates": [
+            "2006-01-10",
+            "2006-12-31",
+            "2026-05-27"
+          ]
+        },
+        "type": "public",
+        "names": {
+          "en": "Feast of the Sacrifice"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother's Day"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day"
+        }
+      },
+      {
+        "id": "christmas-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day (substitute day)"
+        },
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "saturday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            },
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "tuesday"
+            }
+          ]
+        }
+      }
+    ],
+    "subdivisions": [
+      {
+        "code": "ZZ-NO",
+        "names": {
+          "en": "North"
+        },
+        "rules": [
+          {
+            "id": "reformation-day",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 31
+            },
+            "type": "public",
+            "names": {
+              "en": "Reformation Day"
+            },
+            "active": []
+          }
+        ],
+        "subdivisions": [
+          {
+            "code": "ZZ-NO-CITY",
+            "names": {
+              "en": "North City"
+            },
+            "isDefault": true,
+            "rules": [
+              {
+                "id": "repentance-day",
+                "date": {
+                  "kind": "weekdayRelative",
+                  "weekday": "wednesday",
+                  "direction": "before",
+                  "nth": 1,
+                  "month": 11,
+                  "day": 23
+                },
+                "type": "public",
+                "names": {
+                  "en": "Day of Repentance and Prayer"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "code": "ZZ-SO",
+        "names": {
+          "en": "South"
+        },
+        "rules": [
+          {
+            "id": "christmas-eve",
+            "removed": true
+          }
+        ]
+      }
+    ]
+  }
+}

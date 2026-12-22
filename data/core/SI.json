@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "SI",
+    "names": {
+      "en": "Slovenia",
+      "sl": "Republika Slovenija"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "sl": "novo leto"
+        }
+      },
+      {
+        "id": "new-years-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 2
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 1954
+          },
+          {
+            "from": 2017
+          }
+        ],
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "sl": "novo leto"
+        }
+      },
+      {
+        "id": "preseren-day-the-slovenian-cultural-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 8
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1991
+          }
+        ],
+        "names": {
+          "en": "Prešeren Day, the Slovenian Cultural Holiday",
+          "sl": "Prešernov dan, slovenski kulturni praznik"
+        }
+      },
+      {
+        "id": "international-womens-day",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 8
+        },
+        "type": "observance",
+        "names": {
+          "en": "International Women’s Day",
+          "de": "Internationaler Frauentag",
+          "sl": "Mednarodni dan žena"
+        }
+      },
+      {
+        "id": "st-georges-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 23
+        },
+        "type": "observance",
+        "names": {
+          "en": "St. George’s Day",
+          "sl": "Jurjevanje"
+        }
+      },
+      {
+        "id": "carnival",
+        "date": {
+          "kind": "easter",
+          "offset": -49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Carnival",
+          "de": "Karneval",
+          "sl": "Pust"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "sl": "velikonočna nedelja"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "sl": "velikonočni ponedeljek"
+        }
+      },
+      {
+        "id": "day-of-uprising-against-occupation",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 27
+        },
+        "type": "public",
+        "names": {
+          "en": "Day of Uprising Against Occupation",
+          "sl": "dan upora proti okupatorju"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1949
+          }
+        ],
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "sl": "praznik dela"
+        }
+      },
+      {
+        "id": "labour-day-2",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 2
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1949
+          }
+        ],
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "sl": "praznik dela"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "sl": "binkošti"
+        }
+      },
+      {
+        "id": "primoz-trubar-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 8
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2010
+          }
+        ],
+        "names": {
+          "en": "Primož Trubar Day",
+          "sl": "dan Primoža Trubarja"
+        }
+      },
+      {
+        "id": "statehood-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 25
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1991
+          }
+        ],
+        "names": {
+          "en": "Statehood Day",
+          "sl": "dan državnosti"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 1992
+          }
+        ],
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "sl": "Marijino vnebovzetje"
+        }
+      },
+      {
+        "id": "unification-of-prekmurje-slovenes-with-the-mother-nation",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 17
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2006
+          }
+        ],
+        "names": {
+          "en": "Unification of Prekmurje Slovenes with the Mother Nation",
+          "sl": "združitev prekmurskih Slovencev z matičnim narodom"
+        }
+      },
+      {
+        "id": "return-of-primorska-to-the-motherland",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 15
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2005
+          }
+        ],
+        "names": {
+          "en": "Return of Primorska to the Motherland",
+          "sl": "priključitev Primorske k matični domovini"
+        }
+      },
+      {
+        "id": "slovenian-sports-day",
+        "date": {
+          "kind": "fixed",
+          "month": 9,
+          "day": 23
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2020
+          }
+        ],
+        "names": {
+          "en": "Slovenian Sports Day",
+          "sl": "dan slovenskega športa"
+        }
+      },
+      {
+        "id": "sovereignty-day",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 25
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2015
+          }
+        ],
+        "names": {
+          "en": "Sovereignty Day",
+          "sl": "dan suverenosti"
+        }
+      },
+      {
+        "id": "reformation-day",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 31
+        },
+        "type": "public",
+        "names": {
+          "en": "Reformation Day",
+          "sl": "dan reformacije"
+        }
+      },
+      {
+        "id": "day-of-remembrance-for-the-dead",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Day of Remembrance for the Dead",
+          "sl": "dan spomina na mrtve"
+        }
+      },
+      {
+        "id": "st-martins-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 11
+        },
+        "type": "observance",
+        "names": {
+          "en": "St. Martin’s Day",
+          "sl": "Martinovanje"
+        }
+      },
+      {
+        "id": "rudolf-maister-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 23
+        },
+        "type": "observance",
+        "active": [
+          {
+            "from": 2015
+          }
+        ],
+        "names": {
+          "en": "Rudolf Maister Day",
+          "sl": "dan Rudolfa Maistra"
+        }
+      },
+      {
+        "id": "saint-nicholas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Saint Nicholas Day",
+          "sl": "Miklavž"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 1952
+          },
+          {
+            "from": 1991
+          }
+        ],
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "sl": "božič"
+        }
+      },
+      {
+        "id": "independence-and-unity-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Independence and Unity Day",
+          "sl": "dan samostojnosti in enotnosti"
+        }
+      }
+    ],
+    "languages": [
+      "sl"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

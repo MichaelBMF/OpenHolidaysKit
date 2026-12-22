@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "MC",
+    "names": {
+      "en": "Monaco",
+      "fr": "Monaco"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "fr": "Nouvel An"
+        }
+      },
+      {
+        "id": "saint-devotas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 27
+        },
+        "type": "public",
+        "names": {
+          "en": "Saint Devota’s Day",
+          "fr": "Sainte Dévote"
+        }
+      },
+      {
+        "id": "saint-devotas-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 27
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Saint Devota’s Day (substitute day)",
+          "de": "Sainte Dévote (Ersatztag)",
+          "fr": "Sainte Dévote (jour substitut)"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "observance",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fr": "Vendredi saint"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fr": "Pâques"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fr": "Lundi de Pâques"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "fr": "1er mai"
+        }
+      },
+      {
+        "id": "labour-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Labour Day (substitute day)",
+          "de": "Tag der Arbeit (Ersatztag)",
+          "fr": "1er mai (jour substitut)"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "fr": "Ascension"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "fr": "Lundi de Pentecôte"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam",
+          "fr": "la Fête-Dieu"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "fr": "Assomption"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "fr": "Toussaint"
+        }
+      },
+      {
+        "id": "h-s-h-the-sovereign-princes-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 19
+        },
+        "type": "public",
+        "names": {
+          "en": "H.S.H. the Sovereign Prince’s Day",
+          "fr": "La Fête du Prince"
+        }
+      },
+      {
+        "id": "h-s-h-the-sovereign-princes-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 19
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "H.S.H. the Sovereign Prince’s Day (substitute day)",
+          "de": "La Fête du Prince (Ersatztag)",
+          "fr": "La Fête du Prince (jour substitut)"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis",
+          "fr": "Immaculée Conception"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fr": "Noël"
+        }
+      },
+      {
+        "id": "christmas-day-substitute",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "shift": {
+          "substituteOnly": true,
+          "cases": [
+            {
+              "on": [
+                "sunday"
+              ],
+              "direction": "next",
+              "weekday": "monday"
+            }
+          ]
+        },
+        "names": {
+          "en": "Christmas Day (substitute day)",
+          "de": "Weihnachten (Ersatztag)",
+          "fr": "Noël (jour substitut)"
+        }
+      }
+    ],
+    "languages": [
+      "fr"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

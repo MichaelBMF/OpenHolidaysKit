@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "AT",
+    "names": {
+      "en": "Austria",
+      "de": "Österreich"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr"
+        }
+      },
+      {
+        "id": "epiphany",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Epiphany",
+          "de": "Heilige Drei Könige"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "optional",
+        "active": [
+          {
+            "to": 2018
+          }
+        ],
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag"
+        }
+      },
+      {
+        "id": "easter-saturday",
+        "date": {
+          "kind": "easter",
+          "offset": -1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Saturday",
+          "de": "Karsamstag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "observance",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag"
+        }
+      },
+      {
+        "id": "staatsfeiertag",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Staatsfeiertag",
+          "de": "Staatsfeiertag"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "observance",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag"
+        }
+      },
+      {
+        "id": "corpus-christi",
+        "date": {
+          "kind": "easter",
+          "offset": 60
+        },
+        "type": "public",
+        "names": {
+          "en": "Corpus Christi",
+          "de": "Fronleichnam"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt"
+        }
+      },
+      {
+        "id": "national-holiday",
+        "date": {
+          "kind": "fixed",
+          "month": 10,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "National Holiday",
+          "de": "Nationalfeiertag"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen"
+        }
+      },
+      {
+        "id": "immaculate-conception",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 8
+        },
+        "type": "public",
+        "names": {
+          "en": "Immaculate Conception",
+          "de": "Mariä Empfängnis"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "bank",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "bank",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester"
+        }
+      }
+    ],
+    "languages": [
+      "de"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    },
+    "subdivisions": [
+      {
+        "code": "AT-1",
+        "names": {
+          "en": "Burgenland",
+          "de": "Burgenland"
+        },
+        "rules": [
+          {
+            "id": "martinstag",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 11
+            },
+            "type": "observance",
+            "names": {
+              "en": "Martinstag",
+              "de": "Martinstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-2",
+        "names": {
+          "en": "Carinthia",
+          "de": "Kärnten"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "school",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag"
+            }
+          },
+          {
+            "id": "tag-der-volksabstimmung",
+            "date": {
+              "kind": "fixed",
+              "month": 10,
+              "day": 10
+            },
+            "type": "observance",
+            "names": {
+              "en": "Tag der Volksabstimmung",
+              "de": "Tag der Volksabstimmung"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-3",
+        "names": {
+          "en": "Lower Austria",
+          "de": "Niederösterreich"
+        },
+        "rules": [
+          {
+            "id": "leopoldi-tag",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 15
+            },
+            "type": "optional",
+            "names": {
+              "en": "Leopoldi-Tag",
+              "de": "Leopoldi-Tag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-4",
+        "names": {
+          "en": "Upper Austria",
+          "de": "Oberösterreich"
+        },
+        "rules": [
+          {
+            "id": "florian",
+            "date": {
+              "kind": "fixed",
+              "month": 5,
+              "day": 4
+            },
+            "type": "observance",
+            "names": {
+              "en": "Florian",
+              "de": "Florian"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-5",
+        "names": {
+          "en": "Salzburg",
+          "de": "Land Salzburg"
+        },
+        "rules": [
+          {
+            "id": "rupert",
+            "date": {
+              "kind": "fixed",
+              "month": 9,
+              "day": 24
+            },
+            "type": "observance",
+            "names": {
+              "en": "Rupert",
+              "de": "Rupert"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-6",
+        "names": {
+          "en": "Styria",
+          "de": "Steiermark"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "school",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-7",
+        "names": {
+          "en": "Tyrol",
+          "de": "Tirol"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "school",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-8",
+        "names": {
+          "en": "Vorarlberg",
+          "de": "Vorarlberg"
+        },
+        "rules": [
+          {
+            "id": "saint-joseph",
+            "date": {
+              "kind": "fixed",
+              "month": 3,
+              "day": 19
+            },
+            "type": "school",
+            "names": {
+              "en": "Saint Joseph",
+              "de": "Josefstag"
+            }
+          }
+        ]
+      },
+      {
+        "code": "AT-9",
+        "names": {
+          "en": "Vienna",
+          "de": "Wien"
+        },
+        "rules": [
+          {
+            "id": "leopoldi-tag",
+            "date": {
+              "kind": "fixed",
+              "month": 11,
+              "day": 15
+            },
+            "type": "optional",
+            "names": {
+              "en": "Leopoldi-Tag",
+              "de": "Leopoldi-Tag"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

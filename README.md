@@ -6,8 +6,10 @@ implementations for Swift and Kotlin.
 
 ## Status
 
-This repository is in the planning and scaffold phase. The first implementation
-target is a small Germany/Bavaria subset with shared golden fixtures.
+The [Swift 6 engine](swift/README.md) implements the [V1 specifications](specs/) and accepts
+injected country files. It bundles data for 55 countries in Europe and North America, imported
+from `date-holidays` (CC BY-SA 4.0). See the [compatibility matrix](specs/compatibility.md).
+Kotlin follows later.
 
 ## Goals
 
@@ -22,8 +24,6 @@ target is a small Germany/Bavaria subset with shared golden fixtures.
 - No public web API.
 - No UI.
 - No app-specific integration.
-- No full `date-holidays` data import before the data license strategy is
-  finalized.
 - No school holiday support in the first MVP.
 
 ## Repository Layout

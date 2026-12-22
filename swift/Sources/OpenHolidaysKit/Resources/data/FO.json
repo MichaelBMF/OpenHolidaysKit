@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "FO",
+    "names": {
+      "en": "Faroe Islands",
+      "fo": "Føroyar",
+      "da": "Færøerne"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "fo": "Nýggjársdagur",
+          "da": "Nytårsdag"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "public",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "fo": "Skírhósdagur",
+          "da": "Skærtorsdag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "fo": "Langafríggjadagur",
+          "da": "Langfredag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "fo": "Páskadagur",
+          "da": "Påskedag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "fo": "Annar páskadagur",
+          "da": "Anden påskedag"
+        }
+      },
+      {
+        "id": "flag-day",
+        "date": {
+          "kind": "fixed",
+          "month": 4,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Flag Day",
+          "fo": "Flaggdagur",
+          "da": "Flagdag"
+        }
+      },
+      {
+        "id": "great-prayer-day",
+        "date": {
+          "kind": "easter",
+          "offset": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Great Prayer Day",
+          "fo": "Dýri biðidagur"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "fo": "Kristi Himmalsferðardagur",
+          "da": "Kristi Himmelfartsdag"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "fo": "Hvítusunnudagur",
+          "da": "Pinsedag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "fo": "Annar hvítusunnudagur",
+          "da": "Anden Pinsedag"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 5
+        },
+        "type": "public",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "fo": "Grundlógardagur",
+          "da": "Grundlovsdag"
+        }
+      },
+      {
+        "id": "st-olavs-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 28
+        },
+        "type": "observance",
+        "names": {
+          "en": "St.Olav’s Eve",
+          "da": "Sankt Olavsaften"
+        }
+      },
+      {
+        "id": "st-olavs-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 29
+        },
+        "type": "observance",
+        "names": {
+          "en": "St.Olav’s Day",
+          "fo": "Ólavsøka",
+          "da": "Sankt Olavs Dag"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "fo": "Jólaaftan",
+          "da": "Juleaftensdag"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "fo": "Fyrsti jóladagur",
+          "da": "Juledag"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "fo": "Fyrsti gerandisdagur eftir jóladag",
+          "da": "Anden Juledag"
+        }
+      },
+      {
+        "id": "new-years-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 31
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Eve",
+          "de": "Silvester",
+          "fo": "Nýggjársaftan",
+          "da": "Nytårsaften"
+        }
+      }
+    ],
+    "languages": [
+      "fo",
+      "da"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

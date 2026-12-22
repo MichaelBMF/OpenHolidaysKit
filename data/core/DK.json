@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "DK",
+    "names": {
+      "en": "Denmark",
+      "da": "Danmark"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "da": "Nytårsdag"
+        }
+      },
+      {
+        "id": "fastelavn",
+        "date": {
+          "kind": "easter",
+          "offset": -48
+        },
+        "type": "observance",
+        "names": {
+          "en": "Fastelavn",
+          "da": "Fastelavn"
+        }
+      },
+      {
+        "id": "maundy-thursday",
+        "date": {
+          "kind": "easter",
+          "offset": -3
+        },
+        "type": "public",
+        "names": {
+          "en": "Maundy Thursday",
+          "de": "Gründonnerstag",
+          "da": "Skærtorsdag"
+        }
+      },
+      {
+        "id": "good-friday",
+        "date": {
+          "kind": "easter",
+          "offset": -2
+        },
+        "type": "public",
+        "names": {
+          "en": "Good Friday",
+          "de": "Karfreitag",
+          "da": "Langfredag"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "da": "Påskedag"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "da": "Anden påskedag"
+        }
+      },
+      {
+        "id": "prayer-day",
+        "date": {
+          "kind": "easter",
+          "offset": 26
+        },
+        "type": "public",
+        "active": [
+          {
+            "to": 2023
+          }
+        ],
+        "names": {
+          "en": "Prayer Day",
+          "de": "Buß- und Bettag",
+          "da": "Store Bededag"
+        }
+      },
+      {
+        "id": "ascension-day",
+        "date": {
+          "kind": "easter",
+          "offset": 39
+        },
+        "type": "public",
+        "names": {
+          "en": "Ascension Day",
+          "de": "Christi Himmelfahrt",
+          "da": "Kristi Himmelfartsdag"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "observance",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "da": "1. maj"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 2,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "da": "Mors Dag"
+        }
+      },
+      {
+        "id": "constitution-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Constitution Day",
+          "de": "Tag der Verfassung",
+          "da": "Grundlovsdag"
+        }
+      },
+      {
+        "id": "pentecost",
+        "date": {
+          "kind": "easter",
+          "offset": 49
+        },
+        "type": "public",
+        "names": {
+          "en": "Pentecost",
+          "de": "Pfingstsonntag",
+          "da": "Pinsedag"
+        }
+      },
+      {
+        "id": "whit-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 50
+        },
+        "type": "public",
+        "names": {
+          "en": "Whit Monday",
+          "de": "Pfingstmontag",
+          "da": "Anden Pinsedag"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "observance",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "da": "Juleaftensdag"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "da": "Juledag"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "da": "Anden Juledag"
+        }
+      }
+    ],
+    "languages": [
+      "da"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

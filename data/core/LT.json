@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.0",
+  "source": {
+    "name": "date-holidays",
+    "url": "https://github.com/commenthol/date-holidays",
+    "license": "CC-BY-SA-4.0",
+    "revision": "4.0.1"
+  },
+  "country": {
+    "code": "LT",
+    "names": {
+      "en": "Lithuania",
+      "lt": "Lietuva"
+    },
+    "rules": [
+      {
+        "id": "new-years-day",
+        "date": {
+          "kind": "fixed",
+          "month": 1,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "New Year’s Day",
+          "de": "Neujahr",
+          "lt": "Naujieji metai"
+        }
+      },
+      {
+        "id": "day-of-restoration-of-the-state-of-lithuania",
+        "date": {
+          "kind": "fixed",
+          "month": 2,
+          "day": 16
+        },
+        "type": "public",
+        "names": {
+          "en": "Day of Restoration of the State of Lithuania",
+          "lt": "Lietuvos valstybės atkūrimo diena"
+        }
+      },
+      {
+        "id": "day-of-restoration-of-independence-of-lithuania",
+        "date": {
+          "kind": "fixed",
+          "month": 3,
+          "day": 11
+        },
+        "type": "public",
+        "names": {
+          "en": "Day of Restoration of Independence of Lithuania",
+          "lt": "Lietuvos nepriklausomybės atkūrimo diena"
+        }
+      },
+      {
+        "id": "easter-sunday",
+        "date": {
+          "kind": "easter",
+          "offset": 0
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Sunday",
+          "de": "Ostersonntag",
+          "lt": "Velykos"
+        }
+      },
+      {
+        "id": "easter-monday",
+        "date": {
+          "kind": "easter",
+          "offset": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Easter Monday",
+          "de": "Ostermontag",
+          "lt": "Velykų pirmadienis"
+        }
+      },
+      {
+        "id": "labour-day",
+        "date": {
+          "kind": "fixed",
+          "month": 5,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "Labour Day",
+          "de": "Tag der Arbeit",
+          "lt": "Tarptautinė darbo diena"
+        }
+      },
+      {
+        "id": "mothers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 5
+        },
+        "type": "observance",
+        "names": {
+          "en": "Mother’s Day",
+          "de": "Muttertag",
+          "lt": "Motinos diena"
+        }
+      },
+      {
+        "id": "fathers-day",
+        "date": {
+          "kind": "nthWeekdayInMonth",
+          "weekday": "sunday",
+          "nth": 1,
+          "month": 6
+        },
+        "type": "observance",
+        "names": {
+          "en": "Father’s Day",
+          "lt": "Tėvo diena"
+        }
+      },
+      {
+        "id": "st-johns-day",
+        "date": {
+          "kind": "fixed",
+          "month": 6,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "St. John’s Day",
+          "lt": "Joninės, Rasos"
+        }
+      },
+      {
+        "id": "statehood-day",
+        "date": {
+          "kind": "fixed",
+          "month": 7,
+          "day": 6
+        },
+        "type": "public",
+        "names": {
+          "en": "Statehood Day",
+          "lt": "Valstybės diena"
+        }
+      },
+      {
+        "id": "assumption",
+        "date": {
+          "kind": "fixed",
+          "month": 8,
+          "day": 15
+        },
+        "type": "public",
+        "names": {
+          "en": "Assumption",
+          "de": "Mariä Himmelfahrt",
+          "lt": "Žolinė"
+        }
+      },
+      {
+        "id": "all-saints-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 1
+        },
+        "type": "public",
+        "names": {
+          "en": "All Saints’ Day",
+          "de": "Allerheiligen",
+          "lt": "Visų šventųjų diena"
+        }
+      },
+      {
+        "id": "all-souls-day",
+        "date": {
+          "kind": "fixed",
+          "month": 11,
+          "day": 2
+        },
+        "type": "public",
+        "active": [
+          {
+            "from": 2020
+          }
+        ],
+        "names": {
+          "en": "All Souls’ Day",
+          "de": "Allerseelen",
+          "lt": "Vėlinės"
+        }
+      },
+      {
+        "id": "christmas-eve",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 24
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Eve",
+          "de": "Heiliger Abend",
+          "lt": "Šv. Kūčios"
+        }
+      },
+      {
+        "id": "christmas-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 25
+        },
+        "type": "public",
+        "names": {
+          "en": "Christmas Day",
+          "de": "Weihnachten",
+          "lt": "Šv. Kalėdos"
+        }
+      },
+      {
+        "id": "boxing-day",
+        "date": {
+          "kind": "fixed",
+          "month": 12,
+          "day": 26
+        },
+        "type": "public",
+        "names": {
+          "en": "Boxing Day",
+          "de": "2. Weihnachtstag",
+          "lt": "2. Kalėdų diena"
+        }
+      }
+    ],
+    "languages": [
+      "lt"
+    ],
+    "years": {
+      "from": 2000,
+      "to": 2099
+    }
+  }
+}

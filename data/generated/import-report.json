@@ -1,0 +1,2265 @@
+{
+  "upstream": {
+    "package": "date-holidays",
+    "version": "4.0.1"
+  },
+  "countries": [
+    {
+      "code": "AD",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 3,
+      "rules": {
+        "converted": 30,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "AD-07",
+          "id": "andorra-la-vella-festival",
+          "rule": "1st friday in August P4D since 2024 and prior to 2026",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "AD-07",
+          "id": "andorra-la-vella-festival-2",
+          "rule": "1st saturday in August P3D since 2026 and prior to 2027",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "AL",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 31,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "AL",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "AL",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "AT",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 10,
+      "rules": {
+        "converted": 30,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "BA",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 5,
+      "rules": {
+        "converted": 24,
+        "precomputed": 7
+      },
+      "precomputed": [
+        {
+          "profile": "BA",
+          "id": "orthodox-new-year",
+          "rule": "julian 01-01",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "BA",
+          "id": "assumption-2",
+          "rule": "julian 08-15",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "BA",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "BA",
+          "id": "islamic-new-year",
+          "rule": "1 Muharram",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "BA",
+          "id": "birthday-of-muhammad-mawlid",
+          "rule": "12 Rabi al-awwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "BA",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah P4D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "BA",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal P3D",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "BE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 5,
+      "rules": {
+        "converted": 25,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "BG",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "BY",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 10,
+        "precomputed": 1
+      },
+      "precomputed": [
+        {
+          "profile": "BY",
+          "id": "christmas-day",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "CA",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 14,
+      "rules": {
+        "converted": 59,
+        "precomputed": 21
+      },
+      "precomputed": [
+        {
+          "profile": "CA",
+          "id": "mothers-day",
+          "rule": "2nd sunday after 05-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA",
+          "id": "fathers-day",
+          "rule": "3rd sunday after 06-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-AB",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-AB",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-BC",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-BC",
+          "id": "family-day-2",
+          "rule": "2nd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-BC",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-MB",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-MB",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-NB",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-NS",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-NT",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-NU",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-ON",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-ON",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-PE",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-PE",
+          "id": "gold-cup-parade-day",
+          "rule": "3rd friday after 08-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-QC",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-SK",
+          "id": "family-day",
+          "rule": "3rd monday after 02-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-SK",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CA-YT",
+          "id": "thanksgiving",
+          "rule": "2nd monday after 10-01",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "CA-NL",
+          "rule": "1st monday in August",
+          "reason": "no inherited rule to remove"
+        },
+        {
+          "profile": "CA-NT",
+          "rule": "easter",
+          "reason": "no inherited rule to remove"
+        },
+        {
+          "profile": "CA-QC",
+          "rule": "11-11",
+          "reason": "no inherited rule to remove"
+        },
+        {
+          "profile": "CA-QC",
+          "rule": "12-26",
+          "reason": "no inherited rule to remove"
+        }
+      ]
+    },
+    {
+      "code": "CH",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 27,
+      "rules": {
+        "converted": 157,
+        "precomputed": 15
+      },
+      "precomputed": [
+        {
+          "profile": "CH",
+          "id": "federal-day-of-thanksgiving-repentance-and-prayer",
+          "rule": "3rd sunday after 09-01",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CH-ZH",
+          "id": "knabenschiessen",
+          "rule": "monday after 2nd saturday in September 13:00",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "CH-UR",
+          "id": "boxing-day-2",
+          "rule": "12-26 not on monday, friday",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "CH-GL",
+          "id": "nafelser-fahrt",
+          "rule": "Thursday after 04-02 if is observance holiday then next Thursday",
+          "reason": "invalid or overlapping shift cases"
+        },
+        {
+          "profile": "CH-AR",
+          "id": "boxing-day-3",
+          "rule": "12-26 not on monday",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "CH-AI",
+          "id": "boxing-day",
+          "rule": "12-26",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CH-AI",
+          "id": "boxing-day-4",
+          "rule": "12-26 not on tuesday, saturday",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "CH-VD",
+          "id": "monday-after-federal-day-of-thanksgiving-repentance-and-prayer",
+          "rule": "monday after 3rd sunday in September",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "CH-VS",
+          "id": "monday-after-federal-day-of-thanksgiving-repentance-and-prayer-2",
+          "rule": "monday after 3rd sunday after 09-01",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "CH-NE",
+          "id": "2-janvier",
+          "rule": "01-02 on monday",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "CH-NE",
+          "id": "berchtoldstag",
+          "rule": "01-02",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CH-NE",
+          "id": "monday-after-federal-day-of-thanksgiving-repentance-and-prayer",
+          "rule": "monday after 3rd sunday in September",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "CH-NE",
+          "id": "boxing-day",
+          "rule": "12-26",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "CH-NE",
+          "id": "boxing-day-5",
+          "rule": "12-26 on monday",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "CH-GE",
+          "id": "jeune-genevois",
+          "rule": "thursday after 1st sunday after 09-01",
+          "reason": "unsupported relative date or year crossing"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "CY",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "CZ",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 18,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "DE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 24,
+      "rules": {
+        "converted": 79,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "DE",
+          "id": "memorial-day",
+          "rule": "6th sunday before 12-25",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "DE-BW",
+          "id": "reformation-day-2",
+          "rule": "10-31",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "DE-BB",
+          "rule": "2017-10-31",
+          "reason": "no exact conversion, no occurrences"
+        },
+        {
+          "profile": "DE-MV",
+          "rule": "2017-10-31",
+          "reason": "no exact conversion, no occurrences"
+        },
+        {
+          "profile": "DE-SN",
+          "rule": "2017-10-31",
+          "reason": "no exact conversion, no occurrences"
+        },
+        {
+          "profile": "DE-ST",
+          "rule": "2017-10-31",
+          "reason": "no exact conversion, no occurrences"
+        },
+        {
+          "profile": "DE-TH",
+          "rule": "2017-10-31",
+          "reason": "no exact conversion, no occurrences"
+        }
+      ]
+    },
+    {
+      "code": "DK",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 16,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "EE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 24,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "ES",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 28,
+      "rules": {
+        "converted": 133,
+        "precomputed": 11
+      },
+      "precomputed": [
+        {
+          "profile": "ES-CB",
+          "id": "maundy-thursday",
+          "rule": "easter -3",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-CB",
+          "id": "la-bien-aparecida-2",
+          "rule": "substitutes 09-15 if Sunday then next Monday",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-CB",
+          "id": "dia-de-la-constitucion-espanola-2",
+          "rule": "substitutes 12-06 if sunday then next monday",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-CE",
+          "id": "arafat-day",
+          "rule": "9 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ES-CT-B",
+          "id": "whit-monday",
+          "rule": "easter 50",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-MC",
+          "id": "saint-joseph",
+          "rule": "03-19",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-MC",
+          "id": "dia-de-la-region-de-murcia",
+          "rule": "06-09",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-ML",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ES-ML",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ES-VC",
+          "id": "san-juan",
+          "rule": "06-24",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "ES-VC",
+          "id": "christmas-day-2",
+          "rule": "substitutes 12-25 if sunday then next monday",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "ES-NC",
+          "rule": "substitutes 12-06 if sunday then next monday",
+          "reason": "no inherited rule to remove"
+        }
+      ]
+    },
+    {
+      "code": "FI",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 15,
+        "precomputed": 3
+      },
+      "precomputed": [
+        {
+          "profile": "FI",
+          "id": "midsummer-eve",
+          "rule": "friday after 06-19",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "FI",
+          "id": "midsummer-day",
+          "rule": "saturday after 06-20",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "FI",
+          "id": "all-saints-day",
+          "rule": "saturday after 10-31",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "FO",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "FR",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 11,
+      "rules": {
+        "converted": 37,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "FR-BL",
+          "rule": "easter -47",
+          "reason": "upstream excludes type Observance"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 6,
+      "rules": {
+        "converted": 36,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "GB",
+          "id": "early-may-bank-holiday",
+          "rule": "1st monday in May",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "GB",
+          "id": "spring-bank-holiday",
+          "rule": "1st monday before 06-01",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "GG",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 18,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "GG",
+          "id": "early-may-bank-holiday",
+          "rule": "1st monday in May",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "GG",
+          "id": "spring-bank-holiday",
+          "rule": "1st monday before 06-01",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "GI",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 23,
+        "precomputed": 3
+      },
+      "precomputed": [
+        {
+          "profile": "GI",
+          "id": "spring-bank-holiday",
+          "rule": "1st monday before 06-01",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "GI",
+          "id": "workers-memorial-day",
+          "rule": "04-28",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "GI",
+          "id": "late-summer-bank-holiday",
+          "rule": "monday before September",
+          "reason": "unsupported relative date or year crossing"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "GI",
+          "rule": "1st monday in May",
+          "reason": "no inherited rule to remove"
+        }
+      ]
+    },
+    {
+      "code": "GR",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 14,
+        "precomputed": 1
+      },
+      "precomputed": [
+        {
+          "profile": "GR",
+          "id": "labour-day",
+          "rule": "05-01",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "HR",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 3,
+      "rules": {
+        "converted": 22,
+        "precomputed": 8
+      },
+      "precomputed": [
+        {
+          "profile": "HR",
+          "id": "statehood-day",
+          "rule": "06-25 #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "HR",
+          "id": "independence-day-2",
+          "rule": "10-08 #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "HR",
+          "id": "remembrance-day",
+          "rule": "11-18 #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "HR",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "HR",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "HR",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "HR",
+          "id": "yom-kippur",
+          "rule": "1 Tishrei",
+          "reason": "Hebrew calendar"
+        },
+        {
+          "profile": "HR",
+          "id": "yom-kippur-2",
+          "rule": "10 Tishrei",
+          "reason": "Hebrew calendar"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "HR",
+          "rule": "10-08",
+          "reason": "upstream excludes type observence"
+        }
+      ]
+    },
+    {
+      "code": "HU",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 46,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "IE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 14,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "IE",
+          "id": "st-patricks-day-2-substitute",
+          "rule": "03-17 and if saturday then next monday if sunday then next monday",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "IE",
+          "id": "st-stephens-day-2-substitute",
+          "rule": "12-26 and if saturday then next monday if sunday then next monday",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "IM",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 19,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "IM",
+          "id": "early-may-bank-holiday",
+          "rule": "1st monday in May",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "IM",
+          "id": "spring-bank-holiday",
+          "rule": "1st monday before 06-01",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "IS",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 25,
+        "precomputed": 3
+      },
+      "precomputed": [
+        {
+          "profile": "IS",
+          "id": "bondadagur",
+          "rule": "friday after 01-18",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "IS",
+          "id": "first-day-of-summer",
+          "rule": "thursday after 04-18",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "IS",
+          "id": "first-day-of-winter",
+          "rule": "saturday after 10-21",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "IT",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 12,
+      "rules": {
+        "converted": 21,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "JE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 19,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "JE",
+          "id": "early-may-bank-holiday",
+          "rule": "1st monday in May",
+          "reason": "disable/enable exceptions"
+        },
+        {
+          "profile": "JE",
+          "id": "spring-bank-holiday",
+          "rule": "1st monday before 06-01",
+          "reason": "disable/enable exceptions"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "LI",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 25,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "LT",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 16,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "LU",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 8,
+        "precomputed": 5
+      },
+      "precomputed": [
+        {
+          "profile": "LU",
+          "id": "easter-monday",
+          "rule": "easter 1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "LU",
+          "id": "labour-day",
+          "rule": "05-01",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "LU",
+          "id": "whit-monday",
+          "rule": "easter 50",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "LU",
+          "id": "national-holiday-2",
+          "rule": "06-23",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "LU",
+          "id": "boxing-day",
+          "rule": "12-26",
+          "reason": "partial-year bound"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "LU",
+          "rule": "01-23",
+          "reason": "partial-year bound, no occurrences"
+        }
+      ]
+    },
+    {
+      "code": "LV",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "MC",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 18,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "MD",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 3,
+      "rules": {
+        "converted": 12,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "MD",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25 P2D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "MD",
+          "id": "wine-day",
+          "rule": "1st saturday in October P2D",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "ME",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 24,
+        "precomputed": 17
+      },
+      "precomputed": [
+        {
+          "profile": "ME",
+          "id": "christmas-eve",
+          "rule": "julian 12-24",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "christmas-day",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "boxing-day",
+          "rule": "julian 12-26",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "orthodox-new-year",
+          "rule": "julian 01-01",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "good-friday",
+          "rule": "orthodox -2",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "ME",
+          "id": "easter-sunday",
+          "rule": "orthodox",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "ME",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal P3D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "ME",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah P3D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "ME",
+          "id": "islamic-new-year",
+          "rule": "1 Muharram",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "birthday-of-muhammad-mawlid",
+          "rule": "12 Rabi al-awwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "laylat-al-mi-raj",
+          "rule": "27 Rajab",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "laylat-al-bara-at",
+          "rule": "15 Shaban",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "first-day-of-ramadan",
+          "rule": "1 Ramadan",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "laylat-al-qadr",
+          "rule": "27 Ramadan",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "pesach",
+          "rule": "15 Nisan P2D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "ME",
+          "id": "rosh-hashanah",
+          "rule": "1 Tishrei",
+          "reason": "Hebrew calendar"
+        },
+        {
+          "profile": "ME",
+          "id": "yom-kippur",
+          "rule": "10 Tishrei P2D",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "MK",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 30,
+        "precomputed": 9
+      },
+      "precomputed": [
+        {
+          "profile": "MK",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25 and if sunday then next monday",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "orthodox-christmas-substitute",
+          "rule": "julian 12-25 and if sunday then next monday",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal and if sunday then next monday",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "end-of-ramadan-eid-al-fitr-substitute",
+          "rule": "1 Shawwal and if sunday then next monday",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "orthodox-christmas-eve",
+          "rule": "julian 12-24",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "epiphany",
+          "rule": "julian 01-06",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "assumption",
+          "rule": "julian 08-15",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "MK",
+          "id": "yom-kippur",
+          "rule": "10 Tishrei",
+          "reason": "Hebrew calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "MT",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 14,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "MX",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 10,
+        "precomputed": 7
+      },
+      "precomputed": [
+        {
+          "profile": "MX",
+          "id": "constitution-day",
+          "rule": "02-05",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "constitution-day-2",
+          "rule": "1st monday in February",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "benito-juarezs-birthday",
+          "rule": "03-21",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "change-of-federal-government",
+          "rule": "10-01 every 6 years since 2024",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "revolution-day",
+          "rule": "11-20",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "revolution-day-2",
+          "rule": "3rd monday in November",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "MX",
+          "id": "change-of-federal-government-2",
+          "rule": "12-01 every 6 years since 1934",
+          "reason": "partial-year bound"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "NL",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 10,
+      "rules": {
+        "converted": 42,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "NL-LI",
+          "id": "carnival",
+          "rule": "easter -49 P3D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "NL-NB",
+          "id": "carnival",
+          "rule": "easter -49 P3D",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "NO",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 37,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "PL",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 48,
+        "precomputed": 1
+      },
+      "precomputed": [
+        {
+          "profile": "PL",
+          "id": "fat-thursday",
+          "rule": "Thursday before easter -46",
+          "reason": "unsupported relative date or year crossing"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "PT",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "RO",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 21,
+        "precomputed": 1
+      },
+      "precomputed": [
+        {
+          "profile": "RO",
+          "id": "new-years-day",
+          "rule": "01-01 P2DT",
+          "reason": "multi-day duration"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "RS",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 17,
+        "precomputed": 6
+      },
+      "precomputed": [
+        {
+          "profile": "RS",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "RS",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RS",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RS",
+          "id": "yom-kippur",
+          "rule": "10 Tishrei",
+          "reason": "Hebrew calendar"
+        },
+        {
+          "profile": "RS",
+          "id": "saint-sava-day",
+          "rule": "julian 01-14",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "RS",
+          "id": "saint-vitus-day",
+          "rule": "julian 06-15",
+          "reason": "Julian calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "RU",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 30,
+      "rules": {
+        "converted": 71,
+        "precomputed": 20
+      },
+      "precomputed": [
+        {
+          "profile": "RU",
+          "id": "new-year-holiday",
+          "rule": "01-02 P5D",
+          "reason": "multi-day duration"
+        },
+        {
+          "profile": "RU",
+          "id": "christmas-day",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "RU-AD",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-AD",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-BA",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-BA",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-CE",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-CE",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-CR",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-CR",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-DA",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-DA",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-IN",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-IN",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-KB",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-KB",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-KC",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-KC",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-TA",
+          "id": "uraza-bayram",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "RU-TA",
+          "id": "kurban-bayram",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "SE",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 28,
+        "precomputed": 4
+      },
+      "precomputed": [
+        {
+          "profile": "SE",
+          "id": "midsummer-eve",
+          "rule": "friday after 06-19",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "SE",
+          "id": "midsummer-day",
+          "rule": "saturday after 06-20",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "SE",
+          "id": "halloween",
+          "rule": "friday after 10-30 12:00",
+          "reason": "expression differs from upstream output"
+        },
+        {
+          "profile": "SE",
+          "id": "all-saints-day",
+          "rule": "saturday after 10-31",
+          "reason": "expression differs from upstream output"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "SI",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 26,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "SJ",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 37,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "SK",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 21,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "SM",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 20,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "UA",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 38,
+        "precomputed": 2
+      },
+      "precomputed": [
+        {
+          "profile": "UA",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25 and if saturday, sunday then next monday prior to 2023",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "UA",
+          "id": "orthodox-christmas-substitute",
+          "rule": "julian 12-25 and if saturday, sunday then next monday prior to 2023",
+          "reason": "Julian calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "US",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 54,
+      "rules": {
+        "converted": 148,
+        "precomputed": 43
+      },
+      "precomputed": [
+        {
+          "profile": "US",
+          "id": "election-day",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-AK",
+          "id": "sewards-day",
+          "rule": "monday before April",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-AK",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "US-CA",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-DE",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-DE",
+          "id": "election-day-2",
+          "rule": "tuesday after 1st monday in November in even years",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-DC",
+          "id": "columbus-day",
+          "rule": "2nd monday in October",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-DC",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-FL",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-GA",
+          "id": "confederate-memorial-day-2",
+          "rule": "monday before 05-01 #1",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-GA",
+          "id": "state-holiday",
+          "rule": "monday before 05-01 #2",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-GA",
+          "id": "robert-e-lees-birthday",
+          "rule": "friday after 4th thursday in November #1",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-GA",
+          "id": "state-holiday-2",
+          "rule": "friday after 4th thursday in November #2",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-HI",
+          "id": "election-day-2",
+          "rule": "tuesday after 1st monday in November in even years",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-IL",
+          "id": "election-day-2",
+          "rule": "tuesday after 1st monday in November in even years",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-IN",
+          "id": "primary-election-day",
+          "rule": "tuesday after 1st monday in May",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-IN",
+          "id": "election-day-3",
+          "rule": "tuesday after 1st monday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-IN",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-IA",
+          "id": "columbus-day",
+          "rule": "2nd monday in October",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-IA",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-LA",
+          "id": "election-day-2",
+          "rule": "tuesday after 1st monday in November in even years",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-ME",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-MD",
+          "id": "service-reduction-day",
+          "rule": "friday before 1st monday before 06-01 since 2009 and prior to 2016",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-MD",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-MN",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "US-MT",
+          "id": "election-day-3",
+          "rule": "tuesday after 1st monday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-NH",
+          "id": "election-day-2",
+          "rule": "tuesday after 1st monday in November in even years",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-NH",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-NJ",
+          "id": "election-day-3",
+          "rule": "tuesday after 1st monday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-NM",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-NM",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-NY",
+          "id": "election-day-3",
+          "rule": "tuesday after 1st monday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-NC",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-OK",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-SD",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "unsupported expression"
+        },
+        {
+          "profile": "US-TX",
+          "id": "day-after-thanksgiving-day",
+          "rule": "friday after 4th thursday in November",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-VT",
+          "id": "columbus-day",
+          "rule": "2nd monday in October",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-VT",
+          "id": "indigenous-peoples-day",
+          "rule": "2nd monday in October #1",
+          "reason": "partial-year bound"
+        },
+        {
+          "profile": "US-VA",
+          "id": "lee-jackson-day",
+          "rule": "friday before 3rd monday in January prior to 2021",
+          "reason": "unsupported relative date or year crossing"
+        },
+        {
+          "profile": "US-VA",
+          "id": "election-day-4",
+          "rule": "tuesday after 1st monday in November in even years since 2020",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-VA",
+          "id": "election-day",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle"
+        },
+        {
+          "profile": "US-WI",
+          "id": "election-day-3",
+          "rule": "tuesday after 1st monday in November",
+          "reason": "unsupported relative date or year crossing"
+        }
+      ],
+      "errors": [],
+      "notes": [
+        {
+          "profile": "US-DE",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-IL",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-IN",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-LA",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-MT",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-NH",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-NJ",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-NY",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        },
+        {
+          "profile": "US-NC",
+          "rule": "12-24",
+          "reason": "no exact conversion, no occurrences"
+        },
+        {
+          "profile": "US-WI",
+          "rule": "tuesday after 1st monday in November every 4 years since 1848",
+          "reason": "year cycle, no occurrences"
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "years": {
+        "from": 2000,
+        "to": 2099
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 33,
+        "precomputed": 0
+      },
+      "precomputed": [],
+      "errors": [],
+      "notes": []
+    },
+    {
+      "code": "XK",
+      "years": {
+        "from": 2000,
+        "to": 2076
+      },
+      "profiles": 1,
+      "rules": {
+        "converted": 8,
+        "precomputed": 3
+      },
+      "precomputed": [
+        {
+          "profile": "XK",
+          "id": "orthodox-christmas",
+          "rule": "julian 12-25",
+          "reason": "Julian calendar"
+        },
+        {
+          "profile": "XK",
+          "id": "end-of-ramadan-eid-al-fitr",
+          "rule": "1 Shawwal",
+          "reason": "Islamic calendar"
+        },
+        {
+          "profile": "XK",
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "rule": "10 Dhu al-Hijjah",
+          "reason": "Islamic calendar"
+        }
+      ],
+      "errors": [],
+      "notes": []
+    }
+  ],
+  "parity": {
+    "profiles": 284,
+    "years": 100,
+    "profileYears": 26767,
+    "differences": 0
+  }
+}
