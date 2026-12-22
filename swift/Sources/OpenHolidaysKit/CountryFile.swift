@@ -75,7 +75,8 @@ struct CountryFile: Decodable {
             throw HolidayDataError.invalidValue("languages")
         }
         let years = country.years
-        guard years.from <= years.to, years.from >= 1, years.to <= 9999 else {
+        guard years.from <= years.to, HolidayDate.validYears.contains(years.from),
+              HolidayDate.validYears.contains(years.to) else {
             throw HolidayDataError.invalidValue("years")
         }
         return HolidayCountry(

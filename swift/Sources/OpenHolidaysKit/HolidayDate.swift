@@ -1,11 +1,13 @@
 /// A Gregorian civil date with no time or time zone.
 public struct HolidayDate: Hashable, Comparable, Codable, Sendable, CustomStringConvertible {
+    static let validYears = 1...9999
+
     public let year: Int
     public let month: Int
     public let day: Int
 
     public init?(year: Int, month: Int, day: Int) {
-        guard (1...9999).contains(year), (1...12).contains(month),
+        guard Self.validYears.contains(year), (1...12).contains(month),
               (1...Self.daysInMonth(year, month)).contains(day) else { return nil }
         self.year = year
         self.month = month

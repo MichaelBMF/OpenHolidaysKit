@@ -35,6 +35,24 @@ func exampleData() throws -> Data {
     #expect(engine.regions(in: "zz").isEmpty)
 }
 
+private extension HolidayDataError {
+    var caseName: String {
+        switch self {
+        case .malformedData: "malformedData"
+        case .unsupportedSchemaVersion: "unsupportedSchemaVersion"
+        case .invalidValue: "invalidValue"
+        case .invalidDate: "invalidDate"
+        case .yearCrossingRule: "yearCrossingRule"
+        case .duplicateRuleID: "duplicateRuleID"
+        case .duplicateRegionCode: "duplicateRegionCode"
+        case .invalidRegionCode: "invalidRegionCode"
+        case .multipleDefaults: "multipleDefaults"
+        case .inconsistentDataVersion: "inconsistentDataVersion"
+        case .missingBundledData: "missingBundledData"
+        }
+    }
+}
+
 private struct InvalidFixtures: Decodable {
     struct Example: Decodable {
         let files: [String]
@@ -54,8 +72,7 @@ private struct InvalidFixtures: Decodable {
             _ = try HolidayEngine(jsonData: files)
             Issue.record("Accepted invalid input \(example.files)")
         } catch let error as HolidayDataError {
-            let name = String(describing: error).prefix { $0 != "(" }
-            #expect(String(name) == example.error, "\(example.files) produced \(error)")
+            #expect(error.caseName == example.error, "\(example.files) produced \(error)")
         }
     }
 }
@@ -69,21 +86,49 @@ private struct Golden: Decodable {
 }
 
 @Test func goldenProfiles() throws {
-    let engine = try HolidayEngine(jsonData: [exampleData()])
-    let folder = sharedTests.appendingPathComponent("golden/ZZ")
+    let example = try HolidayEngine(jsonData: [exampleData()])
+    try compareGoldenFiles(example)
+    let root = sharedTests.appendingPathComponent("golden")
+    let folders = try FileManager.default.contentsOfDirectory(at: root, includingPropertiesForKeys: nil)
+        .filter { $0.hasDirectoryPath && $0.lastPathComponent != "ZZ" }
+    let core = sharedTests.deletingLastPathComponent().appendingPathComponent("data/core")
+    let files = try FileManager.default.contentsOfDirectory(at: core, includingPropertiesForKeys: nil)
+        .filter { $0.pathExtension == "json" }
+    if files.isEmpty {
+        #expect(folders.isEmpty)
+        #expect(throws: HolidayDataError.missingBundledData) { try HolidayEngine.bundled() }
+        return
+    }
+
+    let engine = try HolidayEngine.bundled()
+    let codes = files.map { $0.deletingPathExtension().lastPathComponent }.sorted()
+    #expect(engine.countries().map(\.code) == codes)
+    #expect(folders.map(\.lastPathComponent).sorted() == codes)
+    try compareGoldenFiles(engine)
+}
+
+private func compareGoldenFiles(_ engine: HolidayEngine) throws {
+    for country in engine.countries() {
+        try compareGoldenFiles(engine, country: country)
+    }
+}
+
+private func compareGoldenFiles(_ engine: HolidayEngine, country: HolidayCountry) throws {
+    let folder = sharedTests.appendingPathComponent("golden").appendingPathComponent(country.code)
     let files = try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)
         .filter { $0.pathExtension == "json" }
     func codes(_ regions: [HolidayRegion]) -> [String] {
         regions.flatMap { [$0.code] + codes($0.children) }
     }
-    let profiles = ["ZZ"] + codes(engine.regions(in: "ZZ"))
+    let profiles = [country.code] + codes(engine.regions(in: country.code))
     #expect(files.map { $0.deletingPathExtension().lastPathComponent }.sorted() == profiles.sorted())
     for file in files {
         let golden = try JSONDecoder().decode(Golden.self, from: Data(contentsOf: file))
         #expect(golden.profile == file.deletingPathExtension().lastPathComponent)
         #expect(golden.dataVersion == engine.dataVersion)
         #expect(golden.types.map(\.rawValue) == HolidayType.allCases.map(\.rawValue).sorted())
-        #expect(golden.years.keys.sorted() == (2010...2040).map(String.init))
+        let years = (2010...2040).filter(country.supportedYears.contains).map(String.init)
+        #expect(golden.years.keys.sorted() == years)
         var seen = Set<String>()
         for (key, expected) in golden.years {
             let year = try #require(Int(key))
@@ -101,18 +146,5 @@ private struct Golden: Decodable {
             }
         }
         #expect(seen == Set(golden.names.keys), "\(golden.profile)")
-    }
-}
-
-@Test func bundledCountries() throws {
-    let core = sharedTests.deletingLastPathComponent().appendingPathComponent("data/core")
-    let files = try FileManager.default.contentsOfDirectory(at: core, includingPropertiesForKeys: nil)
-        .filter { $0.pathExtension == "json" }
-    if files.isEmpty {
-        #expect(throws: HolidayDataError.missingBundledData) { try HolidayEngine.bundled() }
-    } else {
-        let engine = try HolidayEngine.bundled()
-        let codes = files.map { $0.deletingPathExtension().lastPathComponent }.sorted()
-        #expect(engine.countries().map(\.code) == codes)
     }
 }

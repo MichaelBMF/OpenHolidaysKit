@@ -103,11 +103,12 @@ extension HolidayEngine {
         guard let resolved = profiles[profile] else { return .unsupportedRegion }
         guard resolved.years.contains(year) else { return .unsupportedYear }
 
+        let ruleYears = ((year - 1)...(year + 1)).clamped(to: HolidayDate.validYears)
         var holidays: [Holiday] = []
         for (id, entry) in resolved.rules where types.contains(entry.rule.type) {
             let rule = entry.rule
             // Only the result year is constrained by the country's supported range.
-            for ruleYear in max(1, year - 1)...min(9999, year + 1) {
+            for ruleYear in ruleYears {
                 if let active = rule.active, !active.contains(where: { $0.contains(ruleYear) }) { continue }
                 for original in rule.date.dates(in: ruleYear) {
                     var date = original
