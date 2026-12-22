@@ -128,7 +128,7 @@ for unit tests in every implementation.
 | `code` | string | yes | `^[A-Z]{2}$`; must equal the file name without `.json` for bundled data. |
 | `names` | object | yes | Language code → name; `en` required. |
 | `languages` | array of string | yes | At least one ISO 639-1 code; the first one is the primary language for the name fallback. |
-| `years` | object | yes | `{ "from": int, "to": int }`, inclusive, `from <= to`. |
+| `years` | object | yes | `{ "from": int, "to": int }`, inclusive, `from <= to`, both within 1–9999. |
 | `rules` | array | yes | May be empty. |
 | `subdivisions` | array | no | Missing means none. |
 
